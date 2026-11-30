@@ -11,16 +11,31 @@ export default function AppointmentForm({ open, onClose, initial }: { open: bool
     patientId: initial?.patientId ?? patients[0]?.id ?? '', branch: initial?.branch ?? 'tagamoa', type: initial?.type ?? 'consultation',
     kind: initial?.kind ?? 'consultation', date: initial?.date ?? todayISO(), time: initial?.time ?? '18:00', status: 'scheduled', notes: '',
   })
-  const submit = (e: FormEvent) => { e.preventDefault(); actions.addAppointment(f); onClose() }
+  const NEW = '__new'
+  const [kid, setKid] = useState({ childName: '', guardian: '', phone: '' })
+  const isNew = f.patientId === NEW || !patients.length
+  const submit = (e: FormEvent) => {
+    e.preventDefault()
+    const patientId = isNew ? actions.addPatient({ ...kid, birthDate: '', gender: 'male', branch: f.branch, procedure: f.type, notes: '' }).id : f.patientId
+    actions.addAppointment({ ...f, patientId }); onClose()
+  }
   return (
     <Modal open={open} onClose={onClose} title={t(tr('ميعاد جديد', 'New appointment'))}>
       <form onSubmit={submit} className="grid gap-4 sm:grid-cols-2">
         <div className="sm:col-span-2">
           <Field label={t(tr('المريض', 'Patient'))}>
-            <select value={f.patientId} onChange={e => setF({ ...f, patientId: e.target.value })} required>
+            <select value={isNew ? NEW : f.patientId} onChange={e => setF({ ...f, patientId: e.target.value })} required>
               {patients.map(p => <option key={p.id} value={p.id}>{p.childName} · {p.guardian}</option>)}
+              <option value={NEW}>{t(tr('+ طفل جديد', '+ New child'))}</option>
             </select>
           </Field>
+          {isNew && (
+            <div className="mt-3 grid gap-3 sm:grid-cols-3">
+              <Field label={t(tr('اسم الطفل', "Child's name"))}><input required value={kid.childName} onChange={e => setKid({ ...kid, childName: e.target.value })} /></Field>
+              <Field label={t(tr('ولي الأمر', 'Parent'))}><input required value={kid.guardian} onChange={e => setKid({ ...kid, guardian: e.target.value })} /></Field>
+              <Field label={t(tr('الموبايل', 'Phone'))}><input required dir="ltr" value={kid.phone} onChange={e => setKid({ ...kid, phone: e.target.value })} /></Field>
+            </div>
+          )}
         </div>
         <Field label={t(tr('الفرع', 'Branch'))}>
           <select value={f.branch} onChange={e => setF({ ...f, branch: e.target.value as BranchId })}>

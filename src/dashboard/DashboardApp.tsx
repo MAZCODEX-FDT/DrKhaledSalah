@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useState, type FormEvent } from 'react'
 import { NavLink, Navigate, Route, Routes, Link } from 'react-router-dom'
-import { LayoutDashboard, CalendarDays, CalendarClock, Users, Inbox, Star, Settings as Cog, LogOut, Globe, Menu, X, ExternalLink, Stethoscope, MessagesSquare, MapPin, UserRound, Images, Phone, SquarePlay, ClipboardList, Newspaper, ChartLine, BadgeCheck } from 'lucide-react'
+import { LayoutDashboard, CalendarDays, CalendarClock, Inbox, Star, Settings as Cog, LogOut, Globe, Menu, X, ExternalLink, Stethoscope, MessagesSquare, MapPin, UserRound, Images, Phone, SquarePlay, ClipboardList, Newspaper, ChartLine, BadgeCheck } from 'lucide-react'
 import { FullLogo, Mark } from '../components/site/Logo'
 import { useI18n } from '../lib/i18n'
 import { clearDashboard, loadDashboard, type BranchId } from '../lib/store'
@@ -10,7 +10,6 @@ import { nav, tr } from './labels'
 import Overview from './pages/Overview'
 import Appointments from './pages/Appointments'
 import Schedule from './pages/Schedule'
-import Patients from './pages/Patients'
 import Inquiries from './pages/Inquiries'
 import Reviews from './pages/Reviews'
 import Settings from './pages/Settings'
@@ -33,7 +32,6 @@ const items = [
   { to: '/dashboard', icon: LayoutDashboard, k: 'overview' },
   { to: '/dashboard/appointments', icon: CalendarClock, k: 'appointments' },
   { to: '/dashboard/schedule', icon: CalendarDays, k: 'calendar' },
-  { to: '/dashboard/patients', icon: Users, k: 'patients' },
   { to: '/dashboard/inquiries', icon: Inbox, k: 'inquiries' },
   { to: '/dashboard/reviews', icon: Star, k: 'reviews' },
   { to: '/dashboard/settings', icon: Cog, k: 'settings' },
@@ -187,7 +185,6 @@ export default function DashboardApp() {
               <Route index element={<Overview />} />
               <Route path="appointments" element={<Appointments />} />
               <Route path="schedule" element={<Schedule />} />
-              <Route path="patients" element={<Patients />} />
               <Route path="inquiries" element={<Inquiries />} />
               <Route path="reviews" element={<Reviews />} />
               <Route path="settings" element={<Settings />} />
