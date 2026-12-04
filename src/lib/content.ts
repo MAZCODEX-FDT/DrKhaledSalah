@@ -162,11 +162,15 @@ function withStock(input: ContentDB): ContentDB {
 /** Brings content saved by an older version of the site up to date (fills new fields, refreshes sample illustrations). */
 /** Wording the clinic retired (the «هادي / بهدوء» family): swapped in content saved before the change. */
 const RETIRED_WORDING: [string, string][] = [
-  ['Aspects Clinica و eterna Oveo Plaza، التجمع الخامس', 'أسبكتس كلينيكا، التجمع الخامس'],
-  ['أسبكتس كلينيكا وإيتيرنا أوفيو بلازا، التجمع الخامس', 'أسبكتس كلينيكا، التجمع الخامس'],
-  ['Aspects Clinica and eterna Oveo Plaza, Fifth Settlement', 'Aspects Clinica, Fifth Settlement'],
-  ['السبت إلى الخميس · بالحجز المسبق', 'الأحد 7–10 م · الاثنين 9–12 ظهرًا · الخميس 5–8 م'],
-  ['Saturday to Thursday · by appointment', 'Sun 7–10 pm · Mon 9 am–12 pm · Thu 5–8 pm'],
+  ['Aspects Clinica و eterna Oveo Plaza، التجمع الخامس', 'أسبكتس كلينيكا وهيلث كير سيتى، التجمع الخامس'],
+  ['أسبكتس كلينيكا وإيتيرنا أوفيو بلازا، التجمع الخامس', 'أسبكتس كلينيكا وهيلث كير سيتى، التجمع الخامس'],
+  ['Aspects Clinica and eterna Oveo Plaza, Fifth Settlement', 'Aspects Clinica and Health Care City, Fifth Settlement'],
+  ['السبت إلى الخميس · بالحجز المسبق', 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م · هيلث كير سيتى (بالحجز المسبق): السبت والأربعاء 10–12 ظهرًا'],
+  ['Saturday to Thursday · by appointment', 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm · Health Care City (by appointment): Sat & Wed 10 am–12 pm'],
+  ['أسبكتس كلينيكا، التجمع الخامس', 'أسبكتس كلينيكا وهيلث كير سيتى، التجمع الخامس'],
+  ['Aspects Clinica, Fifth Settlement', 'Aspects Clinica and Health Care City, Fifth Settlement'],
+  ['الأحد 7–10 م · الاثنين 9–12 ظهرًا · الخميس 5–8 م', 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م · هيلث كير سيتى (بالحجز المسبق): السبت والأربعاء 10–12 ظهرًا'],
+  ['Sun 7–10 pm · Mon 9 am–12 pm · Thu 5–8 pm', 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm · Health Care City (by appointment): Sat & Wed 10 am–12 pm'],
   ['أكتر من 15 سنة في جراحة', 'أكتر من 17 سنة في جراحة'],
   ['+15 سنة في جراحة', '+17 سنة في جراحة'],
   ['Over 15 years in', 'Over 17 years in'],

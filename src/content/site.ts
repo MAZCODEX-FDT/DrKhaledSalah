@@ -23,15 +23,15 @@ export const doctor = {
   } as L,
 }
 
-/** Branch details confirmed by Dr. Khaled on 2026-12-04: one number per branch, Settlement is Aspects Clinica only (no Oveo). */
+/** Branch details confirmed by Dr. Khaled on 2026-12-04: one number per branch, Settlement is Aspects Clinica (no Oveo) plus Health Care City, New Cairo, by appointment Sat & Wed 10–12. */
 export const branches = [
   {
     id: 'tagamoa',
     primary: true,
     name: { ar: 'فرع التجمع الخامس', en: 'Fifth Settlement Branch' } as L,
     area: { ar: 'التجمع الخامس · القاهرة الجديدة', en: 'Fifth Settlement · New Cairo' } as L,
-    address: { ar: 'أسبكتس كلينيكا، التجمع الخامس', en: 'Aspects Clinica, Fifth Settlement' } as L,
-    hours: { ar: 'الأحد 7–10 م · الاثنين 9–12 ظهرًا · الخميس 5–8 م', en: 'Sun 7–10 pm · Mon 9 am–12 pm · Thu 5–8 pm' } as L,
+    address: { ar: 'أسبكتس كلينيكا وهيلث كير سيتى، التجمع الخامس', en: 'Aspects Clinica and Health Care City, Fifth Settlement' } as L,
+    hours: { ar: 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م · هيلث كير سيتى (بالحجز المسبق): السبت والأربعاء 10–12 ظهرًا', en: 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm · Health Care City (by appointment): Sat & Wed 10 am–12 pm' } as L,
     whatsapp: '201500380387',
     phone: '+20 150 038 0387',
     map: 'https://www.google.com/maps/search/?api=1&query=Aspects+Clinica+Fifth+Settlement',
