@@ -1,5 +1,6 @@
 import PageHero from './PageHero'
 import Branches from '../components/site/Branches'
+import BranchMaps from '../components/site/BranchMaps'
 import { useI18n } from '../lib/i18n'
 
 export default function BranchesPage() {
@@ -10,6 +11,7 @@ export default function BranchesPage() {
         {lang === 'ar' ? 'رقم واحد لكل فرع، وزرار حجز مباشر على واتساب.' : 'One number per branch, and a direct WhatsApp booking button.'}
       </PageHero>
       <Branches />
+      <BranchMaps />
     </>
   )
 }
