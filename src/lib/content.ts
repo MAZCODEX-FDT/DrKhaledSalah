@@ -6,6 +6,8 @@ import { extraSurgeries } from '../content/surgeries-extra'
 import { seedVideos } from '../content/videos'
 import { stockPhotos, STOCK_VERSION, realPhotoKeys } from '../content/stock'
 import { guideSeed, articleSeed } from '../content/guide-articles'
+import { scheduledArticles } from '../content/articles-scheduled'
+import { cairoToday, isScheduled } from './schedule'
 import { procedureFaqs } from '../content/procedure-faqs'
 import { contactSeed, doctorExtra, faqCategorySeed, generalFaqCategory, moreGeneralFaqs, type SocialPlatform } from '../content/about-contact'
 export type { SocialPlatform }
@@ -102,7 +104,11 @@ function seed(): ContentDB {
     tracking: { ga4: '', pixel: '', askConsent: true },
     google: { placeId: '', placeName: '', apiKey: '', rating: null, count: null, mapsUrl: '', reviews: [], lastSync: null, lastError: null },
     guide: guideSeed.map(g => ({ ...g, id: uid(), enabled: true })),
-    articles: articleSeed.map((a, i) => ({ ...a, id: uid(), image: null, procedure: a.procedure ?? '', date: new Date(Date.UTC(2026, 10, 20 - i)).toISOString().slice(0, 10), enabled: true })),
+    articles: [
+      // newest first, so each scheduled article lands at the top of the list on its day
+      ...[...scheduledArticles].sort((a, b) => b.date.localeCompare(a.date)).map(a => ({ ...a, id: uid(), image: null, procedure: a.procedure ?? '', enabled: true })),
+      ...articleSeed.map((a, i) => ({ ...a, id: uid(), image: null, procedure: a.procedure ?? '', date: new Date(Date.UTC(2026, 10, 20 - i)).toISOString().slice(0, 10), enabled: true })),
+    ],
     branches: seedBranches.map(b => ({ ...b, enabled: true, image: null })),
     stats: seedStats.map(s => ({ ...s, id: uid(), enabled: true })),
     media: [],
@@ -182,11 +188,21 @@ function retireWording<T>(v: T): T {
 }
 
 
-const CONTENT_REV = 1
+const CONTENT_REV = 2
 const oldSeedQuestions = new Map([...baseSurgeries, ...extraSurgeries].map(s => [s.slug, new Set(s.faqs.map(f => f.q.ar))]))
-/** Swaps the short sample questions for the full answers and adds the new built-in articles, once, keeping anything the clinic wrote itself. */
+const scheduledSlugs = new Set(scheduledArticles.map(a => a.slug))
+/**
+ * Built-in copy updates, each applied once, keeping anything the clinic wrote itself:
+ * 1 = full procedure answers + new articles, 2 = the scheduled articles (Dec 2026 to Dec 2027).
+ */
 function withContentRev(d: ContentDB, s: ContentDB): ContentDB {
-  if ((d.contentRev ?? 0) >= CONTENT_REV) return d
+  const rev = d.contentRev ?? 0
+  if (rev >= CONTENT_REV) return d
+  const have = new Set(d.articles.map(a => a.slug))
+  const missing = s.articles.filter(a => !have.has(a.slug)).map(a => ({ ...a, image: null }))
+  // scheduled articles go on top (newest first), the rest at the end as before
+  const articles = [...missing.filter(a => scheduledSlugs.has(a.slug)), ...d.articles, ...missing.filter(a => !scheduledSlugs.has(a.slug))]
+  if (rev >= 1) return { ...d, articles, contentRev: CONTENT_REV }
   const surgeries = d.surgeries.map(x => {
     const full = s.surgeries.find(y => y.slug === x.slug)
     if (!full || !procedureFaqs[x.slug]) return x
@@ -194,8 +210,6 @@ function withContentRev(d: ContentDB, s: ContentDB): ContentDB {
     const own = x.faqs.filter(f => !old.has(f.q.ar))
     return { ...x, faqs: [...full.faqs, ...own] }
   })
-  const have = new Set(d.articles.map(a => a.slug))
-  const articles = [...d.articles, ...s.articles.filter(a => !have.has(a.slug)).map(a => ({ ...a, image: null }))]
   return { ...d, surgeries, articles, contentRev: CONTENT_REV }
 }
 
@@ -447,6 +461,7 @@ export function compressImage(file: File, max = 1600, quality = 0.82): Promise<s
 /** Public-site view: only enabled items, with images resolved. */
 export function useSite() {
   const d = useContent(x => x)
+  const today = cairoToday()
   return {
     db: d,
     doctor: d.doctor,
@@ -467,7 +482,8 @@ export function useSite() {
     // The featured video, or the first live one when none is marked
     featuredVideo: d.videos.find(v => v.featured && v.enabled && youtubeId(v.url)) ?? d.videos.find(v => v.enabled && youtubeId(v.url)) ?? null,
     guide: d.guide.filter(g => g.enabled),
-    articles: d.articles.filter(a => a.enabled && a.slug),
+    // scheduled articles (date still ahead, Cairo time) stay hidden until their day
+    articles: d.articles.filter(a => a.enabled && a.slug && !isScheduled(a.date, today)),
     img: (id: string | null | undefined) => imageSrc(d, id),
   }
 }
