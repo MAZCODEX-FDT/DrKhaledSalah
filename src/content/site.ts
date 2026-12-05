@@ -274,7 +274,7 @@ export const ui = {
     book: { ar: 'احجز كشف', en: 'Book a Visit' },
     dashboard: { ar: 'لوحة التحكم', en: 'Dashboard' },
   },
-  heroEyebrow: { ar: 'جراحة الأطفال وحديثي الولادة · التجمع الخامس والجيزة', en: 'Pediatric & Neonatal Surgery · New Cairo & Giza' },
+  heroEyebrow: { ar: 'جراحة الأطفال وحديثى الولادة', en: 'Pediatric & Neonatal Surgery' },
   heroTitle: { ar: 'بنشرح قبل ما نبدأ', en: 'We explain before we begin' },
   heroSub: {
     ar: 'كل خطوة بتتشرح لحضرتك بالتفصيل، من الطهارة لحد أدق العمليات، عشان تقرر وانت مطمّن.',

@@ -27,6 +27,12 @@ export type TitledText = { t: L; d: L }
 /** Automatic import from the doctor's channel (YouTube Data API v3). */
 export type YouTubeSync = { channel: string; apiKey: string; autoShow: boolean; lastSync: string | null; lastError: string | null }
 export type Video = { id: string; title: L; url: string; views: string; featured: boolean; enabled: boolean; viewCount?: number; published?: string }
+/**
+ * The doctor's second channel (detailed operation videos, meant for adults and doctors). Synced to its own list and page;
+ * the page stays off until the doctor decides to show it (Dec 5 2026).
+ */
+export type SurgicalChannel = { channel: string; show: boolean; lastSync: string | null; lastError: string | null; videos: Video[] }
+export const SURGICAL_CHANNEL = 'UCdWZ0S-tASZwoW0sj5NNSHw'
 /** One section of the "Before your visit" guide. Items are one per line. */
 export type GuideSection = { id: string; title: L; items: L; enabled: boolean }
 /** A short article for parents. Body uses "## " lines for headings and blank lines between paragraphs. */
@@ -52,6 +58,7 @@ export interface ContentDB {
   socials: Social[]
   videos: Video[]
   youtube: YouTubeSync
+  surgical: SurgicalChannel
   google: GoogleSync
   guide: GuideSection[]
   tracking: Tracking
@@ -102,6 +109,7 @@ function seed(): ContentDB {
     socials: contactSeed.socials.map(x => ({ ...x, id: uid(), enabled: true })),
     videos: seedVideos,
     youtube: { channel: 'UCmHqUf0vI7lohE_7NbLd3DA', apiKey: '', autoShow: false, lastSync: null, lastError: null },
+    surgical: { channel: SURGICAL_CHANNEL, show: false, lastSync: null, lastError: null, videos: [] },
     tracking: { ga4: '', pixel: '', askConsent: true },
     google: { placeId: '', placeName: '', apiKey: '', rating: null, count: null, mapsUrl: '', reviews: [], lastSync: null, lastError: null },
     guide: guideSeed.map(g => ({ ...g, id: uid(), enabled: true })),
@@ -307,6 +315,7 @@ function upgrade(d: ContentDB | null): ContentDB | null {
           guide: d.guide ?? s.guide,
           tracking: { ...s.tracking, ...d.tracking },
           google: { ...s.google, ...d.google },
+          surgical: { ...s.surgical, ...d.surgical },
           // The old hard-coded "220 reviews" stat now comes live from Google
           stats: (d.stats ?? s.stats).map(x => x.source || !/google/i.test(x.label.en) ? x : { ...x, source: 'google' as const, value: 0, label: { ar: 'تقييم على Google', en: 'Google reviews' } }),
           articles: d.articles ?? s.articles,
@@ -492,6 +501,21 @@ export const cms = {
     commit({ ...db, videos, youtube: { ...db.youtube, lastSync: new Date().toISOString(), lastError: null } })
     return added.length
   },
+  setSurgical(p: Partial<SurgicalChannel>) { commit({ ...db, surgical: { ...db.surgical, ...p } }) },
+  toggleSurgicalVideo(id: string) {
+    commit({ ...db, surgical: { ...db.surgical, videos: db.surgical.videos.map(v => (v.id === id ? { ...v, enabled: !v.enabled } : v)) } })
+  },
+  /** Second channel: adds new uploads (shown, since the whole page is off until the doctor decides) and refreshes view counts. */
+  importSurgicalVideos(items: { id: string; title: string; views: string; viewCount?: number; published?: string }[]) {
+    const have = new Set(db.surgical.videos.map(v => youtubeId(v.url)))
+    const updated = db.surgical.videos.map(v => { const f = items.find(i => i.id === youtubeId(v.url)); return f ? { ...v, views: f.views || v.views, viewCount: f.viewCount ?? v.viewCount } : v })
+    const added: Video[] = items.filter(i => !have.has(i.id)).map(i => ({
+      id: uid(), url: `https://www.youtube.com/watch?v=${i.id}`, views: i.views, viewCount: i.viewCount, published: i.published, featured: false, enabled: true,
+      title: { ar: i.title, en: i.title },
+    }))
+    commit({ ...db, surgical: { ...db.surgical, videos: [...added, ...updated], lastSync: new Date().toISOString(), lastError: null } })
+    return added.length
+  },
   setGoogle(p: Partial<GoogleSync>) { commit({ ...db, google: { ...db.google, ...p } }) },
   setTracking(p: Partial<Tracking>) { commit({ ...db, tracking: { ...db.tracking, ...p } }) },
   setFeaturedVideo(id: string) {
@@ -557,6 +581,7 @@ export function useSite() {
     contact: d.contact,
     socials: d.socials.filter(x => x.enabled && x.url),
     videos: d.videos.filter(v => v.enabled && youtubeId(v.url)),
+    surgical: { show: d.surgical.show, videos: d.surgical.videos.filter(v => v.enabled && youtubeId(v.url)) },
     // The featured video, or the first live one when none is marked
     featuredVideo: d.videos.find(v => v.featured && v.enabled && youtubeId(v.url)) ?? d.videos.find(v => v.enabled && youtubeId(v.url)) ?? null,
     guide: d.guide.filter(g => g.enabled),

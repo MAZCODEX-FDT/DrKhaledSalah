@@ -77,6 +77,54 @@ class Sync
         return $added;
     }
 
+    /**
+     * The second channel (detailed operation videos). Kept apart in content.surgical and shown on its own page,
+     * which stays off until the doctor decides. Returns how many videos were added.
+     */
+    public static function youtubeSurgical(): int
+    {
+        $c = Documents::get(Documents::CONTENT) ?? throw new RuntimeException('No content saved yet');
+        $key = self::youtubeKey($c);
+        try {
+            if (! $key) {
+                throw new RuntimeException('No API key');
+            }
+            $found = self::fetchUploads($c['surgical']['channel'] ?? '', $key);
+        } catch (\Throwable $e) {
+            Documents::update(Documents::CONTENT, fn ($d) => self::set($d, 'surgical', ['lastError' => $e->getMessage()]));
+            throw $e;
+        }
+        $added = 0;
+        Documents::update(Documents::CONTENT, function ($d) use ($found, &$added) {
+            $videos = $d['surgical']['videos'] ?? [];
+            $have = [];
+            foreach ($videos as $i => $v) {
+                $id = self::youtubeId($v['url'] ?? '');
+                $have[$id] = true;
+                if (isset($found[$id])) {
+                    $videos[$i]['views'] = $found[$id]['views'] ?: ($v['views'] ?? '');
+                    $videos[$i]['viewCount'] = $found[$id]['viewCount'] ?? ($v['viewCount'] ?? null);
+                }
+            }
+            $new = [];
+            foreach ($found as $id => $f) {
+                if (! isset($have[$id])) {
+                    $new[] = [
+                        'id' => Str::lower(Str::random(8)), 'url' => "https://www.youtube.com/watch?v={$id}",
+                        'views' => $f['views'], 'viewCount' => $f['viewCount'], 'published' => $f['published'],
+                        'featured' => false, 'enabled' => true, 'addedAt' => now()->toIso8601ZuluString(),
+                        'title' => ['ar' => $f['title'], 'en' => $f['title']],
+                    ];
+                }
+            }
+            $added = count($new);
+
+            return self::set($d, 'surgical', ['videos' => [...$new, ...$videos], 'lastSync' => now()->toIso8601ZuluString(), 'lastError' => null]);
+        });
+
+        return $added;
+    }
+
     private static function fetchUploads(string $channel, string $key): array
     {
         $get = function (string $path, array $q) use ($key) {
@@ -234,6 +282,15 @@ class Sync
             $fresh = array_values(array_filter($stored['videos'] ?? [], fn ($v) => ! in_array(self::youtubeId($v['url'] ?? ''), $known, true) && ($v['addedAt'] ?? '') > $loadedAt));
             $incoming['videos'] = [...$fresh, ...($incoming['videos'] ?? [])];
             $incoming['youtube'] = array_merge($incoming['youtube'] ?? [], ['lastSync' => $stored['youtube']['lastSync'], 'lastError' => $stored['youtube']['lastError'] ?? null]);
+        }
+        if ($stored && isset($stored['surgical']) && $newer('surgical')) {
+            $known = array_map(fn ($v) => self::youtubeId($v['url'] ?? ''), $incoming['surgical']['videos'] ?? []);
+            $loadedAt = $incoming['surgical']['lastSync'] ?? '';
+            $fresh = array_values(array_filter($stored['surgical']['videos'] ?? [], fn ($v) => ! in_array(self::youtubeId($v['url'] ?? ''), $known, true) && ($v['addedAt'] ?? '') > $loadedAt));
+            $incoming['surgical'] = array_merge($incoming['surgical'] ?? [], [
+                'videos' => [...$fresh, ...($incoming['surgical']['videos'] ?? [])],
+                'lastSync' => $stored['surgical']['lastSync'], 'lastError' => $stored['surgical']['lastError'] ?? null,
+            ]);
         }
 
         return $incoming;
