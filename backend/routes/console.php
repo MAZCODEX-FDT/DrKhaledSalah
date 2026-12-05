@@ -9,6 +9,10 @@ Artisan::command('clinic:sync-youtube', function () {
     $this->info('New videos: '.Sync::youtube());
 })->purpose('Pull new videos and view counts from the doctor\'s YouTube channel');
 
+Artisan::command('clinic:sync-youtube-surgical', function () {
+    $this->info('New surgical videos: '.Sync::youtubeSurgical());
+})->purpose('Pull new videos from the doctor\'s second (operations) channel');
+
 Artisan::command('clinic:sync-google', function () {
     Sync::google();
     $this->info('Google rating and reviews updated');
@@ -26,3 +30,4 @@ Artisan::command('clinic:admin {email} {--name=Admin}', function (string $email)
 // Bluehost cron (every minute): php /home/USER/clinic/artisan schedule:run
 Schedule::command('clinic:sync-google')->weekly()->mondays()->at('04:00')->timezone('Africa/Cairo')->withoutOverlapping();
 Schedule::command('clinic:sync-youtube')->dailyAt('04:30')->timezone('Africa/Cairo')->withoutOverlapping();
+Schedule::command('clinic:sync-youtube-surgical')->dailyAt('04:45')->timezone('Africa/Cairo')->withoutOverlapping();

@@ -19,6 +19,7 @@ Route::middleware('auth:sanctum')->prefix('admin')->group(function () {
     Route::get('/content', [ContentController::class, 'admin']);
     Route::put('/content', [ContentController::class, 'update']);
     Route::post('/sync/youtube', [ContentController::class, 'syncYoutube'])->middleware('throttle:10,1');
+    Route::post('/sync/youtube-surgical', [ContentController::class, 'syncYoutubeSurgical'])->middleware('throttle:10,1');
     Route::post('/sync/google', [ContentController::class, 'syncGoogle'])->middleware('throttle:10,1');
     Route::get('/places', [ContentController::class, 'places'])->middleware('throttle:20,1');
 

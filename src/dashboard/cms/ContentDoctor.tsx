@@ -23,7 +23,7 @@ export default function ContentDoctor() {
           <div className="space-y-4">
             <LInput label={t(tr('الاسم', 'Name'))} value={doc.name} onChange={name => set({ name })} />
             <LInput label={t(tr('اللقب', 'Title'))} value={doc.title} onChange={title => set({ title })} />
-            <p className="-mt-2 text-xs text-[#98a2ac]">{t(tr('اللقب المعتمد حاليًا: استشاري جراحة الأطفال وحديثي الولادة.', 'Approved title for now: Consultant of Pediatric & Neonatal Surgery.'))}</p>
+            <p className="-mt-2 text-xs text-[#98a2ac]">{t(tr('اللقب المعتمد من الدكتور (5 ديسمبر 2026): أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة.', 'Title approved by the doctor (5 Dec 2026): Professor of Pediatric & Neonatal Surgery, Cairo University.'))}</p>
             <LInput label={t(tr('الوعد', 'Promise'))} value={doc.promise} onChange={promise => set({ promise })} area rows={3} />
             <LInput label={t(tr('نبذة', 'Bio'))} value={doc.bio} onChange={bio => set({ bio })} area rows={4} />
             <LInput label={t(tr('اقتباس (صفحة عن الدكتور)', 'Quote (About page)'))} value={doc.quote} onChange={quote => set({ quote })} area rows={2} />

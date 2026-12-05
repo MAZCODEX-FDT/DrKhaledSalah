@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Plus, Star, ExternalLink, RefreshCw, KeyRound } from 'lucide-react'
-import { syncChannel, autoSync } from '../../lib/youtubeSync'
+import { syncChannel, syncSurgical, autoSync } from '../../lib/youtubeSync'
 import { useI18n } from '../../lib/i18n'
 import { cms, uid, useContent, youtubeId, type Video, useServerKeys } from '../../lib/content'
 import { Btn, Card, Field, Modal, PageTitle } from '../ui'
@@ -43,6 +43,18 @@ export default function ContentVideos() {
   const [syncing, setSyncing] = useState(false)
   const [note, setNote] = useState('')
   useEffect(() => { autoSync() }, [])
+  const surg = useContent(d => d.surgical)
+  const [surgSyncing, setSurgSyncing] = useState(false)
+  const [surgNote, setSurgNote] = useState('')
+  const [surgOpen, setSurgOpen] = useState(false)
+  const runSurgSync = async () => {
+    setSurgSyncing(true); setSurgNote('')
+    try {
+      const n = await syncSurgical()
+      setSurgNote(t(tr(`اتضاف ${n} فيديو`, `${n} video${n === 1 ? '' : 's'} added`)))
+    } catch { /* lastError shows below */ }
+    setSurgSyncing(false)
+  }
   const runSync = async () => {
     setSyncing(true); setNote('')
     try {
@@ -101,6 +113,41 @@ export default function ContentVideos() {
         {yt.lastError && <p className="mt-4 rounded-xl bg-[#fdecec] p-3 text-sm text-[#c0392b]">{t(tr('السحب فشل: ', 'Sync failed: '))}<span dir="ltr">{yt.lastError}</span></p>}
         {note && <p className="mt-4 text-sm text-[#1f7a4d]">{note}</p>}
         {yt.lastSync && <p className="mt-2 text-xs text-[#5e6a7a]">{t(tr('آخر سحب: ', 'Last sync: '))}{new Date(yt.lastSync).toLocaleString()}</p>}
+      </Card>
+      <Card className="mb-6">
+        <div className="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <h3 className="font-semibold">{t(tr('القناة التانية: العمليات بالتفصيل', 'Second channel: operations in detail'))}</h3>
+            <p className="mt-1 max-w-2xl text-sm text-[#5e6a7a]">{t(tr('فيديوهات العمليات من قناة الدكتور التانية، فى صفحة لوحدها (/surgical-videos) عليها تنبيه إنها للكبار والمتخصصين. الصفحة مقفولة لحد ما الدكتور يقرر يظهرها.', 'Operation videos from the doctor\'s second channel, on their own page (/surgical-videos) with a notice that they are for adults and professionals. The page stays off until the doctor decides to show it.'))}</p>
+          </div>
+          <Btn onClick={runSurgSync} disabled={(!yt.apiKey && !sk.youtube) || surgSyncing}><RefreshCw className={`size-4 ${surgSyncing ? 'animate-spin' : ''}`} />{t(tr('اسحب دلوقتى', 'Sync now'))}</Btn>
+        </div>
+        <div className="mt-4 grid gap-3 sm:grid-cols-2">
+          <Field label={t(tr('القناة التانية', 'Second channel'))}><input dir="ltr" value={surg.channel} onChange={e => cms.setSurgical({ channel: e.target.value })} placeholder="@dr.khaledsalah3930" /></Field>
+        </div>
+        <div className="mt-4 flex flex-wrap items-center gap-3 text-sm">
+          <Toggle on={surg.show} onClick={() => cms.setSurgical({ show: !surg.show })} />
+          <span>{t(tr('اظهر صفحة "العمليات بالتفصيل" على الموقع', 'Show the "Operations in detail" page on the site'))}</span>
+          <span className="text-[#5e6a7a]">· {t(tr(`${surg.videos.length} فيديو، ${surg.videos.filter(v => v.enabled).length} ظاهر`, `${surg.videos.length} videos, ${surg.videos.filter(v => v.enabled).length} shown`))}</span>
+          {surg.videos.length > 0 && <Btn variant="ghost" onClick={() => setSurgOpen(o => !o)}>{t(surgOpen ? tr('اخفى القايمة', 'Hide list') : tr('اعرض القايمة', 'Show list'))}</Btn>}
+        </div>
+        {surg.lastError && <p className="mt-4 rounded-xl bg-[#fdecec] p-3 text-sm text-[#c0392b]">{t(tr('السحب فشل: ', 'Sync failed: '))}<span dir="ltr">{surg.lastError}</span></p>}
+        {surgNote && <p className="mt-4 text-sm text-[#1f7a4d]">{surgNote}</p>}
+        {surg.lastSync && <p className="mt-2 text-xs text-[#5e6a7a]">{t(tr('آخر سحب: ', 'Last sync: '))}{new Date(surg.lastSync).toLocaleString()}</p>}
+        {surgOpen && (
+          <ul className="mt-4 max-h-[28rem] divide-y divide-[#eef2f5] overflow-y-auto">
+            {surg.videos.map(v => {
+              const id = youtubeId(v.url)
+              return (
+                <li key={v.id} className="flex items-center gap-4 py-2">
+                  {id && <img src={thumb(id)} alt="" loading="lazy" className="aspect-video w-24 rounded-lg bg-[#e3f2fb] object-cover" />}
+                  <span className="min-w-0 flex-1 truncate text-sm">{t(v.title)}</span>
+                  <Toggle on={v.enabled} onClick={() => cms.toggleSurgicalVideo(v.id)} />
+                </li>
+              )
+            })}
+          </ul>
+        )}
       </Card>
       <Card>
         {list.length > 0 && (
