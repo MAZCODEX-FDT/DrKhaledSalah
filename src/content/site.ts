@@ -23,15 +23,15 @@ export const doctor = {
   } as L,
 }
 
-/** Branch details confirmed by the clinic on 2026-11-28. The Settlement branch works from two clinics on one number. */
+/** Branch details confirmed by Dr. Khaled on 2026-12-04: one number per branch, Settlement is Aspects Clinica (no Oveo) plus Health Care City, New Cairo, by appointment Sat & Wed 10–12. */
 export const branches = [
   {
     id: 'tagamoa',
     primary: true,
     name: { ar: 'فرع التجمع الخامس', en: 'Fifth Settlement Branch' } as L,
     area: { ar: 'التجمع الخامس · القاهرة الجديدة', en: 'Fifth Settlement · New Cairo' } as L,
-    address: { ar: 'أسبكتس كلينيكا وإيتيرنا أوفيو بلازا، التجمع الخامس', en: 'Aspects Clinica and eterna Oveo Plaza, Fifth Settlement' } as L,
-    hours: { ar: 'السبت إلى الخميس · بالحجز المسبق', en: 'Saturday to Thursday · by appointment' } as L,
+    address: { ar: 'أسبكتس كلينيكا وهيلث كير سيتى، التجمع الخامس', en: 'Aspects Clinica and Health Care City, Fifth Settlement' } as L,
+    hours: { ar: 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م · هيلث كير سيتى (بالحجز المسبق): السبت والأربعاء 10–12 ظهرًا', en: 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm · Health Care City (by appointment): Sat & Wed 10 am–12 pm' } as L,
     whatsapp: '201500380387',
     phone: '+20 150 038 0387',
     map: 'https://www.google.com/maps/search/?api=1&query=Aspects+Clinica+Fifth+Settlement',
@@ -44,7 +44,7 @@ export const branches = [
     name: { ar: 'فرع الجيزة', en: 'Giza Branch' } as L,
     area: { ar: 'الجيزة · ميدان الجيزة', en: 'Giza · Giza Square' } as L,
     address: { ar: '7 شارع الجامعة، ميدان الجيزة', en: '7 El Gamaa Street, Giza Square' } as L,
-    hours: { ar: 'بالحجز المسبق', en: 'By appointment' } as L,
+    hours: { ar: 'السبت والأربعاء 7–9 م', en: 'Sat & Wed 7–9 pm' } as L,
     whatsapp: '201031827155',
     phone: '+20 103 182 7155',
     map: 'https://www.google.com/maps/search/?api=1&query=7+El+Gamaa+Street+Giza+Square+Giza',
@@ -56,7 +56,7 @@ export const branches = [
 export const waLink = (number: string, text: string) => `https://wa.me/${number}?text=${encodeURIComponent(text)}`
 
 export const stats = [
-  { value: 15, suffix: '+', label: { ar: 'سنة في جراحة الأطفال وحديثي الولادة', en: 'years in pediatric & neonatal surgery' } as L },
+  { value: 17, suffix: '+', label: { ar: 'سنة في جراحة الأطفال وحديثي الولادة', en: 'years in pediatric & neonatal surgery' } as L },
   // Filled live from Google (Dashboard → Google reviews); hidden until the first sync
   { value: 0, suffix: '', source: 'google' as const, label: { ar: 'تقييم على Google', en: 'Google reviews' } as L },
   { value: 98, suffix: '%', label: { ar: 'من الأهالي بيرشّحوا على Facebook', en: 'of parents recommend on Facebook' } as L },
