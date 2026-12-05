@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { isScheduled } from '../../lib/schedule'
 import { Plus } from 'lucide-react'
 import { useI18n } from '../../lib/i18n'
 import { cms, uid, useContent, type Article, type GuideSection } from '../../lib/content'
@@ -59,7 +60,7 @@ export function ContentArticles() {
   return (
     <>
       <PageTitle title={t(tr('المقالات', 'Articles'))}
-        sub={t(tr('مقالات قصيرة بتجاوب على أسئلة الأهالي، وبتساعد الموقع يظهر في جوجل. المقال المربوط بعملية بيظهر في صفحتها.', 'Short articles answering parents\' questions, which help the site show up on Google. An article linked to a procedure also appears on its page.'))}
+        sub={t(tr('مقالات قصيرة بتجاوب على أسئلة الأهالي، وبتساعد الموقع يظهر في جوجل. المقال المربوط بعملية بيظهر في صفحتها. المقال اللي تاريخه لسه مجاش بيبقى مجدول ويظهر على الموقع في يومه.', 'Short articles answering parents\' questions, which help the site show up on Google. An article linked to a procedure also appears on its page. An article dated in the future is scheduled and appears on the site on that day.'))}
         action={<Btn onClick={() => setEdit({ id: uid(), slug: '', title: emptyL(), excerpt: emptyL(), body: emptyL(), image: null, procedure: '', date: new Date().toISOString().slice(0, 10), enabled: false })}><Plus className="size-4" />{t(tr('مقال جديد', 'New article'))}</Btn>} />
       <DemoNote />
       <Card>
@@ -69,7 +70,7 @@ export function ContentArticles() {
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-2"><span className="font-medium">{t(a.title)}</span><StatusPill on={a.enabled} />
                   {a.procedure && <span className="rounded-full bg-[#e3f2fb] px-2 py-0.5 text-[.7rem] text-[#163e7a]">{t(surgeries.find(s => s.slug === a.procedure)?.name ?? emptyL())}</span>}</div>
-                <p className="line-clamp-1 text-xs text-[#5e6a7a]">{a.date} · /articles/{a.slug}</p>
+                <p className="line-clamp-1 text-xs text-[#5e6a7a]">{isScheduled(a.date) && <span className="me-1 rounded-full bg-[#fff4d6] px-2 py-0.5 text-[.7rem] font-medium text-[#8a5a00]">{t(tr('مجدول', 'Scheduled'))}</span>}{a.date} · /articles/{a.slug}</p>
               </div>
               <RowActions enabled={a.enabled} onToggle={() => cms.toggle('articles', a.id)} onUp={() => cms.move('articles', a.id, -1)} onDown={() => cms.move('articles', a.id, 1)}
                 onEdit={() => setEdit(a)} onDelete={() => cms.remove('articles', a.id)} />
@@ -91,7 +92,7 @@ export function ContentArticles() {
                   {surgeries.map(s => <option key={s.slug} value={s.slug}>{t(s.name)}</option>)}
                 </select>
               </Field>
-              <Field label={t(tr('التاريخ', 'Date'))}><input type="date" value={edit.date} onChange={e => setEdit({ ...edit, date: e.target.value })} /></Field>
+              <Field label={t(tr('تاريخ النشر', 'Publish date'))}><input type="date" value={edit.date} onChange={e => setEdit({ ...edit, date: e.target.value })} /></Field>
             </div>
             {taken(edit) && <p className="text-xs text-rose-600">{t(tr('الرابط ده مستخدم في مقال تاني.', 'This link is used by another article.'))}</p>}
             <LInput label={t(tr('ملخص قصير', 'Short summary'))} value={edit.excerpt} onChange={excerpt => setEdit({ ...edit, excerpt })} area rows={2} />

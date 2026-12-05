@@ -14,8 +14,10 @@ Route::get('/sitemap.xml', function () {
             $paths[] = ['/procedures/'.$s['slug'], '0.8'];
         }
     }
+    $cairoToday = now('Africa/Cairo')->toDateString();
     foreach ($c['articles'] ?? [] as $a) {
-        if (! empty($a['enabled']) && ! empty($a['slug'])) {
+        // scheduled articles (date still ahead) join the sitemap on their day
+        if (! empty($a['enabled']) && ! empty($a['slug']) && ($a['date'] ?? '') <= $cairoToday) {
             $paths[] = ['/articles/'.$a['slug'], '0.5'];
         }
     }
