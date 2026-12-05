@@ -67,6 +67,7 @@ export default function Footer() {
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/articles">{t(ui.nav.articles)}</Link></li>
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/contact">{t(ui.nav.contact)}</Link></li>
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/book">{t(ui.nav.book)}</Link></li>
+              <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/privacy">{lang === 'ar' ? 'الخصوصية' : 'Privacy'}</Link></li>
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/dashboard">{t(ui.nav.dashboard)}</Link></li>
             </ul>
           </div>

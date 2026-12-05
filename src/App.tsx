@@ -15,6 +15,7 @@ import FaqPage from './pages/FaqPage'
 import Book from './pages/Book'
 import Contact from './pages/Contact'
 import VideosPage from './pages/VideosPage'
+import Privacy from './pages/Privacy'
 import GuidePage from './pages/GuidePage'
 import { ArticlesPage, ArticlePage } from './pages/Articles'
 
@@ -49,6 +50,7 @@ export default function App() {
         <Route path="before-your-visit" element={<GuidePage />} />
         <Route path="articles" element={<ArticlesPage />} />
         <Route path="articles/:slug" element={<ArticlePage />} />
+        <Route path="privacy" element={<Privacy />} />
         <Route path="*" element={<Home />} />
       </Route>
       <Route path="dashboard/*" element={<Suspense fallback={<div className="dash min-h-screen" />}><Dashboard /></Suspense>} />

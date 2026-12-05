@@ -35,7 +35,9 @@ Laravel 13 needs **PHP 8.3 or newer** (cPanel → MultiPHP Manager).
    cd ~/clinic && php artisan schedule:run >> /dev/null 2>&1
    ```
    This runs the Google rating and reviews refresh every Monday at 4:00 AM Cairo time, and the YouTube videos refresh every day at 4:30 AM.
-7. **HTTPS.** Turn on cPanel → SSL/TLS Status → AutoSSL for the domain.
+7. **HTTPS.** Turn on cPanel → SSL/TLS Status → AutoSSL for the domain. `public/.htaccess` then sends every visit to `https://` and the bare domain (no `www`).
+   - **Old site.** If the old site lived on another domain, point that domain at the same folder or add a cPanel redirect (Domains → Redirects, 301) to the new domain. For old page paths, add one `RewriteRule` line each in the "Old site pages" block of `public/.htaccess`.
+   - **Search Console.** Verify the domain with a DNS TXT record (cPanel → Zone Editor), or build with `GSC_VERIFICATION=<code>` to add the HTML tag.
 
 Open `/dashboard`, sign in, and the site's built-in content is published on your first sign-in. From then on, every save in Dashboard → Website goes live for all visitors.
 

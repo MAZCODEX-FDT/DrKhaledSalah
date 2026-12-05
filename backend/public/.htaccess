@@ -13,6 +13,17 @@
     RewriteCond %{HTTP:x-xsrf-token} .
     RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
 
+    # Always HTTPS and the bare domain (no www), with one 301 hop
+    RewriteCond %{HTTPS} !=on [OR]
+    RewriteCond %{HTTP_HOST} ^www\. [NC]
+    RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
+    RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301,NE]
+
+    # Old site pages -> new pages (301). Fill in from the old site's sitemap before launch, one line per page:
+    # RewriteRule ^old-page-path/?$ /new-path [L,R=301]
+    # RewriteRule ^contact-us/?$ /contact [L,R=301]
+    # RewriteRule ^services/hernia/?$ /procedures/inguinal-hernia [L,R=301]
+
     # Redirect Trailing Slashes If Not A Folder...
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_URI} (.+)/$
