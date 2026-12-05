@@ -10,28 +10,28 @@ import type { L } from '../lib/i18n'
  * - No promise of results, no "best surgeon", no "without errors".
  * - Never assume the child's condition ("does your son have...?").
  * - No identifiable child photos; sensitive topics use illustrations only.
- * - Title stays "Consultant of Pediatric & Neonatal Surgery" until confirmed.
+ * - Title (doctor, 5 Dec 2026): "أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة".
  * - Never mention other doctors.
  */
 
 export const doctor = {
   name: { ar: 'د. خالد صلاح', en: 'Dr. Khaled Salah' } as L,
-  title: { ar: 'استشاري جراحة الأطفال وحديثي الولادة', en: 'Consultant of Pediatric & Neonatal Surgery' } as L,
+  title: { ar: 'أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة', en: 'Professor of Pediatric & Neonatal Surgery, Cairo University' } as L,
   promise: {
-    ar: 'جرّاح أطفال في التجمع بيشرح لحضرتك كل خطوة قبل ما تقرر: من الطهارة لحد أدق العمليات، بوضوح ومن غير استعجال.',
-    en: 'A pediatric surgeon in New Cairo who walks you through every step before you decide: from circumcision to the most delicate procedures, calmly and without rush.',
+    ar: 'جرّاح أطفال بيشرح لحضرتك كل خطوة قبل ما تقرر: من الطهارة لحد أدق العمليات، بوضوح ومن غير استعجال.',
+    en: 'A pediatric surgeon who walks you through every step before you decide: from circumcision to the most delicate procedures, calmly and without rush.',
   } as L,
 }
 
-/** Branch details confirmed by Dr. Khaled on 2026-12-04: one number per branch, Settlement is Aspects Clinica (no Oveo) plus Health Care City, New Cairo, by appointment Sat & Wed 10–12. */
+/** Branch details confirmed by Dr. Khaled (4–5 Dec 2026): one number per branch; Settlement = Aspects Clinica only, 3 days a week; Giza 2 days a week. Booking required, entry by order of arrival. */
 export const branches = [
   {
     id: 'tagamoa',
     primary: true,
     name: { ar: 'فرع التجمع الخامس', en: 'Fifth Settlement Branch' } as L,
     area: { ar: 'التجمع الخامس · القاهرة الجديدة', en: 'Fifth Settlement · New Cairo' } as L,
-    address: { ar: 'أسبكتس كلينيكا وهيلث كير سيتى، التجمع الخامس', en: 'Aspects Clinica and Health Care City, Fifth Settlement' } as L,
-    hours: { ar: 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م · هيلث كير سيتى (بالحجز المسبق): السبت والأربعاء 10–12 ظهرًا', en: 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm · Health Care City (by appointment): Sat & Wed 10 am–12 pm' } as L,
+    address: { ar: 'أسبكتس كلينيكا، التجمع الخامس', en: 'Aspects Clinica, Fifth Settlement' } as L,
+    hours: { ar: 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م', en: 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm' } as L,
     whatsapp: '201500380387',
     phone: '+20 150 038 0387',
     map: 'https://www.google.com/maps/search/?api=1&query=Aspects+Clinica+Fifth+Settlement',
@@ -116,9 +116,9 @@ export const surgeries: Surgery[] = [
     slug: 'inguinal-hernia',
     index: '02',
     tone: '#ffc83d',
-    name: { ar: 'الفتق الإربي', en: 'Inguinal Hernia' },
+    name: { ar: 'الفتق الإربى عند الأولاد', en: 'Inguinal Hernia in Boys' },
     short: { ar: 'بنفهّم حضرتك العملية خطوة بخطوة قبل أي قرار، من الشكل والأعراض لحد التعافي.', en: 'We walk you through the operation step by step before any decision, from signs to recovery.' },
-    hero: { ar: 'الفتق الإربي، مفهوم قبل ما يتقرر', en: 'Inguinal hernia, understood before decided' },
+    hero: { ar: 'الفتق الإربى عند الأولاد، مفهوم قبل ما يتقرر', en: 'Inguinal hernia in boys, understood before decided' },
     what: {
       ar: 'الفتق الإربي من أشهر العمليات في جراحة الأطفال، وأكتر سؤال بيوصلنا: هل العملية خطيرة؟ دور الكشف إن حضرتك تفهم الحالة وتعرف كل خطوة، وتاخد القرار وانت مطمّن.',
       en: 'Inguinal hernia repair is among the most common operations in pediatric surgery, and the question we hear most is: is it dangerous? The consultation is there so you understand the condition and every step, and decide with peace of mind.',
@@ -147,8 +147,38 @@ export const surgeries: Surgery[] = [
     ],
   },
   {
-    slug: 'undescended-testis',
+    slug: 'inguinal-hernia-girls',
     index: '03',
+    tone: '#7cc4ee',
+    name: { ar: 'الفتق الإربى عند البنات', en: 'Inguinal Hernia in Girls' },
+    short: { ar: 'فتق البنات ليه تفاصيل مختلفة عن الأولاد، أهمها المبيض. بنشرحها لحضرتك خطوة بخطوة قبل أى قرار.', en: 'A hernia in girls has its own details, the ovary above all. We explain them step by step before any decision.' },
+    hero: { ar: 'الفتق الإربى عند البنات، بوضوح وفى وقته', en: 'Inguinal hernia in girls, clearly and in good time' },
+    what: {
+      ar: 'الفتق الإربى أقل عند البنات منه عند الأولاد، لكن ليه خصوصية: أحيانًا المبيض هو اللى بينزل فى الفتق، وده بيخلى توقيت العملية مهم. فى الكشف بنفحص الطفلة ونشرح لحضرتك الحالة والتوقيت وطريقة العملية، بجرح صغير أو بالمنظار.',
+      en: 'Inguinal hernia is less common in girls than in boys, but it has one particular point: sometimes it is the ovary that slips into the hernia, which makes timing important. At the consultation we examine your daughter and explain the condition, the timing and the operation, through a small cut or by laparoscopy.',
+    },
+    signs: [
+      { ar: 'شكل الفتق عند البنات', en: 'What a hernia looks like in girls' },
+      { ar: 'المبيض فى الفتق: ليه التوقيت مهم', en: 'The ovary in the hernia: why timing matters' },
+      { ar: 'فحص الناحية التانية', en: 'Checking the other side' },
+      { ar: 'التعافى والرجوع للحياة الطبيعية', en: 'Recovery and getting back to normal' },
+    ],
+    approach: [
+      { ar: 'فيديو شرح من الدكتور قبل الكشف', en: 'An explainer video from the doctor before you visit' },
+      { ar: 'خطة مكتوبة لحالة بنتك', en: 'A written plan for your daughter' },
+      { ar: 'متابعة بعد 24 و72 ساعة', en: 'Follow-up at 24 and 72 hours' },
+    ],
+    steps: [
+      { t: { ar: 'الكشف والفحص', en: 'Examination' }, d: { ar: 'تشخيص واضح وإجابة كل أسئلة حضرتك.', en: 'A clear diagnosis and every question answered.' } },
+      { t: { ar: 'خطة العملية', en: 'Surgical plan' }, d: { ar: 'التوقيت والتخدير والمستشفى مكتوبين.', en: 'Timing, anesthesia and hospital in writing.' } },
+      { t: { ar: 'يوم العملية', en: 'Surgery day' }, d: { ar: 'فريق متخصص فى تخدير الأطفال.', en: 'A team specialized in pediatric anesthesia.' } },
+      { t: { ar: 'التعافى', en: 'Recovery' }, d: { ar: 'تعليمات واضحة ومتابعة لحد ما ترجع لطبيعتها.', en: 'Clear instructions and follow-up until she is back to normal.' } },
+    ],
+    faqs: [],
+  },
+  {
+    slug: 'undescended-testis',
+    index: '04',
     tone: '#7cc4ee',
     name: { ar: 'الخصية المعلقة', en: 'Undescended Testis' },
     short: { ar: 'خطة لكل حالة، وإجابة واضحة على أسئلة المستقبل اللي بتشغل الأهل.', en: 'A plan for each case, and clear answers to the questions about the future that worry parents.' },
@@ -181,7 +211,7 @@ export const surgeries: Surgery[] = [
   },
   {
     slug: 'hypospadias',
-    index: '04',
+    index: '05',
     tone: '#7cc4ee',
     name: { ar: 'الإحليل السفلي', en: 'Hypospadias' },
     short: { ar: 'خبرة في العمليات الدقيقة، وخطة مخصصة لكل حالة، ونوريك حالات شبهها بموافقة أصحابها.', en: 'Experience in delicate repairs, a tailored plan for every case, and similar cases shown with consent.' },
@@ -216,14 +246,14 @@ export const surgeries: Surgery[] = [
 
 export const journey = [
   { k: '01', t: { ar: 'أول رسالة', en: 'First message' }, d: { ar: 'رد خلال 15 دقيقة، وسؤال واحد: أنهي فرع أقرب لحضرتك؟', en: 'A reply within 15 minutes, and one question: which branch is closer to you?' } },
-  { k: '02', t: { ar: 'قبل الكشف', en: 'Before the visit' }, d: { ar: 'تأكيد الميعاد وتذكير، ومعاه فيديو شرح من الدكتور لو حابب.', en: 'Confirmation and a reminder, with an explainer video from the doctor if you like.' } },
+  { k: '02', t: { ar: 'قبل الكشف', en: 'Before the visit' }, d: { ar: 'تأكيد الحجز وتذكير، والدخول يوم الكشف بأسبقية الحضور. ومعاه فيديو شرح من الدكتور لو حابب.', en: 'Booking confirmation and a reminder; on the day you are seen in order of arrival. With an explainer video from the doctor if you like.' } },
   { k: '03', t: { ar: 'في الكشف', en: 'At the consultation' }, d: { ar: 'شرح واضح، وتخرج بورقة: الخطوات والتخدير والتكلفة والميعاد.', en: 'A calm explanation, and you leave with a sheet: steps, anesthesia, cost and date.' } },
   { k: '04', t: { ar: 'بعد العملية', en: 'After surgery' }, d: { ar: 'رسالة متابعة تاني يوم، وخط مفتوح لأي سؤال.', en: 'A follow-up message the next day, and an open line for any question.' } },
   { k: '05', t: { ar: 'بعد أسبوع', en: 'One week later' }, d: { ar: 'زيارة اطمئنان، ورأي حضرتك بيساعد عيلة تانية تلاقينا.', en: 'A check-up visit, and your feedback helps another family find us.' } },
 ]
 
 export const generalFaqs = [
-  { q: { ar: 'إزاي أحجز كشف؟', en: 'How do I book a consultation?' }, a: { ar: 'من زرار الحجز لأي فرع، أو واتساب مباشرة. بنرد خلال 15 دقيقة في مواعيد العمل.', en: 'Use the booking button for either branch, or WhatsApp us directly. We reply within 15 minutes during working hours.' } },
+  { q: { ar: 'إزاي أحجز كشف؟', en: 'How do I book a consultation?' }, a: { ar: 'الحجز المسبق لازم، من زرار الحجز لأى فرع أو واتساب مباشرة. يوم الكشف الدخول بيكون بأسبقية الحضور، مش بميعاد بالساعة. بنرد خلال 15 دقيقة فى مواعيد العمل.', en: 'Booking ahead is required, through the booking button for either branch or directly on WhatsApp. On the day, patients are seen in order of arrival, not at a set time. We reply within 15 minutes during working hours.' } },
   { q: { ar: 'ليه الأسعار مش مكتوبة على الموقع؟', en: 'Why aren\'t prices listed on the site?' }, a: { ar: 'لأن كل حالة ليها خطتها. التكلفة بتتقال بوضوح في الكشف أو في رسالة خاصة، قبل أي اتفاق.', en: 'Because every case has its own plan. Costs are shared clearly at the consultation or in a private message, before anything is agreed.' } },
   { q: { ar: 'إيه الفرق بين فرع التجمع وفرع الجيزة؟', en: 'What is the difference between the branches?' }, a: { ar: 'نفس الدكتور ونفس طريقة الشرح والمتابعة. اختار الأقرب لحضرتك.', en: 'Same doctor, same way of explaining and following up. Choose whichever is closer to you.' } },
   { q: { ar: 'بتستقبلوا حالات من محافظات تانية أو من بره مصر؟', en: 'Do you see families from other governorates or abroad?' }, a: { ar: 'أيوه. ممكن نبدأ باستشارة أونلاين ونرتّب الزيارة والعملية على مواعيد سفر حضرتك.', en: 'Yes. We can begin with an online consultation and arrange the visit and surgery around your travel.' } },

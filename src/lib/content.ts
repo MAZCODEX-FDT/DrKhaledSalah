@@ -78,11 +78,12 @@ function seed(): ContentDB {
     doctor: {
       ...seedDoctor,
       bio: {
-        ar: 'أكتر من 17 سنة في جراحة الأطفال وحديثي الولادة، وقناة بيتعلم منها أكتر من 100 ألف أب وأم.',
-        en: 'Over 17 years in pediatric and neonatal surgery, and a channel more than 100,000 parents learn from.',
+        ar: 'أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة، بخبرة 17 سنة وأكتر من 30 بحث علمى منشور، وقناة بيتعلم منها أكتر من 100 ألف أب وأم.',
+        en: 'Professor of pediatric and neonatal surgery at Cairo University, with 17 years of experience, more than 30 published papers, and a channel more than 100,000 parents learn from.',
       },
       highlights: [
         { ar: '+17 سنة في جراحة الأطفال وحديثي الولادة', en: '17+ years in pediatric & neonatal surgery' },
+        { ar: 'أكتر من 30 بحث علمى منشور', en: '30+ published research papers' },
         { ar: 'فرعين: التجمع الخامس والجيزة', en: 'Two branches: New Cairo and Giza' },
         { ar: 'شرح مكتوب قبل أي قرار', en: 'A written explanation before any decision' },
       ],
@@ -168,15 +169,28 @@ function withStock(input: ContentDB): ContentDB {
 /** Brings content saved by an older version of the site up to date (fills new fields, refreshes sample illustrations). */
 /** Wording the clinic retired (the «هادي / بهدوء» family): swapped in content saved before the change. */
 const RETIRED_WORDING: [string, string][] = [
-  ['Aspects Clinica و eterna Oveo Plaza، التجمع الخامس', 'أسبكتس كلينيكا وهيلث كير سيتى، التجمع الخامس'],
-  ['أسبكتس كلينيكا وإيتيرنا أوفيو بلازا، التجمع الخامس', 'أسبكتس كلينيكا وهيلث كير سيتى، التجمع الخامس'],
-  ['Aspects Clinica and eterna Oveo Plaza, Fifth Settlement', 'Aspects Clinica and Health Care City, Fifth Settlement'],
-  ['السبت إلى الخميس · بالحجز المسبق', 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م · هيلث كير سيتى (بالحجز المسبق): السبت والأربعاء 10–12 ظهرًا'],
-  ['Saturday to Thursday · by appointment', 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm · Health Care City (by appointment): Sat & Wed 10 am–12 pm'],
-  ['أسبكتس كلينيكا، التجمع الخامس', 'أسبكتس كلينيكا وهيلث كير سيتى، التجمع الخامس'],
-  ['Aspects Clinica, Fifth Settlement', 'Aspects Clinica and Health Care City, Fifth Settlement'],
-  ['الأحد 7–10 م · الاثنين 9–12 ظهرًا · الخميس 5–8 م', 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م · هيلث كير سيتى (بالحجز المسبق): السبت والأربعاء 10–12 ظهرًا'],
-  ['Sun 7–10 pm · Mon 9 am–12 pm · Thu 5–8 pm', 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm · Health Care City (by appointment): Sat & Wed 10 am–12 pm'],
+  // Health Care City dropped (Hagar, 5 Dec 2026): Settlement is Aspects Clinica only, 3 days a week
+  ['أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م · هيلث كير سيتى (بالحجز المسبق): السبت والأربعاء 10–12 ظهرًا', 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م'],
+  ['Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm · Health Care City (by appointment): Sat & Wed 10 am–12 pm', 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm'],
+  ['أسبكتس كلينيكا وهيلث كير سيتى، التجمع الخامس', 'أسبكتس كلينيكا، التجمع الخامس'],
+  ['Aspects Clinica and Health Care City, Fifth Settlement', 'Aspects Clinica, Fifth Settlement'],
+  // Doctor's edits, 5 Dec 2026: new title, no area in the promise, booking needed but entry by order of arrival
+  ['استشاري جراحة الأطفال وحديثي الولادة', 'أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة'],
+  ['Consultant of Pediatric & Neonatal Surgery', 'Professor of Pediatric & Neonatal Surgery, Cairo University'],
+  ['جرّاح أطفال في التجمع بيشرح', 'جرّاح أطفال بيشرح'],
+  ['A pediatric surgeon in New Cairo who', 'A pediatric surgeon who'],
+  ['من زرار الحجز لأي فرع، أو واتساب مباشرة. بنرد خلال 15 دقيقة في مواعيد العمل.', 'الحجز المسبق لازم، من زرار الحجز لأى فرع أو واتساب مباشرة. يوم الكشف الدخول بيكون بأسبقية الحضور، مش بميعاد بالساعة. بنرد خلال 15 دقيقة فى مواعيد العمل.'],
+  ['Use the booking button for either branch, or WhatsApp us directly. We reply within 15 minutes during working hours.', 'Booking ahead is required, through the booking button for either branch or directly on WhatsApp. On the day, patients are seen in order of arrival, not at a set time. We reply within 15 minutes during working hours.'],
+  ['وهنرتب ميعاد تاني يناسب حضرتك.', 'وهننقل الحجز ليوم تانى يناسب حضرتك.'],
+  ['and we will arrange another time that suits you.', 'and we will move your booking to another day that suits you.'],
+  ['تأكيد الميعاد وتذكير، ومعاه فيديو', 'تأكيد الحجز وتذكير، والدخول يوم الكشف بأسبقية الحضور. ومعاه فيديو'],
+  ['Aspects Clinica و eterna Oveo Plaza، التجمع الخامس', 'أسبكتس كلينيكا، التجمع الخامس'],
+  ['أسبكتس كلينيكا وإيتيرنا أوفيو بلازا، التجمع الخامس', 'أسبكتس كلينيكا، التجمع الخامس'],
+  ['Aspects Clinica and eterna Oveo Plaza, Fifth Settlement', 'Aspects Clinica, Fifth Settlement'],
+  ['السبت إلى الخميس · بالحجز المسبق', 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م'],
+  ['Saturday to Thursday · by appointment', 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm'],
+  ['الأحد 7–10 م · الاثنين 9–12 ظهرًا · الخميس 5–8 م', 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م'],
+  ['Sun 7–10 pm · Mon 9 am–12 pm · Thu 5–8 pm', 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm'],
   ['أكتر من 15 سنة في جراحة', 'أكتر من 17 سنة في جراحة'],
   ['+15 سنة في جراحة', '+17 سنة في جراحة'],
   ['Over 15 years in', 'Over 17 years in'],
@@ -200,21 +214,26 @@ function retireWording<T>(v: T): T {
 }
 
 
-const CONTENT_REV = 2
+const CONTENT_REV = 3
 const oldSeedQuestions = new Map([...baseSurgeries, ...extraSurgeries].map(s => [s.slug, new Set(s.faqs.map(f => f.q.ar))]))
 const scheduledSlugs = new Set(scheduledArticles.map(a => a.slug))
 /**
  * Built-in copy updates, each applied once, keeping anything the clinic wrote itself:
- * 1 = full procedure answers + new articles, 2 = the scheduled articles (Dec 2026 to Dec 2027).
+ * 1 = full procedure answers + new articles, 2 = the scheduled articles (Dec 2026 to Dec 2027),
+ * 3 = the doctor's edits of 5 Dec 2026 (title, bio, services order, girls' hernia page, neck cysts, booking by order of arrival).
  */
 function withContentRev(d: ContentDB, s: ContentDB): ContentDB {
   const rev = d.contentRev ?? 0
   if (rev >= CONTENT_REV) return d
+  return rev >= 2 ? withDoctorEdits(d, s) : withDoctorEdits(withEarlierRevs(d, s, rev), s)
+}
+
+function withEarlierRevs(d: ContentDB, s: ContentDB, rev: number): ContentDB {
   const have = new Set(d.articles.map(a => a.slug))
   const missing = s.articles.filter(a => !have.has(a.slug)).map(a => ({ ...a, image: null }))
   // scheduled articles go on top (newest first), the rest at the end as before
   const articles = [...missing.filter(a => scheduledSlugs.has(a.slug)), ...d.articles, ...missing.filter(a => !scheduledSlugs.has(a.slug))]
-  if (rev >= 1) return { ...d, articles, contentRev: CONTENT_REV }
+  if (rev >= 1) return { ...d, articles, contentRev: 2 }
   const surgeries = d.surgeries.map(x => {
     const full = s.surgeries.find(y => y.slug === x.slug)
     if (!full || !procedureFaqs[x.slug]) return x
@@ -222,7 +241,54 @@ function withContentRev(d: ContentDB, s: ContentDB): ContentDB {
     const own = x.faqs.filter(f => !old.has(f.q.ar))
     return { ...x, faqs: [...full.faqs, ...own] }
   })
-  return { ...d, surgeries, articles, contentRev: CONTENT_REV }
+  return { ...d, surgeries, articles, contentRev: 2 }
+}
+
+/** Services the doctor wants on top (5 Dec 2026), in this order; the rest keep the clinic's own order. */
+const TOP_SERVICES = ['circumcision', 'inguinal-hernia', 'inguinal-hernia-girls', 'undescended-testis', 'hypospadias', 'appendicitis']
+
+/** Dr. Khaled's edits of 5 Dec 2026. Text the clinic already rewrote itself is kept. */
+function withDoctorEdits(d: ContentDB, s: ContentDB): ContentDB {
+  const seedOf = (slug: string) => s.surgeries.find(x => x.slug === slug)
+  let surgeries = d.surgeries.filter(x => x.slug !== 'varicocele').map(x => {
+    const seedX = seedOf(x.slug)
+    if (!seedX) return x
+    if (x.slug === 'inguinal-hernia' && x.name.ar === 'الفتق الإربي') return { ...x, name: seedX.name, hero: seedX.hero }
+    if (x.slug === 'neck-swellings') {
+      const what = x.what.ar.includes('الخيشومى') ? x.what : seedX.what
+      const signs = x.signs.some(g => g.ar.includes('الخيشومى')) ? x.signs : seedX.signs
+      const extra = seedX.faqs.filter(f => f.q.ar.includes('الليمفاوى') && !x.faqs.some(g => g.q.ar === f.q.ar))
+      return { ...x, what, signs, faqs: [...x.faqs, ...extra] }
+    }
+    return x
+  })
+  const girls = seedOf('inguinal-hernia-girls')
+  if (girls && !surgeries.some(x => x.slug === girls.slug)) surgeries.push(girls)
+  const rank = (slug: string) => { const i = TOP_SERVICES.indexOf(slug); return i < 0 ? TOP_SERVICES.length : i }
+  surgeries = surgeries.map((x, i) => [x, i] as const).sort((a, b) => rank(a[0].slug) - rank(b[0].slug) || a[1] - b[1]).map(([x], i) => ({ ...x, index: String(i + 1).padStart(2, '0') }))
+
+  const doc = d.doctor
+  const oldStory = doc.story.ar.includes('بيستقبل الأهالي في التجمع الخامس والجيزة. من أول كشف') && !doc.story.ar.includes('قصر العينى')
+  const oldTimeline = doc.timeline.some(m => m.d.ar.includes('جهة التدريب (يتأكد من الدكتور)'))
+  const oldBio = doc.bio.ar.startsWith('أكتر من 17 سنة في جراحة الأطفال') || doc.bio.ar.startsWith('أكتر من 15 سنة في جراحة الأطفال')
+  const oldHighlights = !doc.highlights.some(h => h.ar.includes('بحث'))
+  const doctor = {
+    ...doc,
+    story: oldStory ? s.doctor.story : doc.story,
+    timeline: oldTimeline ? s.doctor.timeline : doc.timeline,
+    bio: oldBio ? s.doctor.bio : doc.bio,
+    highlights: oldHighlights ? s.doctor.highlights : doc.highlights,
+  }
+
+  const arrival = s.faqs.find(f => f.q.ar === 'هل الكشف بميعاد محدد بالساعة؟')
+  let faqs = d.faqs
+  if (arrival && !faqs.some(f => f.q.ar === arrival.q.ar)) {
+    const cat = d.faqCategories.some(c => c.id === 'booking') ? 'booking' : arrival.category
+    const at = faqs.findIndex(f => f.q.ar === 'إزاي أحجز كشف؟')
+    const item = { ...arrival, category: cat }
+    faqs = at < 0 ? [item, ...faqs] : [...faqs.slice(0, at + 1), item, ...faqs.slice(at + 1)]
+  }
+  return { ...d, doctor, surgeries, faqs, contentRev: CONTENT_REV }
 }
 
 function upgrade(d: ContentDB | null): ContentDB | null {

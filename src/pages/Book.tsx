@@ -43,7 +43,7 @@ export default function Book() {
   return (
     <>
       <PageHero eyebrow={t(ui.nav.book)} title={lang === 'ar' ? 'خلّينا نتكلم الأول' : 'Let\'s talk first'}>
-        {lang === 'ar' ? 'سيب بياناتك ونرد على حضرتك خلال 15 دقيقة في مواعيد العمل. التكلفة والتفاصيل بتتقال في رسالة خاصة.' : 'Leave your details and we\'ll reply within 15 minutes during working hours. Costs and details are shared privately.'}
+        {lang === 'ar' ? 'سيب بياناتك ونرد على حضرتك خلال 15 دقيقة في مواعيد العمل. التكلفة والتفاصيل بتتقال في رسالة خاصة. الحجز المسبق لازم، والدخول يوم الكشف بأسبقية الحضور.' : 'Leave your details and we\'ll reply within 15 minutes during working hours. Costs and details are shared privately. Booking ahead is required, and on the day patients are seen in order of arrival.'}
       </PageHero>
       <section className="bg-cloud py-24 text-ink">
         <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-[1.4fr_1fr]">

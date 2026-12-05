@@ -29,6 +29,27 @@ type Draft = Omit<Surgery, 'index' | 'approach' | 'steps' | 'tone'> & { op: L; t
 
 const drafts: Draft[] = [
   {
+    slug: 'appendicitis',
+    op: { ar: 'العملية', en: 'Surgery' },
+    name: { ar: 'الزائدة الدودية', en: 'Appendicitis' },
+    short: { ar: 'تقييم سريع وشرح واضح للأهل، بالمنظار أو الجراحة المفتوحة حسب الحالة.', en: 'Prompt assessment and a clear explanation, by laparoscopy or open surgery as suits the case.' },
+    hero: { ar: 'الزائدة عند الأطفال، بوضوح وسرعة', en: 'Appendicitis in children, clearly and promptly' },
+    what: {
+      ar: 'ألم البطن عند الأطفال ليه أسباب كتير، والزائدة واحدة منها. التقييم بيعتمد على الكشف والتحاليل والأشعة، ولو العملية لازمة بنشرح لحضرتك الطريقة والتعافي قبل ما نبدأ.',
+      en: 'Abdominal pain in children has many causes, and appendicitis is one. Assessment relies on examination, tests and imaging, and if surgery is needed we explain the method and recovery before we begin.',
+    },
+    signs: [
+      { ar: 'إزاي بيتشخص التهاب الزائدة', en: 'How appendicitis is diagnosed' },
+      { ar: 'المنظار ولا الجراحة المفتوحة', en: 'Laparoscopy or open surgery' },
+      { ar: 'مدة البقاء في المستشفى', en: 'Length of hospital stay' },
+      { ar: 'الرجوع للمدرسة والرياضة', en: 'Returning to school and sport' },
+    ],
+    faqs: [
+      { q: { ar: 'إمتى ألم البطن يستدعي طوارئ؟', en: 'When does tummy pain need emergency care?' }, a: urgent },
+      { q: { ar: 'هل العملية بالمنظار؟', en: 'Is it done by laparoscopy?' }, a: { ar: 'الطريقة بتتحدد حسب الحالة، والدكتور بيشرح لحضرتك الفرق قبل العملية.', en: 'The method depends on the case, and the doctor explains the difference before surgery.' } },
+    ],
+  },
+  {
     slug: 'umbilical-hernia',
     op: { ar: 'العملية', en: 'Surgery' },
     name: { ar: 'فتق السرة', en: 'Umbilical Hernia' },
@@ -113,27 +134,6 @@ const drafts: Draft[] = [
     ],
   },
   {
-    slug: 'appendicitis',
-    op: { ar: 'العملية', en: 'Surgery' },
-    name: { ar: 'الزائدة الدودية', en: 'Appendicitis' },
-    short: { ar: 'تقييم سريع وشرح واضح للأهل، بالمنظار أو الجراحة المفتوحة حسب الحالة.', en: 'Prompt assessment and a clear explanation, by laparoscopy or open surgery as suits the case.' },
-    hero: { ar: 'الزائدة عند الأطفال، بوضوح وسرعة', en: 'Appendicitis in children, clearly and promptly' },
-    what: {
-      ar: 'ألم البطن عند الأطفال ليه أسباب كتير، والزائدة واحدة منها. التقييم بيعتمد على الكشف والتحاليل والأشعة، ولو العملية لازمة بنشرح لحضرتك الطريقة والتعافي قبل ما نبدأ.',
-      en: 'Abdominal pain in children has many causes, and appendicitis is one. Assessment relies on examination, tests and imaging, and if surgery is needed we explain the method and recovery before we begin.',
-    },
-    signs: [
-      { ar: 'إزاي بيتشخص التهاب الزائدة', en: 'How appendicitis is diagnosed' },
-      { ar: 'المنظار ولا الجراحة المفتوحة', en: 'Laparoscopy or open surgery' },
-      { ar: 'مدة البقاء في المستشفى', en: 'Length of hospital stay' },
-      { ar: 'الرجوع للمدرسة والرياضة', en: 'Returning to school and sport' },
-    ],
-    faqs: [
-      { q: { ar: 'إمتى ألم البطن يستدعي طوارئ؟', en: 'When does tummy pain need emergency care?' }, a: urgent },
-      { q: { ar: 'هل العملية بالمنظار؟', en: 'Is it done by laparoscopy?' }, a: { ar: 'الطريقة بتتحدد حسب الحالة، والدكتور بيشرح لحضرتك الفرق قبل العملية.', en: 'The method depends on the case, and the doctor explains the difference before surgery.' } },
-    ],
-  },
-  {
     slug: 'intussusception',
     op: { ar: 'العلاج', en: 'Treatment' },
     name: { ar: 'انغلاف الأمعاء', en: 'Intussusception' },
@@ -155,41 +155,20 @@ const drafts: Draft[] = [
     ],
   },
   {
-    slug: 'varicocele',
-    op: { ar: 'العملية', en: 'Surgery' },
-    name: { ar: 'دوالي الخصية للمراهقين', en: 'Adolescent Varicocele' },
-    short: { ar: 'تقييم دوالي الخصية في سن المراهقة، ومتى تكون المتابعة كافية.', en: 'Assessing varicocele in adolescents, and when monitoring is enough.' },
-    hero: { ar: 'دوالي الخصية في سن المراهقة', en: 'Varicocele in adolescence' },
-    what: {
-      ar: 'دوالي الخصية بتظهر غالبًا في سن المراهقة. مش كل الحالات محتاجة عملية. الكشف والأشعة بيحددوا الدرجة، وبنشرح للأهل وللشاب نفسه الخيارات بوضوح.',
-      en: 'Varicocele usually appears in adolescence. Not every case needs surgery. Examination and ultrasound define the grade, and we explain the options calmly to parents and to the young person.',
-    },
-    signs: [
-      { ar: 'درجات الدوالي', en: 'Grades of varicocele' },
-      { ar: 'المتابعة ولا العملية', en: 'Monitoring or surgery' },
-      { ar: 'طرق العملية المختلفة', en: 'Surgical approaches' },
-      { ar: 'الرياضة بعد العملية', en: 'Sport after surgery' },
-    ],
-    faqs: [
-      { q: { ar: 'هل كل دوالي محتاجة عملية؟', en: 'Does every varicocele need surgery?' }, a: { ar: 'لأ. القرار بيتاخد حسب الدرجة ونتيجة الأشعة، والدكتور بيشرح السبب في الحالتين.', en: 'No. It depends on the grade and the ultrasound, and the doctor explains the reasoning either way.' } },
-      { q: { ar: 'العملية بالمنظار؟', en: 'Is it done by laparoscopy?' }, a: { ar: 'فيه أكتر من طريقة، وبتتشرح مميزات كل واحدة في الكشف.', en: 'There is more than one approach, and the pros of each are explained at the consultation.' } },
-    ],
-  },
-  {
     slug: 'neck-swellings',
     op: { ar: 'العملية', en: 'Surgery' },
     name: { ar: 'أكياس وتورّمات الرقبة', en: 'Neck Cysts & Swellings' },
     short: { ar: 'تقييم أكياس وتورّمات الرقبة عند الأطفال، بشرح واضح لكل خطوة.', en: 'Assessing neck cysts and swellings in children, with every step explained.' },
     hero: { ar: 'تورّمات الرقبة، مفهومة قبل أي قرار', en: 'Neck swellings, understood before any decision' },
     what: {
-      ar: 'تورّمات الرقبة عند الأطفال ليها أسباب مختلفة، منها الغدد الليمفاوية والأكياس الخلقية. التقييم بالكشف والأشعة بيحدد النوع، وبنشرح لحضرتك هل محتاج متابعة ولا تدخل.',
-      en: 'Neck swellings in children have different causes, including lymph nodes and congenital cysts. Examination and ultrasound define the type, and we explain whether it needs monitoring or treatment.',
+      ar: 'تورّمات الرقبة عند الأطفال ليها أسباب مختلفة: الغدد الليمفاوية، والكيس الدرقى اللسانى فى نص الرقبة، والكيس أو الشق الخيشومى فى جنبها، والتشوهات الليمفاوية. التقييم بالكشف والأشعة بيحدد النوع، وبنشرح لحضرتك هل محتاج متابعة ولا تدخل.',
+      en: 'Neck swellings in children have different causes: lymph nodes, a thyroglossal duct cyst in the middle of the neck, a branchial cyst or sinus on its side, and lymphatic malformations. Examination and ultrasound define the type, and we explain whether it needs monitoring or treatment.',
     },
     signs: [
-      { ar: 'أنواع تورّمات الرقبة', en: 'Types of neck swelling' },
-      { ar: 'الأشعة المطلوبة', en: 'Which scans are needed' },
+      { ar: 'الكيس الدرقى اللسانى', en: 'Thyroglossal duct cyst' },
+      { ar: 'الكيس الخيشومى', en: 'Branchial cyst' },
+      { ar: 'التشوهات الليمفاوية', en: 'Lymphatic malformation' },
       { ar: 'إمتى بيحتاج استئصال', en: 'When removal is advised' },
-      { ar: 'شكل الجرح بعد العملية', en: 'The scar after surgery' },
     ],
     faqs: [
       { q: { ar: 'هل كل تورّم في الرقبة محتاج عملية؟', en: 'Does every neck swelling need surgery?' }, a: { ar: 'لأ. كتير منها بيتابع بس. الكشف والأشعة بيحددوا، والدكتور بيشرح السبب.', en: 'No. Many only need monitoring. Examination and imaging decide, and the doctor explains why.' } },
