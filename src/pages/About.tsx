@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, MessageCircle, Quote } from 'lucide-react'
 import PageHero from './PageHero'
 import PromiseStats from '../components/site/PromiseStats'
 import Reveal from '../components/site/Reveal'
+import CareerTimeline from '../components/site/CareerTimeline'
 import DoctorPortrait from '../components/site/DoctorPortrait'
 import SocialIcon from '../components/site/SocialIcon'
 import PlayTiles, { RingBadge } from '../components/site/PlayTiles'
@@ -18,7 +19,6 @@ export default function About() {
   const wide = img(doctor.aboutImage)
   const paragraphs = t(doctor.story ?? { ar: '', en: '' }).split(/\n\s*\n/).filter(Boolean)
   const values = doctor.values ?? []
-  const timeline = doctor.timeline ?? []
   const youtube = socials.find(s => s.platform === 'youtube')
 
   return (
@@ -85,26 +85,7 @@ export default function About() {
       )}
 
       {/* Career */}
-      {timeline.length > 0 && (
-        <section className="bg-cloud py-24 text-ink sm:py-32">
-          <Reveal className="mx-auto grid max-w-7xl gap-14 px-6 lg:grid-cols-[1fr_1.6fr]">
-            <div>
-              <span data-reveal className="pill bg-mist text-blue">{lang === 'ar' ? 'المسيرة' : 'Career'}</span>
-              <h2 data-reveal className="mt-5 font-display text-[clamp(2rem,4vw,3.2rem)] leading-tight text-navy">{lang === 'ar' ? 'خبرة اتبنت خطوة بخطوة' : 'Experience built step by step'}</h2>
-            </div>
-            <ol className="relative space-y-10 border-s-2 border-mist ps-8">
-              {timeline.map((m, i) => (
-                <li key={i} data-reveal data-delay={i * .06} className="relative">
-                  <span className={`absolute -start-[2.6rem] top-1 size-4 rounded-full ring-4 ring-cloud ${i % 2 ? 'bg-blue' : 'bg-gold'}`} />
-                  {m.year && m.year !== '—' && <span className="font-latin text-sm font-semibold text-blue">{m.year}</span>}
-                  <h3 className="font-display text-2xl text-navy">{t(m.t)}</h3>
-                  <p className="mt-1 text-ink/60">{t(m.d)}</p>
-                </li>
-              ))}
-            </ol>
-          </Reveal>
-        </section>
-      )}
+      <CareerTimeline />
 
       {/* Expertise */}
       <section className="bg-mist py-24 text-ink sm:py-28">

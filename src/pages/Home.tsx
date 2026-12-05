@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import Hero from '../components/site/Hero'
 import MeetDoctor from '../components/site/MeetDoctor'
+import CareerTimeline from '../components/site/CareerTimeline'
 import MediaExpand from '../components/site/MediaExpand'
 import PromiseStats from '../components/site/PromiseStats'
 import Procedures from '../components/site/Procedures'
@@ -20,6 +21,7 @@ export default function Home() {
     <>
       <Hero />
       <MeetDoctor />
+      <CareerTimeline more />
       <MediaExpand />
       <PromiseStats />
       <Procedures />
