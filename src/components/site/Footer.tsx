@@ -12,7 +12,7 @@ import { gsap, useGSAP } from '../../lib/smooth'
 
 export default function Footer() {
   const { t, lang } = useI18n()
-  const { branches, doctor, surgeries, socials } = useSite()
+  const { branches, doctor, surgeries, socials, surgical } = useSite()
   const root = useRef<HTMLElement>(null)
   useGSAP(() => {
     gsap.from('[data-f="big"]', {
@@ -62,6 +62,7 @@ export default function Footer() {
             <ul className="text-sm text-cloud/65">
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/about">{t(ui.nav.about)}</Link></li>
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/videos">{t(ui.nav.videos)}</Link></li>
+              {surgical.show && surgical.videos.length > 0 && <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/surgical-videos">{lang === 'ar' ? 'العمليات بالتفصيل' : 'Operations in detail'}</Link></li>}
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/faq">{t(ui.nav.faq)}</Link></li>
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/before-your-visit">{t(ui.nav.guide)}</Link></li>
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/articles">{t(ui.nav.articles)}</Link></li>

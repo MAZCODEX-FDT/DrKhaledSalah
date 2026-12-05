@@ -6,7 +6,7 @@ import type { L } from '../lib/i18n'
  * from Dashboard → Website content → Image library ("Remove sample photos" clears them in one go).
  * Bump STOCK_VERSION when this list changes so browsers swap out older samples.
  */
-export const STOCK_VERSION = 13
+export const STOCK_VERSION = 14
 const hf = (f: string) => `https://d8j0ntlcm91z4.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/hf_${f}.png`
 /** Illustrations made in Canva (brand v2 style), hosted on the same CDN. */
 const cv = (f: string) => `https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/${f}`
@@ -35,7 +35,7 @@ export const stockPhotos: { key: string; target: string; src: string; alt: L }[]
   illo('pyloric-stenosis', '5cdaf0ee-134b-40ac-807b-0deb53688e64.jpg', 'ضيق فتحة المعدة', 'pyloric stenosis'),
   illo('appendicitis', '86686717-8c68-4ac5-ae8e-0fdc5a1fcab8.jpg', 'الزائدة الدودية', 'appendicitis'),
   illo('intussusception', 'e48e1817-2900-4556-b43a-37852860ef88.jpg', 'انغلاف الأمعاء', 'intussusception'),
-  illo('varicocele', '2e708dca-ff7d-47fb-8cf5-24acb01c7485.jpg', 'دوالي الخصية للمراهقين', 'adolescent varicocele'),
+  { key: 'proc-girls-toy', target: 'procedure:inguinal-hernia-girls', src: un('1618842676088-c4d48a6a7c9d'), alt: { ar: 'لعبة حلقات ملونة', en: 'A colourful stacking toy' } },
   illo('neck-swellings', '5c35546b-a11f-4a50-b37e-7832e1a2a2a0.jpg', 'أكياس وتورّمات الرقبة', 'neck cysts and swellings'),
   illo('anorectal-malformations', '35514eb1-ab44-4baf-9a0e-f82b94b85bd2.jpg', 'تشوهات فتحة الشرج الخلقية', 'anorectal malformations'),
   illo('hirschsprung', '9f7cfd2a-19c4-432c-983e-fa4bab5e9439.jpg', 'مرض هيرشسبرونج', 'Hirschsprung disease'),

@@ -44,6 +44,17 @@ class ContentController extends Controller
         return ['added' => $added, 'content' => Documents::get(Documents::CONTENT)];
     }
 
+    public function syncYoutubeSurgical()
+    {
+        try {
+            $added = Sync::youtubeSurgical();
+        } catch (\Throwable $e) {
+            return response()->json(['message' => $e->getMessage(), 'content' => Documents::get(Documents::CONTENT)], 422);
+        }
+
+        return ['added' => $added, 'content' => Documents::get(Documents::CONTENT)];
+    }
+
     public function syncGoogle()
     {
         try {
