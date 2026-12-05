@@ -85,14 +85,14 @@ function seed(): ContentDB {
     doctor: {
       ...seedDoctor,
       bio: {
-        ar: 'أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة، بخبرة 17 سنة وأكتر من 30 بحث علمى منشور، وقناة بيتعلم منها أكتر من 100 ألف أب وأم.',
-        en: 'Professor of pediatric and neonatal surgery at Cairo University, with 17 years of experience, more than 30 published papers, and a channel more than 100,000 parents learn from.',
+        ar: 'أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة، بخبرة 17 سنة وأكتر من 1500 عملية متقدمة وأكتر من 30 بحث علمى منشور، وقناة بيتعلم منها أكتر من 100 ألف أب وأم.',
+        en: 'Professor of pediatric and neonatal surgery at Cairo University, with 17 years of experience, more than 1,500 advanced operations, more than 30 published papers, and a channel more than 100,000 parents learn from.',
       },
       highlights: [
         { ar: '+17 سنة في جراحة الأطفال وحديثي الولادة', en: '17+ years in pediatric & neonatal surgery' },
+        { ar: 'أكتر من 1500 عملية متقدمة', en: '1,500+ advanced operations' },
         { ar: 'أكتر من 30 بحث علمى منشور', en: '30+ published research papers' },
         { ar: 'فرعين: التجمع الخامس والجيزة', en: 'Two branches: New Cairo and Giza' },
-        { ar: 'شرح مكتوب قبل أي قرار', en: 'A written explanation before any decision' },
       ],
       portrait: null,
       heroImage: null,
@@ -276,10 +276,11 @@ function withDoctorEdits(d: ContentDB, s: ContentDB): ContentDB {
   surgeries = surgeries.map((x, i) => [x, i] as const).sort((a, b) => rank(a[0].slug) - rank(b[0].slug) || a[1] - b[1]).map(([x], i) => ({ ...x, index: String(i + 1).padStart(2, '0') }))
 
   const doc = d.doctor
-  const oldStory = doc.story.ar.includes('بيستقبل الأهالي في التجمع الخامس والجيزة. من أول كشف') && !doc.story.ar.includes('قصر العينى')
-  const oldTimeline = doc.timeline.some(m => m.d.ar.includes('جهة التدريب (يتأكد من الدكتور)'))
-  const oldBio = doc.bio.ar.startsWith('أكتر من 17 سنة في جراحة الأطفال') || doc.bio.ar.startsWith('أكتر من 15 سنة في جراحة الأطفال')
-  const oldHighlights = !doc.highlights.some(h => h.ar.includes('بحث'))
+  // seed text (any earlier version) is replaced; text the clinic wrote itself is kept
+  const oldStory = (doc.story.ar.includes('بيستقبل الأهالي في التجمع الخامس والجيزة. من أول كشف') && !doc.story.ar.includes('قصر العينى')) || doc.story.ar.includes('وليه أكتر من 30 بحث منشور فى مجلات علمية متخصصة، أغلبها عن الإحليل السفلى، والفتق الإربى بالمنظار، وتشوهات الشرج الخلقية، والشفة الأرنبية، وجراحات المناظير للأطفال.')
+  const oldTimeline = doc.timeline.some(m => m.d.ar.includes('(يتأكد من الدكتور)'))
+  const oldBio = doc.bio.ar.startsWith('أكتر من 17 سنة في جراحة الأطفال') || doc.bio.ar.startsWith('أكتر من 15 سنة في جراحة الأطفال') || doc.bio.ar.startsWith('أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة، بخبرة 17 سنة وأكتر من 30 بحث')
+  const oldHighlights = !doc.highlights.some(h => h.ar.includes('بحث')) || (doc.highlights.some(h => h.ar === 'شرح مكتوب قبل أي قرار') && !doc.highlights.some(h => h.ar.includes('1500')))
   const doctor = {
     ...doc,
     story: oldStory ? s.doctor.story : doc.story,
