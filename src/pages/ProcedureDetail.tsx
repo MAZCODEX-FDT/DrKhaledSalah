@@ -45,13 +45,13 @@ export default function ProcedureDetail() {
             </div>
             <button type="button" data-reveal onClick={() => document.getElementById('procedure-faq')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
               className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-blue underline-offset-4 hover:underline">
-              {lang === 'ar' ? `الإجابات الكاملة في دليل الأهل تحت (${((n: number) => `${n} ${n >= 3 && n <= 10 ? 'أسئلة' : 'سؤال'}`)(answers.length)})` : `Full answers are in the parents' guide below (${answers.length} questions)`}
+              {lang === 'ar' ? `الإجابات الكاملة فى دليل الأهل تحت (${((n: number) => `${n} ${n >= 3 && n <= 10 ? 'أسئلة' : 'سؤال'}`)(answers.length)})` : `Full answers are in the parents' guide below (${answers.length} questions)`}
               <ArrowDown className="size-4" />
             </button>
           </div>
           <div role="group" aria-label={lang === 'ar' ? 'احجز' : 'Book'} data-reveal className="relative h-fit overflow-hidden rounded-[2rem] bg-navy p-8 text-cloud sm:p-10 lg:sticky lg:top-28">
             <ProcedureArt slug={s.slug} tone={s.tone} className="absolute -end-24 -top-24 size-80 opacity-60" />
-            <h2 className="relative font-display text-2xl font-light">{lang === 'ar' ? 'اللي هتلاقيه معانا' : 'What you can expect'}</h2>
+            <h2 className="relative font-display text-2xl font-light">{lang === 'ar' ? 'اللى هتلاقيه معانا' : 'What you can expect'}</h2>
             <ul className="relative mt-6 space-y-4">
               {s.approach.map((a, i) => (
                 <li key={i} className="flex gap-3 text-cloud/80"><Check className="mt-1 size-4 shrink-0 text-gold" />{t(a)}</li>
@@ -77,11 +77,11 @@ export default function ProcedureDetail() {
         <section id="procedure-faq" className="scroll-mt-24 bg-white py-20 text-ink sm:py-28">
           <div className="mx-auto max-w-7xl px-6">
             <p className="eyebrow mb-4 text-blue">{lang === 'ar' ? 'دليل الأهل' : "Parents' guide"}</p>
-            <h2 className="max-w-3xl font-display text-[clamp(1.9rem,4vw,3.2rem)] leading-tight">{lang === 'ar' ? `كل اللي محتاج تعرفه عن ${t(s.name)}` : `Everything you need to know about ${t(s.name)}`}</h2>
+            <h2 className="max-w-3xl font-display text-[clamp(1.9rem,4vw,3.2rem)] leading-tight">{lang === 'ar' ? `كل اللى محتاج تعرفه عن ${t(s.name)}` : `Everything you need to know about ${t(s.name)}`}</h2>
             <p className="mt-4 max-w-2xl text-lg text-ink/60">{lang === 'ar' ? 'من أول ما تلاحظ العلامات، لحد الرجوع للبيت والمتابعة.' : 'From the first signs you notice to coming home and follow-up.'}</p>
             <div className="mt-12 grid gap-10 lg:grid-cols-[18rem_1fr] lg:gap-16">
               <nav aria-label={lang === 'ar' ? 'محتوى الدليل' : 'Guide contents'} className="hidden h-fit lg:sticky lg:top-28 lg:block">
-                <p className="mb-4 text-sm font-semibold text-ink/50">{lang === 'ar' ? 'في الصفحة دي' : 'On this page'}</p>
+                <p className="mb-4 text-sm font-semibold text-ink/50">{lang === 'ar' ? 'فى الصفحة دى' : 'On this page'}</p>
                 <ol className="space-y-1 border-s-2 border-sky">
                   {answers.map((f, i) => (
                     <li key={f.id}>
@@ -105,7 +105,7 @@ export default function ProcedureDetail() {
                     </div>
                   </article>
                 ))}
-                <p className="pt-2 text-sm text-ink/50">{lang === 'ar' ? 'المعلومات دي للتوعية، والخطة المناسبة لكل طفل بتتحدد في الكشف.' : 'This information is for awareness; the right plan for each child is decided at the consultation.'}</p>
+                <p className="pt-2 text-sm text-ink/50">{lang === 'ar' ? 'المعلومات دى للتوعية، والخطة المناسبة لكل طفل بتتحدد فى الكشف.' : 'This information is for awareness; the right plan for each child is decided at the consultation.'}</p>
               </div>
             </div>
           </div>

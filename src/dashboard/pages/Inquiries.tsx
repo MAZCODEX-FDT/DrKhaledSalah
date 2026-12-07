@@ -70,7 +70,7 @@ export default function Inquiries() {
         </div>
       </div>
       <Card className="mt-2 !bg-[#163e7a] !border-0 text-cloud">
-        <p className="text-sm text-cloud/80">{t(tr('القاعدة: رد خلال 15 دقيقة، وسؤال «أنهي فرع أقرب؟»، ومتابعة بعد 24 و72 ساعة لأي حد سأل ومحجزش.', 'Rule: reply within 15 minutes, ask "which branch is closer?", and follow up at 24 and 72 hours with anyone who asked but did not book.'))}</p>
+        <p className="text-sm text-cloud/80">{t(tr('القاعدة: رد خلال 15 دقيقة، وسؤال «أنهى فرع أقرب؟»، ومتابعة بعد 24 و72 ساعة لأى حد سأل ومحجزش.', 'Rule: reply within 15 minutes, ask "which branch is closer?", and follow up at 24 and 72 hours with anyone who asked but did not book.'))}</p>
       </Card>
 
       <Modal open={!!convert} onClose={() => setConvert(null)} title={t(tr('تحويل لحجز كشف', 'Convert to consultation'))}>

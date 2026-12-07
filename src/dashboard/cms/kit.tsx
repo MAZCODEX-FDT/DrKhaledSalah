@@ -16,7 +16,7 @@ export function LInput({ label, value, onChange, area = false, rows = 3 }: { lab
     <div className="space-y-1.5">
       <span className="text-xs font-medium text-[#5e6a7a]">{label}</span>
       <div className="grid gap-2 sm:grid-cols-2">
-        <Tag dir="rtl" lang="ar" rows={area ? rows : undefined} placeholder="عربي" value={value.ar} onChange={e => onChange({ ...value, ar: e.target.value })} />
+        <Tag dir="rtl" lang="ar" rows={area ? rows : undefined} placeholder="عربى" value={value.ar} onChange={e => onChange({ ...value, ar: e.target.value })} />
         <Tag dir="ltr" lang="en" rows={area ? rows : undefined} placeholder="English" value={value.en} onChange={e => onChange({ ...value, en: e.target.value })} />
       </div>
     </div>
@@ -58,7 +58,7 @@ export function IconBtn({ children, label, onClick, className = '' }: { children
 export function Toggle({ on, onClick }: { on: boolean; onClick: () => void }) {
   const { t } = useI18n()
   return (
-    <button type="button" role="switch" aria-checked={on} onClick={onClick} title={t(on ? tr('ظاهر على الموقع', 'Shown on site') : tr('مخفي', 'Hidden'))}
+    <button type="button" role="switch" aria-checked={on} onClick={onClick} title={t(on ? tr('ظاهر على الموقع', 'Shown on site') : tr('مخفى', 'Hidden'))}
       className={`relative h-6 w-11 shrink-0 rounded-full transition ${on ? 'bg-[#2f6fd1]' : 'bg-[#cfd8e1]'}`}>
       <span className={`absolute top-0.5 size-5 rounded-full bg-white shadow transition-all ${on ? 'start-[1.375rem]' : 'start-0.5'}`} />
     </button>
@@ -102,7 +102,7 @@ export function useUpload() {
       }
     } catch (e) {
       setError(t(e instanceof StorageFullError
-        ? tr('مساحة المتصفح امتلت. امسح صور قديمة من مكتبة الصور وجرّب تاني.', 'Browser storage is full. Delete old images from the library and try again.')
+        ? tr('مساحة المتصفح امتلت. امسح صور قديمة من مكتبة الصور وجرّب تانى.', 'Browser storage is full. Delete old images from the library and try again.')
         : tr('الملف ده مش صورة.', 'That file is not an image.')))
     } finally { setBusy(false) }
     return out
@@ -126,13 +126,13 @@ export function ImagePicker({ label, value, onChange, hint }: { label: string; v
           {current ? <img src={current.src} alt="" className={`size-full object-cover ${current.enabled ? '' : 'opacity-40'}`} /> : <ImagePlus className="size-6 text-[#98a2ac]" />}
         </div>
         <div className="flex flex-wrap gap-2">
-          <Btn type="button" variant="ghost" onClick={() => file.current?.click()} disabled={busy}><Upload className="size-4" />{t(busy ? tr('جاري الرفع…', 'Uploading…') : tr('رفع صورة', 'Upload'))}</Btn>
+          <Btn type="button" variant="ghost" onClick={() => file.current?.click()} disabled={busy}><Upload className="size-4" />{t(busy ? tr('جارى الرفع…', 'Uploading…') : tr('رفع صورة', 'Upload'))}</Btn>
           <Btn type="button" variant="ghost" onClick={() => setLib(true)}>{t(tr('من المكتبة', 'From library'))}</Btn>
           {value && <Btn type="button" variant="ghost" onClick={() => onChange(null)}><X className="size-4" />{t(tr('إزالة', 'Remove'))}</Btn>}
         </div>
         <input ref={file} type="file" accept="image/*" hidden onChange={async e => { const [m] = await upload(e.target.files); if (m) onChange(m.id); e.target.value = '' }} />
       </div>
-      {current && !current.enabled && <p className="text-xs text-amber-700">{t(tr('الصورة دي متوقفة في المكتبة، فمش هتظهر على الموقع.', 'This image is disabled in the library, so it will not show on the site.'))}</p>}
+      {current && !current.enabled && <p className="text-xs text-amber-700">{t(tr('الصورة دى متوقفة فى المكتبة، فمش هتظهر على الموقع.', 'This image is disabled in the library, so it will not show on the site.'))}</p>}
       {hint && <p className="text-xs text-[#98a2ac]">{hint}</p>}
       {error && <p className="text-xs text-rose-700">{error}</p>}
       <Modal open={lib} onClose={() => setLib(false)} title={t(tr('اختار صورة', 'Choose an image'))} wide>
@@ -156,7 +156,7 @@ export function StatusPill({ on }: { on: boolean }) {
   const { t } = useI18n()
   return on
     ? <span className="inline-flex items-center gap-1 rounded-full bg-[#e3f2fb] px-2 py-0.5 text-[.7rem] font-medium text-[#163e7a]"><Eye className="size-3" />{t(tr('ظاهر', 'Live'))}</span>
-    : <span className="inline-flex items-center gap-1 rounded-full bg-[#eef2f5] px-2 py-0.5 text-[.7rem] font-medium text-[#5e6a7a]"><EyeOff className="size-3" />{t(tr('مخفي', 'Hidden'))}</span>
+    : <span className="inline-flex items-center gap-1 rounded-full bg-[#eef2f5] px-2 py-0.5 text-[.7rem] font-medium text-[#5e6a7a]"><EyeOff className="size-3" />{t(tr('مخفى', 'Hidden'))}</span>
 }
 
 export function DemoNote() {
@@ -164,7 +164,7 @@ export function DemoNote() {
   if (BACKEND) return null // live site: edits publish to every visitor
   return (
     <p className="mb-6 rounded-xl bg-[#fff4d6] px-4 py-3 text-xs leading-relaxed text-[#5e4a12]">
-      {t(tr('نسخة عرض: التعديلات بتتحفظ في المتصفح ده بس. بعد ربط قاعدة البيانات قبل الإطلاق، أي تعديل هنا هيظهر لكل زوار الموقع.',
+      {t(tr('نسخة عرض: التعديلات بتتحفظ فى المتصفح ده بس. بعد ربط قاعدة البيانات قبل الإطلاق، أى تعديل هنا هيظهر لكل زوار الموقع.',
         'Demo build: edits are saved in this browser only. Once the database is connected before launch, every edit here will publish for all visitors.'))}
     </p>
   )

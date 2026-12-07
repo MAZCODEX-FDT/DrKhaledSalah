@@ -31,7 +31,7 @@ export default function Appointments() {
       .sort((x, y) => (range === 'past' ? -1 : 1) * (x.a.date + x.a.time).localeCompare(y.a.date + y.a.time))
   }, [appts, patients, branch, range, status, q, today])
 
-  const ranges: [Range, string][] = [['upcoming', t(tr('الجاية', 'Upcoming'))], ['today', t(tr('النهارده', 'Today'))], ['past', t(tr('اللي فاتت', 'Past'))], ['all', t(tr('الكل', 'All'))]]
+  const ranges: [Range, string][] = [['upcoming', t(tr('الجاية', 'Upcoming'))], ['today', t(tr('النهارده', 'Today'))], ['past', t(tr('اللى فاتت', 'Past'))], ['all', t(tr('الكل', 'All'))]]
 
   return (
     <>

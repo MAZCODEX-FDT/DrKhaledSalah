@@ -13,7 +13,7 @@ export default function Branches() {
       <Reveal className="mx-auto max-w-7xl px-6">
         <p data-reveal className="eyebrow mb-5 text-navy/70">{lang === 'ar' ? 'الفروع' : 'Branches'}</p>
         <h2 data-reveal className="mb-14 max-w-3xl font-display text-[clamp(2rem,4.5vw,4rem)] font-light leading-tight">
-          {lang === 'ar' ? 'نفس الدكتور، ونفس طريقة الشرح، في فرعين' : 'The same doctor, the same clear explanations, in two branches'}
+          {lang === 'ar' ? 'نفس الدكتور، ونفس طريقة الشرح، فى فرعين' : 'The same doctor, the same clear explanations, in two branches'}
         </h2>
         <div className="grid items-stretch gap-5 lg:grid-cols-2">
           {branches.map((b, i) => (
@@ -21,7 +21,7 @@ export default function Branches() {
               className={`relative flex flex-col overflow-hidden rounded-[2rem] p-8 sm:p-10 ${b.primary ? 'calm-night brand-pattern text-cloud' : 'border hairline-dark bg-white'}`}>
               {img(b.image) && <img src={img(b.image)!} alt={t(b.name)} className="relative -mx-8 -mt-8 mb-8 aspect-[16/7] w-[calc(100%+4rem)] max-w-none object-cover sm:-mx-10 sm:-mt-10 sm:w-[calc(100%+5rem)]" />}
               {/* Floats in the corner so both cards keep the same line-up */}
-              {b.primary && <span className="absolute end-5 top-5 z-10 pill bg-gold text-navy shadow-sm">{lang === 'ar' ? 'الفرع الرئيسي' : 'Main branch'}</span>}
+              {b.primary && <span className="absolute end-5 top-5 z-10 pill bg-gold text-navy shadow-sm">{lang === 'ar' ? 'الفرع الرئيسى' : 'Main branch'}</span>}
               <h3 className="relative pe-28 font-display text-3xl font-light sm:text-4xl">{t(b.name)}</h3>
               <p className={`relative mt-2 ${b.primary ? 'text-cloud/60' : 'text-ink/55'}`}>{t(b.serves)}</p>
               <ul className={`relative mt-8 space-y-4 text-sm ${b.primary ? 'text-cloud/80' : 'text-ink/70'}`}>

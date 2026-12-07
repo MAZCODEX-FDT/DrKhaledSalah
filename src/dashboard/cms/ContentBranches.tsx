@@ -18,14 +18,14 @@ export default function ContentBranches() {
   const set = (p: Partial<CmsBranch>) => setEdit(e => (e ? { ...e, ...p } : e))
   return (
     <>
-      <PageTitle title={t(tr('الفروع', 'Branches'))} sub={t(tr('الفرع الرئيسي بيظهر الأول وزرار الحجز بتاعه أصفر.', 'The main branch is listed first with the yellow booking button.'))}
+      <PageTitle title={t(tr('الفروع', 'Branches'))} sub={t(tr('الفرع الرئيسى بيظهر الأول وزرار الحجز بتاعه أصفر.', 'The main branch is listed first with the yellow booking button.'))}
         action={<Btn onClick={() => setEdit(blank())}><Plus className="size-4" />{t(tr('فرع جديد', 'New branch'))}</Btn>} />
       <DemoNote />
       <Card>
         <ul className="divide-y divide-[#eef2f5]">
           {list.map(b => (
             <li key={b.id} className="flex flex-wrap items-center gap-4 py-3">
-              <button title={t(tr('اجعله الفرع الرئيسي', 'Make main branch'))} onClick={() => cms.setPrimaryBranch(b.id)}
+              <button title={t(tr('اجعله الفرع الرئيسى', 'Make main branch'))} onClick={() => cms.setPrimaryBranch(b.id)}
                 className={`flex size-8 items-center justify-center rounded-lg ${b.primary ? 'bg-[#ffc83d] text-[#163e7a]' : 'text-[#cfd8e1] hover:text-[#ffc83d]'}`}><Star className="size-4 fill-current" /></button>
               <div className="min-w-0 flex-1">
                 <div className="flex items-center gap-2"><span className="font-medium">{t(b.name)}</span><StatusPill on={b.enabled} /></div>
@@ -46,7 +46,7 @@ export default function ContentBranches() {
             <LInput label={t(tr('المواعيد', 'Hours'))} value={edit.hours} onChange={hours => set({ hours })} />
             <LInput label={t(tr('المناطق القريبة', 'Nearby areas'))} value={edit.serves} onChange={serves => set({ serves })} />
             <div className="grid gap-3 sm:grid-cols-3">
-              <Field label={t(tr('رقم واتساب (بالكود الدولي)', 'WhatsApp (international, digits)'))}><input dir="ltr" value={edit.whatsapp} placeholder="2010…" onChange={e => set({ whatsapp: e.target.value.replace(/\D/g, '') })} /></Field>
+              <Field label={t(tr('رقم واتساب (بالكود الدولى)', 'WhatsApp (international, digits)'))}><input dir="ltr" value={edit.whatsapp} placeholder="2010…" onChange={e => set({ whatsapp: e.target.value.replace(/\D/g, '') })} /></Field>
               <Field label={t(tr('رقم التليفون', 'Phone'))}><input dir="ltr" value={edit.phone} onChange={e => set({ phone: e.target.value })} /></Field>
               <Field label={t(tr('رابط الخريطة', 'Map link'))}><input dir="ltr" value={edit.map} onChange={e => set({ map: e.target.value })} /></Field>
             </div>

@@ -6,8 +6,8 @@ type Sec = { ar: { h: string; p: string[] }; en: { h: string; p: string[] } }
 
 /** Privacy page: what the site and the clinic collect, why, and who sees it. Plain wording for parents, in both languages. */
 const SECTIONS: Sec[] = [
-  { ar: { h: 'إيه البيانات اللى بنجمعها', p: ['لما حضرتك تحجز من الموقع أو تبعتلنا رسالة: اسم ولى الأمر، رقم الموبايل، سن الطفل، العملية أو سبب الكشف، الفرع، والميعاد المناسب.', 'مش بنطلب صور للطفل، ولا تقارير طبية من الموقع.'] },
-    en: { h: 'What we collect', p: ['When you book on the site or message us: the parent’s name, mobile number, the child’s age, the procedure or reason for the visit, the branch and a preferred time.', 'We never ask for photos of your child or medical reports through the site.'] } },
+  { ar: { h: 'إيه البيانات اللى بنجمعها', p: ['لما حضرتك تحجز من الموقع أو تبعتلنا رسالة: اسم ولى الأمر، رقم الموبايل، سن الطفل، العملية أو سبب الكشف، الفرع، واليوم المناسب.', 'مش بنطلب صور للطفل، ولا تقارير طبية من الموقع.'] },
+    en: { h: 'What we collect', p: ['When you book on the site or message us: the parent’s name, mobile number, the child’s age, the procedure or reason for the visit, the branch and a preferred day.', 'We never ask for photos of your child or medical reports through the site.'] } },
   { ar: { h: 'بنستخدمها فى إيه', p: ['عشان نأكد الميعاد، ونرد على أسئلتك، ونتابع معاك قبل وبعد الكشف.', 'مش بنبيع بياناتك، ومش بنستخدمها فى إعلانات لحد تانى.'] },
     en: { h: 'How we use it', p: ['To confirm your appointment, answer your questions and follow up before and after the visit.', 'We never sell your data or use it to advertise for anyone else.'] } },
   { ar: { h: 'مين بيشوفها', p: ['فريق العيادة اللى بيرد على الحجوزات، والدكتور.', 'الموقع متخزن على استضافة مؤمّنة، ولوحة التحكم ليها كلمة سر.'] },

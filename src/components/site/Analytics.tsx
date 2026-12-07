@@ -63,7 +63,7 @@ export default function Analytics() {
   const ar = lang === 'ar'
   return (
     <div role="dialog" aria-label={ar ? 'الكوكيز' : 'Cookies'} className="fixed inset-x-3 bottom-[8.5rem] z-[70] mx-auto max-w-xl rounded-3xl bg-navy p-5 text-cloud shadow-2xl md:bottom-6 print:hidden">
-      <p className="text-sm leading-relaxed text-cloud/85">{ar ? 'بنستخدم أدوات قياس بسيطة عشان نعرف أنهي صفحات وفيديوهات بتفيد الأهالي أكتر. مش بنجمع أسماء ولا بيانات طبية.' : 'We use simple measurement tools to learn which pages and videos help parents most. We do not collect names or medical details.'}</p>
+      <p className="text-sm leading-relaxed text-cloud/85">{ar ? 'بنستخدم أدوات قياس بسيطة عشان نعرف أنهى صفحات وفيديوهات بتفيد الأهالى أكتر. مش بنجمع أسماء ولا بيانات طبية.' : 'We use simple measurement tools to learn which pages and videos help parents most. We do not collect names or medical details.'}</p>
       <div className="mt-4 flex flex-wrap gap-3">
         <button onClick={() => choose('yes')} className="btn-gold min-h-11 !py-2.5">{ar ? 'موافق' : 'Accept'}</button>
         <button onClick={() => choose('no')} className="btn-ghost min-h-11 !py-2.5">{ar ? 'لا، شكرًا' : 'No, thanks'}</button>

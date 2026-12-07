@@ -5,6 +5,7 @@ import PageHero from './PageHero'
 import Faq from '../components/site/Faq'
 import { useI18n, type L } from '../lib/i18n'
 import { useSite, type QA } from '../lib/content'
+import { fold } from '../lib/arabic'
 
 type Group = { id: string; name: L; items: QA[]; kind: 'general' | 'procedure' }
 
@@ -32,9 +33,9 @@ export default function FaqPage() {
   const active = groups.find(g => g.id === activeId) ?? groups[0]
   const pick = (id: string) => { setQ(''); setParams({ c: id }, { replace: true }); window.scrollTo({ top: Math.min(window.scrollY, document.getElementById('faq-top')!.offsetTop - 90) }) }
 
-  const needle = q.trim().toLowerCase()
+  const needle = fold(q.trim())
   const results = needle
-    ? groups.flatMap(g => g.items.filter(f => `${f.q.ar} ${f.q.en} ${f.a.ar} ${f.a.en}`.toLowerCase().includes(needle)).map(f => ({ g, f })))
+    ? groups.flatMap(g => g.items.filter(f => fold(`${f.q.ar} ${f.q.en} ${f.a.ar} ${f.a.en}`).includes(needle)).map(f => ({ g, f })))
     : []
 
   const general = groups.filter(g => g.kind === 'general')
@@ -52,8 +53,8 @@ export default function FaqPage() {
 
   return (
     <>
-      <PageHero eyebrow={lang === 'ar' ? 'أسئلة الأهالي' : 'Parents\' questions'} title={lang === 'ar' ? 'اسأل قبل ما تقرر' : 'Ask before you decide'}>
-        {lang === 'ar' ? 'اختار الموضوع اللي يهمك، أو دوّر على سؤالك.' : 'Pick the topic you care about, or search for your question.'}
+      <PageHero eyebrow={lang === 'ar' ? 'أسئلة الأهالى' : 'Parents\' questions'} title={lang === 'ar' ? 'اسأل قبل ما تقرر' : 'Ask before you decide'}>
+        {lang === 'ar' ? 'اختار الموضوع اللى يهمك، أو دوّر على سؤالك.' : 'Pick the topic you care about, or search for your question.'}
       </PageHero>
 
       <section id="faq-top" className="bg-cloud pb-28 pt-12 text-ink">

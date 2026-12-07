@@ -49,8 +49,8 @@ export function ArticlesPage() {
   const { articles } = useSite()
   return (
     <>
-      <PageHero eyebrow={t(ui.nav.articles)} title={lang === 'ar' ? 'إجابات واضحة على أسئلة الأهالي' : 'Calm answers to parents\' questions'}>
-        {lang === 'ar' ? 'مقالات قصيرة بتشرح الحاجات اللي بتتسأل كتير في الكشف. مش بديل عن الكشف، لكنها بتساعدك تيجي وانت فاهم.' : 'Short articles on the questions we hear most at the consultation. Not a substitute for a visit, but they help you arrive informed.'}
+      <PageHero eyebrow={t(ui.nav.articles)} title={lang === 'ar' ? 'إجابات واضحة على أسئلة الأهالى' : 'Calm answers to parents\' questions'}>
+        {lang === 'ar' ? 'مقالات قصيرة بتشرح الحاجات اللى بتتسأل كتير فى الكشف. مش بديل عن الكشف، لكنها بتساعدك تيجى وانت فاهم.' : 'Short articles on the questions we hear most at the consultation. Not a substitute for a visit, but they help you arrive informed.'}
       </PageHero>
       <section className="bg-cloud py-24 text-ink sm:py-32">
         <Reveal className="mx-auto max-w-7xl px-6">
@@ -80,7 +80,7 @@ export function ArticlePage() {
           {img(a.image) && <img src={img(a.image)!} alt="" className="mb-12 aspect-[16/9] w-full rounded-[2rem] object-cover" />}
           <ArticleBody text={t(a.body)} />
           <div className="mt-16 rounded-[2rem] bg-mist p-8">
-            <p className="font-display text-xl">{lang === 'ar' ? 'كل حالة ليها تفاصيلها، والدكتور بيشرحلك حالة طفلك بالظبط في الكشف.' : 'Every case has its own details; the doctor explains your child\'s situation at the consultation.'}</p>
+            <p className="font-display text-xl">{lang === 'ar' ? 'كل حالة ليها تفاصيلها، والدكتور بيشرحلك حالة طفلك بالظبط فى الكشف.' : 'Every case has its own details; the doctor explains your child\'s situation at the consultation.'}</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link to="/book" className="btn-blue"><MessageCircle className="size-4" />{t(ui.nav.book)}</Link>
               {s && <Link to={`/procedures/${s.slug}`} className="btn-ghost !border-ink/15 hover:!bg-night/5">{t(s.name)} <Arrow className="size-4" /></Link>}

@@ -5,6 +5,7 @@ import PageHero from './PageHero'
 import VideoCard from '../components/site/VideoCard'
 import { useI18n } from '../lib/i18n'
 import { useSite, viewsOf } from '../lib/content'
+import { fold } from '../lib/arabic'
 
 const PAGE = 24
 type Sort = 'views' | 'new'
@@ -21,8 +22,8 @@ export default function SurgicalVideosPage() {
   const [sort, setSort] = useState<Sort>('new')
   const [shown, setShown] = useState(PAGE)
   const list = useMemo(() => {
-    const needle = q.trim().toLowerCase()
-    const hits = needle ? surgical.videos.filter(v => `${v.title.ar} ${v.title.en}`.toLowerCase().includes(needle)) : surgical.videos
+    const needle = fold(q.trim())
+    const hits = needle ? surgical.videos.filter(v => fold(`${v.title.ar} ${v.title.en}`).includes(needle)) : surgical.videos
     return sort === 'views' ? [...hits].sort((a, b) => viewsOf(b) - viewsOf(a)) : [...hits].sort((a, b) => (b.published ?? '').localeCompare(a.published ?? ''))
   }, [surgical.videos, q, sort])
 

@@ -72,8 +72,8 @@ const addDays = (n: number) => { const d = new Date(); d.setDate(d.getDate() + n
 
 function seed(): DB {
   // Fictional demo records only.
-  const kids = ['يوسف', 'آدم', 'عمر', 'مالك', 'سليم', 'زياد', 'حمزة', 'علي', 'كريم', 'تميم', 'ياسين', 'مراد', 'فارس', 'نوح', 'ليلى', 'جنى']
-  const parents = ['أ. منى', 'م. أحمد', 'د. سارة', 'أ. هبة', 'م. كريم', 'أ. ريم', 'د. محمد', 'أ. نهى', 'م. طارق', 'أ. دينا', 'م. شريف', 'أ. ياسمين', 'د. هشام', 'أ. مي', 'م. عمرو', 'أ. رنا']
+  const kids = ['يوسف', 'آدم', 'عمر', 'مالك', 'سليم', 'زياد', 'حمزة', 'على', 'كريم', 'تميم', 'ياسين', 'مراد', 'فارس', 'نوح', 'ليلى', 'جنى']
+  const parents = ['أ. منى', 'م. أحمد', 'د. سارة', 'أ. هبة', 'م. كريم', 'أ. ريم', 'د. محمد', 'أ. نهى', 'م. طارق', 'أ. دينا', 'م. شريف', 'أ. ياسمين', 'د. هشام', 'أ. مى', 'م. عمرو', 'أ. رنا']
   const procs: ProcedureId[] = ['circumcision', 'circumcision', 'inguinal-hernia', 'circumcision', 'undescended-testis', 'consultation', 'inguinal-hernia', 'hypospadias', 'circumcision', 'consultation', 'undescended-testis', 'circumcision', 'inguinal-hernia', 'circumcision', 'consultation', 'consultation']
   const patients: Patient[] = kids.map((c, i) => ({
     id: uid(), childName: c, guardian: parents[i], phone: `+20 10${(10000000 + i * 7919).toString().slice(0, 8)}`,
@@ -89,7 +89,7 @@ function seed(): DB {
   })
   const stages: InquiryStage[] = ['new', 'new', 'replied', 'follow-24', 'follow-72', 'booked', 'booked', 'lost', 'replied', 'new', 'follow-24', 'booked']
   const sources: Source[] = ['facebook', 'website', 'whatsapp', 'instagram', 'google', 'youtube', 'facebook', 'referral', 'facebook', 'website', 'youtube', 'google']
-  const names = ['أ. نورهان', 'م. حسام', 'أ. إيمان', 'د. رامي', 'أ. شيماء', 'م. وليد', 'أ. سلمى', 'م. باسم', 'أ. هالة', 'م. مصطفى', 'أ. غادة', 'د. عادل']
+  const names = ['أ. نورهان', 'م. حسام', 'أ. إيمان', 'د. رامى', 'أ. شيماء', 'م. وليد', 'أ. سلمى', 'م. باسم', 'أ. هالة', 'م. مصطفى', 'أ. غادة', 'د. عادل']
   const iprocs: ProcedureId[] = ['circumcision', 'inguinal-hernia', 'circumcision', 'undescended-testis', 'hypospadias', 'circumcision', 'inguinal-hernia', 'circumcision', 'consultation', 'undescended-testis', 'circumcision', 'inguinal-hernia']
   const inquiries: Inquiry[] = names.map((n, i) => ({
     id: uid(), name: n, phone: `+20 11${(20000000 + i * 4111).toString().slice(0, 8)}`, branch: i % 4 === 3 ? 'giza' : 'tagamoa',

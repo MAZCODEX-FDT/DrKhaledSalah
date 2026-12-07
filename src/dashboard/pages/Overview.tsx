@@ -46,9 +46,9 @@ export default function Overview() {
 
   const kpis = [
     { icon: Scissors, label: tr('عمليات الشهر', 'Surgeries this month'), value: `${m.surgeries.length}`, sub: t(tr(`الهدف ${goal}`, `Goal ${goal}`)), bar: pct },
-    { icon: CalendarCheck2, label: tr('مواعيد النهارده', 'Today\'s appointments'), value: `${m.todays.length}`, sub: t(tr('في كل الفروع المختارة', 'Across selected branches')) },
+    { icon: CalendarCheck2, label: tr('مواعيد النهارده', 'Today\'s appointments'), value: `${m.todays.length}`, sub: t(tr('فى كل الفروع المختارة', 'Across selected branches')) },
     { icon: Inbox, label: tr('استفسارات مفتوحة', 'Open inquiries'), value: `${m.open.length}`, sub: t(tr(`نسبة الحجز ${m.conv}% · الهدف 30%`, `Booking rate ${m.conv}% · target 30%`)) },
-    { icon: Star, label: tr('تقييمات Google للتجمع', 'Settlement Google reviews'), value: `${m.tagReviews}`, sub: t(tr(`الهدف ${all.settings.goalReviews} في 90 يوم`, `Goal ${all.settings.goalReviews} in 90 days`)), bar: Math.round((m.tagReviews / all.settings.goalReviews) * 100) },
+    { icon: Star, label: tr('تقييمات Google للتجمع', 'Settlement Google reviews'), value: `${m.tagReviews}`, sub: t(tr(`الهدف ${all.settings.goalReviews} فى 90 يوم`, `Goal ${all.settings.goalReviews} in 90 days`)), bar: Math.round((m.tagReviews / all.settings.goalReviews) * 100) },
   ]
 
   return (
@@ -75,7 +75,7 @@ export default function Overview() {
       </div>
 
       <div className="mt-4 grid gap-4 xl:grid-cols-[1.6fr_1fr]">
-        <Card title={t(tr('المواعيد يوم بيوم', 'Appointments per day'))} action={<span className="text-xs text-[#5e6a7a]">{t(tr('آخر 10 أيام والجاي', 'Last 10 days and upcoming'))}</span>}>
+        <Card title={t(tr('المواعيد يوم بيوم', 'Appointments per day'))} action={<span className="text-xs text-[#5e6a7a]">{t(tr('آخر 10 أيام والجاى', 'Last 10 days and upcoming'))}</span>}>
           <div className="h-64" dir="ltr">
             <ResponsiveContainer>
               <AreaChart data={m.trend} margin={{ left: -24, right: 8, top: 8 }}>

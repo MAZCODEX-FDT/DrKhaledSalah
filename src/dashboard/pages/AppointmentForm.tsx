@@ -32,7 +32,7 @@ export default function AppointmentForm({ open, onClose, initial }: { open: bool
           {isNew && (
             <div className="mt-3 grid gap-3 sm:grid-cols-3">
               <Field label={t(tr('اسم الطفل', "Child's name"))}><input required value={kid.childName} onChange={e => setKid({ ...kid, childName: e.target.value })} /></Field>
-              <Field label={t(tr('ولي الأمر', 'Parent'))}><input required value={kid.guardian} onChange={e => setKid({ ...kid, guardian: e.target.value })} /></Field>
+              <Field label={t(tr('ولى الأمر', 'Parent'))}><input required value={kid.guardian} onChange={e => setKid({ ...kid, guardian: e.target.value })} /></Field>
               <Field label={t(tr('الموبايل', 'Phone'))}><input required dir="ltr" value={kid.phone} onChange={e => setKid({ ...kid, phone: e.target.value })} /></Field>
             </div>
           )}

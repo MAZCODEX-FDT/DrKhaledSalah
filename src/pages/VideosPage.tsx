@@ -8,6 +8,7 @@ import { useSite, viewsOf, CHANNEL_URL } from '../lib/content'
 import { autoSync } from '../lib/youtubeSync'
 import { useSearchParams } from 'react-router-dom'
 import { procedureKeywords, videosForProcedure } from '../lib/videoMatch'
+import { fold } from '../lib/arabic'
 
 const PAGE = 24
 type Sort = 'views' | 'new'
@@ -28,9 +29,9 @@ export default function VideosPage() {
   const [shown, setShown] = useState(PAGE)
 
   const list = useMemo(() => {
-    const needle = q.trim().toLowerCase()
+    const needle = fold(q.trim())
     const pool = topic ? videosForProcedure(topic, videos) : videos
-    const hits = needle ? pool.filter(v => `${v.title.ar} ${v.title.en}`.toLowerCase().includes(needle)) : pool
+    const hits = needle ? pool.filter(v => fold(`${v.title.ar} ${v.title.en}`).includes(needle)) : pool
     return sort === 'views'
       ? [...hits].sort((a, b) => viewsOf(b) - viewsOf(a))
       : [...hits].sort((a, b) => (b.published ?? '').localeCompare(a.published ?? ''))
@@ -43,7 +44,7 @@ export default function VideosPage() {
   return (
     <>
       <PageHero eyebrow={ar ? 'الدكتور بيشرح' : 'The doctor explains'} title={ar ? 'كل الفيديوهات' : 'All videos'}>
-        {ar ? `${videos.length} فيديو من قناة الدكتور على يوتيوب. دوّر على الموضوع اللي يهمك واتفرج هنا على طول.` : `${videos.length} videos from the doctor's YouTube channel. Search for your topic and watch right here.`}
+        {ar ? `${videos.length} فيديو من قناة الدكتور على يوتيوب. دوّر على الموضوع اللى يهمك واتفرج هنا على طول.` : `${videos.length} videos from the doctor's YouTube channel. Search for your topic and watch right here.`}
       </PageHero>
       <section className="bg-cloud pb-28 pt-12 text-ink">
         <div className="mx-auto max-w-7xl px-6">
@@ -59,7 +60,7 @@ export default function VideosPage() {
                 <button key={k} onClick={() => setSort(k)} className={`rounded-full px-5 py-2.5 text-sm transition ${sort === k ? 'bg-navy text-cloud' : 'text-ink/70 hover:bg-mist'}`}>{label}</button>
               ))}
             </div>
-            <a href={channel} target="_blank" rel="noreferrer" className="btn-gold"><SocialIcon platform="youtube" />{ar ? 'اشترك في القناة' : 'Subscribe'}</a>
+            <a href={channel} target="_blank" rel="noreferrer" className="btn-gold"><SocialIcon platform="youtube" />{ar ? 'اشترك فى القناة' : 'Subscribe'}</a>
           </div>
 
           <div className="-mx-6 mb-8 overflow-x-auto px-6 [scrollbar-width:none]">

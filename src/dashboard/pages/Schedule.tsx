@@ -92,7 +92,7 @@ export default function Schedule() {
       </Card>
       <div className="mt-4 flex flex-wrap gap-4 text-xs text-[#5e6a7a]">
         {procOrder.slice(0, 5).map(p => <span key={p} className="flex items-center gap-2"><Dot color={procColor(p)} />{t(procLabel[p])}</span>)}
-        <span className="ms-auto">{t(tr('دوس على أي خانة فاضية عشان تضيف ميعاد', 'Click any empty slot to add an appointment'))}</span>
+        <span className="ms-auto">{t(tr('دوس على أى خانة فاضية عشان تضيف ميعاد', 'Click any empty slot to add an appointment'))}</span>
       </div>
       {slot && <AppointmentForm open initial={slot} onClose={() => setSlot(null)} />}
     </>

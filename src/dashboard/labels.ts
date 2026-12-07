@@ -9,9 +9,9 @@ export const SERIES = ['#2b6fa8', '#c27c1e', '#13917f', '#7d5bc4', '#c2456a', '#
 export const procLabel: Record<ProcedureId, L> = {
   consultation: tr('كشف واستشارة', 'Consultation'),
   circumcision: tr('طهارة', 'Circumcision'),
-  'inguinal-hernia': tr('فتق إربي', 'Inguinal hernia'),
+  'inguinal-hernia': tr('فتق إربى', 'Inguinal hernia'),
   'undescended-testis': tr('خصية معلقة', 'Undescended testis'),
-  hypospadias: tr('إحليل سفلي', 'Hypospadias'),
+  hypospadias: tr('إحليل سفلى', 'Hypospadias'),
   other: tr('أخرى', 'Other'),
 }
 export const procOrder: ProcedureId[] = ['circumcision', 'inguinal-hernia', 'undescended-testis', 'hypospadias', 'consultation', 'other']
@@ -43,5 +43,5 @@ export const sourceLabel: Record<Source, L> = {
 export const nav = {
   overview: tr('نظرة عامة', 'Overview'), appointments: tr('المواعيد', 'Appointments'), calendar: tr('الجدول', 'Schedule'),
   patients: tr('المرضى', 'Patients'), inquiries: tr('الاستفسارات', 'Inquiries'), reviews: tr('التقييمات', 'Reviews'), settings: tr('الإعدادات', 'Settings'),
-  wProcedures: tr('العمليات', 'Procedures'), wFaqs: tr('أسئلة الأهالي', 'FAQs'), wBranches: tr('الفروع', 'Branches'), wDoctor: tr('عن الدكتور', 'The doctor'), wContact: tr('تواصل معنا', 'Contact'), wVideos: tr('فيديوهات يوتيوب', 'YouTube videos'), wGuide: tr('دليل قبل الزيارة', 'Visit guide'), wArticles: tr('المقالات', 'Articles'), wAnalytics: tr('القياس', 'Analytics'), wGoogle: tr('تقييمات جوجل', 'Google reviews'), wMedia: tr('مكتبة الصور', 'Image library'),
+  wProcedures: tr('العمليات', 'Procedures'), wFaqs: tr('أسئلة الأهالى', 'FAQs'), wBranches: tr('الفروع', 'Branches'), wDoctor: tr('عن الدكتور', 'The doctor'), wContact: tr('تواصل معنا', 'Contact'), wVideos: tr('فيديوهات يوتيوب', 'YouTube videos'), wGuide: tr('دليل قبل الزيارة', 'Visit guide'), wArticles: tr('المقالات', 'Articles'), wAnalytics: tr('القياس', 'Analytics'), wGoogle: tr('تقييمات جوجل', 'Google reviews'), wMedia: tr('مكتبة الصور', 'Image library'),
 }

@@ -7,7 +7,7 @@ import type { L } from '../lib/i18n'
 
 export const doctorExtra = {
   quote: {
-    ar: 'بنشرح قبل ما نبدأ، لأن الأهل اللي بيفهموا بيقرروا وهم مطمّنين.',
+    ar: 'بنشرح قبل ما نبدأ، لأن الأهل اللى بيفهموا بيقرروا وهم مطمّنين.',
     en: 'We explain before we begin, because parents who understand decide with peace of mind.',
   } as L,
   story: {
@@ -16,9 +16,9 @@ export const doctorExtra = {
   } as L,
   values: [
     { t: { ar: 'بنشرح قبل ما نبدأ', en: 'We explain before we begin' }, d: { ar: 'كل كشف بيخرج بورقة مكتوبة: الخطوات والتخدير والتكلفة والميعاد.', en: 'Every consultation ends with a written sheet: steps, anesthesia, cost and date.' } },
-    { t: { ar: 'كل حالة ليها خطتها', en: 'Every case has its own plan' }, d: { ar: 'مفيش حلول جاهزة. الخطة بتتبني على حالة طفلك وأسئلتك.', en: 'No off-the-shelf answers. The plan is built around your child and your questions.' } },
+    { t: { ar: 'كل حالة ليها خطتها', en: 'Every case has its own plan' }, d: { ar: 'مفيش حلول جاهزة. الخطة بتتبنى على حالة طفلك وأسئلتك.', en: 'No off-the-shelf answers. The plan is built around your child and your questions.' } },
     { t: { ar: 'الدكتور بنفسه', en: 'The doctor, personally' }, d: { ar: 'من أول كشف لحد آخر متابعة، نفس الدكتور.', en: 'From the first consultation to the last follow-up, the same doctor.' } },
-    { t: { ar: 'قريبين منك', en: 'Close to you' }, d: { ar: 'فرع في التجمع الخامس وفرع في الجيزة، ونفس الدكتور في الاتنين.', en: 'A branch in the Fifth Settlement and one in Giza, with the same doctor at both.' } },
+    { t: { ar: 'قريبين منك', en: 'Close to you' }, d: { ar: 'فرع فى التجمع الخامس وفرع فى الجيزة، ونفس الدكتور فى الاتنين.', en: 'A branch in the Fifth Settlement and one in Giza, with the same doctor at both.' } },
   ] as { t: L; d: L }[],
   timeline: [
     { year: '2013', t: { ar: 'ماجستير الجراحة العامة', en: 'Master\'s in General Surgery' }, d: { ar: 'كلية الطب، جامعة القاهرة', en: 'Faculty of Medicine, Cairo University' } },
@@ -59,9 +59,9 @@ export const faqCategorySeed = [
 export const generalFaqCategory = ['booking', 'cost', 'visit', 'travel', 'doctor']
 
 export const moreGeneralFaqs: { cat: string; q: L; a: L }[] = [
-  { cat: 'booking', q: { ar: 'ممكن أغيّر أو ألغي الميعاد؟', en: 'Can I change or cancel my appointment?' }, a: { ar: 'أيوه، ابعتلنا على واتساب الفرع وهننقل الحجز ليوم تانى يناسب حضرتك.', en: 'Yes. Message the branch on WhatsApp and we will move your booking to another day that suits you.' } },
+  { cat: 'booking', q: { ar: 'ممكن أغيّر أو ألغى الميعاد؟', en: 'Can I change or cancel my appointment?' }, a: { ar: 'أيوه، ابعتلنا على واتساب الفرع وهننقل الحجز ليوم تانى يناسب حضرتك.', en: 'Yes. Message the branch on WhatsApp and we will move your booking to another day that suits you.' } },
   { cat: 'booking', q: { ar: 'هل الكشف بميعاد محدد بالساعة؟', en: 'Is the consultation at a set time?' }, a: { ar: 'لأ. الحجز المسبق لازم عشان نأكد مكان حضرتك فى يوم العيادة، لكن الدخول للدكتور بيكون بأسبقية الحضور. كل ما توصل بدرى، دورك بيكون أقرب.', en: 'No. Booking ahead is required to secure your place on the clinic day, but patients are seen in order of arrival. The earlier you arrive, the sooner your turn.' } },
-  { cat: 'booking', q: { ar: 'فيه كشف أونلاين؟', en: 'Is there an online consultation?' }, a: { ar: 'ممكن نبدأ باستشارة أونلاين لو حضرتك بعيد، وبعدها نرتّب الكشف في العيادة لو محتاج.', en: 'We can start with an online consultation if you are far away, then arrange a clinic visit if needed.' } },
-  { cat: 'visit', q: { ar: 'أجهّز إيه قبل الكشف؟', en: 'What should I bring to the consultation?' }, a: { ar: 'أي تحاليل أو أشعة أو تقارير قديمة، وأسئلتك مكتوبة لو حابب، عشان منسيبش حاجة.', en: 'Any previous tests, scans or reports, and your questions written down if you like, so nothing is missed.' } },
-  { cat: 'doctor', q: { ar: 'الدكتور بيرد على الأسئلة بعد العملية؟', en: 'Does the doctor answer questions after surgery?' }, a: { ar: 'أيوه، فيه خط مفتوح بعد العملية لأي سؤال، ورسالة متابعة تاني يوم.', en: 'Yes. There is an open line after surgery for any question, and a follow-up message the next day.' } },
+  { cat: 'booking', q: { ar: 'فيه كشف أونلاين؟', en: 'Is there an online consultation?' }, a: { ar: 'ممكن نبدأ باستشارة أونلاين لو حضرتك بعيد، وبعدها نرتّب الكشف فى العيادة لو محتاج.', en: 'We can start with an online consultation if you are far away, then arrange a clinic visit if needed.' } },
+  { cat: 'visit', q: { ar: 'أجهّز إيه قبل الكشف؟', en: 'What should I bring to the consultation?' }, a: { ar: 'أى تحاليل أو أشعة أو تقارير قديمة، وأسئلتك مكتوبة لو حابب، عشان منسيبش حاجة.', en: 'Any previous tests, scans or reports, and your questions written down if you like, so nothing is missed.' } },
+  { cat: 'doctor', q: { ar: 'الدكتور بيرد على الأسئلة بعد العملية؟', en: 'Does the doctor answer questions after surgery?' }, a: { ar: 'أيوه، فيه خط مفتوح بعد العملية لأى سؤال، ورسالة متابعة تانى يوم.', en: 'Yes. There is an open line after surgery for any question, and a follow-up message the next day.' } },
 ]

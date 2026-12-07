@@ -20,14 +20,14 @@ export default function GuidePage() {
 
   return (
     <>
-      <PageHero eyebrow={t(ui.nav.guide)} title={ar ? 'كل اللي محتاج تعرفه قبل الزيارة' : 'Everything to know before your visit'}>
-        {ar ? 'بنشرح قبل ما نبدأ. دي الخطوات اللي بتطمّنك من أول الكشف لحد ما ترجع البيت، وتقدر تحفظها PDF أو تطبعها.' : 'We explain before we begin. These are the steps from the first consultation until you are back home. Save them as a PDF or print them.'}
+      <PageHero eyebrow={t(ui.nav.guide)} title={ar ? 'كل اللى محتاج تعرفه قبل الزيارة' : 'Everything to know before your visit'}>
+        {ar ? 'بنشرح قبل ما نبدأ. دى الخطوات اللى بتطمّنك من أول الكشف لحد ما ترجع البيت، وتقدر تحفظها PDF أو تطبعها.' : 'We explain before we begin. These are the steps from the first consultation until you are back home. Save them as a PDF or print them.'}
       </PageHero>
 
       <section className="bg-cloud py-24 text-ink sm:py-32">
         <Reveal className="mx-auto max-w-7xl px-6">
           <div data-reveal className="mb-12 flex flex-wrap items-center justify-between gap-4 rounded-[2rem] bg-mist p-6 sm:p-8">
-            <p className="max-w-xl text-lg">{ar ? 'خد الورقة دي معاك: فيها كل النقط في صفحة واحدة، وأرقام الفرعين.' : 'Take this sheet with you: every point on one page, plus both branch numbers.'}</p>
+            <p className="max-w-xl text-lg">{ar ? 'خد الورقة دى معاك: فيها كل النقط فى صفحة واحدة، وأرقام الفرعين.' : 'Take this sheet with you: every point on one page, plus both branch numbers.'}</p>
             <div className="flex flex-wrap gap-3">
               <button onClick={print} className="btn-blue"><Download className="size-4" />{ar ? 'حمّل الورقة PDF' : 'Download the sheet (PDF)'}</button>
               <button onClick={print} className="btn-ghost !border-ink/15 hover:!bg-night/5"><Printer className="size-4" />{ar ? 'اطبع' : 'Print'}</button>
@@ -63,7 +63,7 @@ export default function GuidePage() {
             <Link to="/faq" className="btn-ghost !border-ink/15 hover:!bg-night/5">{t(ui.nav.faq)}</Link>
             <Link to="/articles" className="btn-ghost !border-ink/15 hover:!bg-night/5">{t(ui.nav.articles)}</Link>
           </div>
-          <p className="mt-6 text-sm text-ink/50">{ar ? 'الإرشادات دي عامة. التعليمات اللي الدكتور بيكتبهالك في الكشف هي اللي تمشي عليها.' : 'This guidance is general. Follow the instructions the doctor writes for you at the consultation.'}</p>
+          <p className="mt-6 text-sm text-ink/50">{ar ? 'الإرشادات دى عامة. التعليمات اللى الدكتور بيكتبهالك فى الكشف هى اللى تمشى عليها.' : 'This guidance is general. Follow the instructions the doctor writes for you at the consultation.'}</p>
         </Reveal>
       </section>
 
@@ -90,7 +90,7 @@ export default function GuidePage() {
             <div key={b.id}><strong>{t(b.name)}</strong><span dir="ltr">{b.phone}</span><span>{ar ? 'واتساب' : 'WhatsApp'}: <span dir="ltr">{b.whatsapp}</span></span></div>
           ))}
         </footer>
-        <p className="ps-note">{ar ? 'إرشادات عامة. التعليمات المكتوبة في ورقة الكشف هي اللي تمشي عليها.' : 'General guidance. Follow the instructions written on your consultation sheet.'}</p>
+        <p className="ps-note">{ar ? 'إرشادات عامة. التعليمات المكتوبة فى ورقة الكشف هى اللى تمشى عليها.' : 'General guidance. Follow the instructions written on your consultation sheet.'}</p>
       </div>
     </>
   )

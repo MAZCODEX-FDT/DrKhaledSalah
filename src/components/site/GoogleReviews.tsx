@@ -18,7 +18,7 @@ export default function GoogleReviews() {
       <Reveal className="mx-auto max-w-7xl px-6">
         <div className="mb-12 flex flex-wrap items-end justify-between gap-8">
           <div>
-            <p data-reveal className="eyebrow mb-5 text-navy/70">{ar ? 'رأي الأهالي على Google' : 'What parents say on Google'}</p>
+            <p data-reveal className="eyebrow mb-5 text-navy/70">{ar ? 'رأى الأهالى على Google' : 'What parents say on Google'}</p>
             <div data-reveal className="flex flex-wrap items-center gap-5">
               <span dir="ltr" className="font-latin text-[clamp(3.2rem,7vw,5.5rem)] font-light leading-none text-navy">{google.rating.toFixed(1)}</span>
               <div>

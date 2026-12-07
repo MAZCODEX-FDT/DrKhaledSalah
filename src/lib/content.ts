@@ -8,6 +8,7 @@ import { stockPhotos, STOCK_VERSION, realPhotoKeys } from '../content/stock'
 import { guideSeed, articleSeed } from '../content/guide-articles'
 import { scheduledArticles } from '../content/articles-scheduled'
 import { cairoToday, isScheduled } from './schedule'
+import { finalYa } from './arabic'
 import { procedureFaqs } from '../content/procedure-faqs'
 import { contactSeed, doctorExtra, faqCategorySeed, generalFaqCategory, moreGeneralFaqs, type SocialPlatform } from '../content/about-contact'
 export type { SocialPlatform }
@@ -89,7 +90,7 @@ function seed(): ContentDB {
         en: 'Professor of pediatric and neonatal surgery at Cairo University, with 17 years of experience, more than 1,500 advanced operations, more than 30 published papers, and a channel more than 100,000 parents learn from.',
       },
       highlights: [
-        { ar: '+17 سنة في جراحة الأطفال وحديثي الولادة', en: '17+ years in pediatric & neonatal surgery' },
+        { ar: '+17 سنة فى جراحة الأطفال وحديثى الولادة', en: '17+ years in pediatric & neonatal surgery' },
         { ar: 'أكتر من 1500 عملية متقدمة', en: '1,500+ advanced operations' },
         { ar: 'أكتر من 30 بحث علمى منشور', en: '30+ published research papers' },
         { ar: 'فرعين: التجمع الخامس والجيزة', en: 'Two branches: New Cairo and Giza' },
@@ -175,7 +176,7 @@ function withStock(input: ContentDB): ContentDB {
 }
 
 /** Brings content saved by an older version of the site up to date (fills new fields, refreshes sample illustrations). */
-/** Wording the clinic retired (the «هادي / بهدوء» family): swapped in content saved before the change. */
+/** Wording the clinic retired (the «هادى / بهدوء» family): swapped in content saved before the change. */
 const RETIRED_WORDING: [string, string][] = [
   // Health Care City dropped (Hagar, 5 Dec 2026): Settlement is Aspects Clinica only, 3 days a week
   ['أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م · هيلث كير سيتى (بالحجز المسبق): السبت والأربعاء 10–12 ظهرًا', 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م'],
@@ -183,13 +184,13 @@ const RETIRED_WORDING: [string, string][] = [
   ['أسبكتس كلينيكا وهيلث كير سيتى، التجمع الخامس', 'أسبكتس كلينيكا، التجمع الخامس'],
   ['Aspects Clinica and Health Care City, Fifth Settlement', 'Aspects Clinica, Fifth Settlement'],
   // Doctor's edits, 5 Dec 2026: new title, no area in the promise, booking needed but entry by order of arrival
-  ['استشاري جراحة الأطفال وحديثي الولادة', 'أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة'],
+  ['استشارى جراحة الأطفال وحديثى الولادة', 'أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة'],
   ['Consultant of Pediatric & Neonatal Surgery', 'Professor of Pediatric & Neonatal Surgery, Cairo University'],
-  ['جرّاح أطفال في التجمع بيشرح', 'جرّاح أطفال بيشرح'],
+  ['جرّاح أطفال فى التجمع بيشرح', 'جرّاح أطفال بيشرح'],
   ['A pediatric surgeon in New Cairo who', 'A pediatric surgeon who'],
-  ['من زرار الحجز لأي فرع، أو واتساب مباشرة. بنرد خلال 15 دقيقة في مواعيد العمل.', 'الحجز المسبق لازم، من زرار الحجز لأى فرع أو واتساب مباشرة. يوم الكشف الدخول بيكون بأسبقية الحضور، مش بميعاد بالساعة. بنرد خلال 15 دقيقة فى مواعيد العمل.'],
+  ['من زرار الحجز لأى فرع، أو واتساب مباشرة. بنرد خلال 15 دقيقة فى مواعيد العمل.', 'الحجز المسبق لازم، من زرار الحجز لأى فرع أو واتساب مباشرة. يوم الكشف الدخول بيكون بأسبقية الحضور، مش بميعاد بالساعة. بنرد خلال 15 دقيقة فى مواعيد العمل.'],
   ['Use the booking button for either branch, or WhatsApp us directly. We reply within 15 minutes during working hours.', 'Booking ahead is required, through the booking button for either branch or directly on WhatsApp. On the day, patients are seen in order of arrival, not at a set time. We reply within 15 minutes during working hours.'],
-  ['وهنرتب ميعاد تاني يناسب حضرتك.', 'وهننقل الحجز ليوم تانى يناسب حضرتك.'],
+  ['وهنرتب ميعاد تانى يناسب حضرتك.', 'وهننقل الحجز ليوم تانى يناسب حضرتك.'],
   ['and we will arrange another time that suits you.', 'and we will move your booking to another day that suits you.'],
   ['تأكيد الميعاد وتذكير، ومعاه فيديو', 'تأكيد الحجز وتذكير، والدخول يوم الكشف بأسبقية الحضور. ومعاه فيديو'],
   ['Aspects Clinica و eterna Oveo Plaza، التجمع الخامس', 'أسبكتس كلينيكا، التجمع الخامس'],
@@ -199,23 +200,29 @@ const RETIRED_WORDING: [string, string][] = [
   ['Saturday to Thursday · by appointment', 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm'],
   ['الأحد 7–10 م · الاثنين 9–12 ظهرًا · الخميس 5–8 م', 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م'],
   ['Sun 7–10 pm · Mon 9 am–12 pm · Thu 5–8 pm', 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm'],
-  ['أكتر من 15 سنة في جراحة', 'أكتر من 17 سنة في جراحة'],
-  ['+15 سنة في جراحة', '+17 سنة في جراحة'],
+  ['أكتر من 15 سنة فى جراحة', 'أكتر من 17 سنة فى جراحة'],
+  ['+15 سنة فى جراحة', '+17 سنة فى جراحة'],
   ['Over 15 years in', 'Over 17 years in'],
   ['15+ years in', '17+ years in'],
-  ['نفس الدكتور، ونفس الهدوء، في فرعين', 'نفس الدكتور، ونفس طريقة الشرح، في فرعين'],
+  ['نفس الدكتور، ونفس الهدوء، فى فرعين', 'نفس الدكتور، ونفس طريقة الشرح، فى فرعين'],
   ['من الطهارة لحد أدق العمليات، بهدوء ومن غير استعجال.', 'من الطهارة لحد أدق العمليات، بوضوح ومن غير استعجال.'],
   ['الطهارة، بهدوء وبطريقة واضحة', 'الطهارة، بخطوات واضحة ومفهومة'],
-  ['شرح هادي، وتخرج بورقة', 'شرح واضح، وتخرج بورقة'],
+  ['شرح هادى، وتخرج بورقة', 'شرح واضح، وتخرج بورقة'],
   ['كل خطوة بتتشرح لحضرتك بهدوء، من', 'كل خطوة بتتشرح لحضرتك بالتفصيل، من'],
-  ['لجام اللسان، بتقييم هادي', 'لجام اللسان، بتقييم دقيق'],
+  ['لجام اللسان، بتقييم هادى', 'لجام اللسان، بتقييم دقيق'],
   ['الخيارات بهدوء', 'الخيارات بوضوح'],
-  ['شرح هادي وواضح قبل', 'شرح واضح ومفصّل قبل'],
-  ['رسم توضيحي هادي عن', 'رسم توضيحي عن'],
-  ['إجابات هادية على أسئلة الأهالي', 'إجابات واضحة على أسئلة الأهالي'],
+  ['شرح هادى وواضح قبل', 'شرح واضح ومفصّل قبل'],
+  ['رسم توضيحى هادى عن', 'رسم توضيحى عن'],
+  ['إجابات هادية على أسئلة الأهالى', 'إجابات واضحة على أسئلة الأهالى'],
+  // Audit of 7 Dec 2026: last «هادى / بهدوء» in the articles, varicocele no longer offered
+  ['وبين النوبات بيبقى هادى أو نعسان', 'وبين النوبات بيبقى عادى أو نعسان'],
+  ['احجز كشف جراحة أطفال بهدوء.', 'احجز كشف جراحة أطفال من غير قلق.'],
+  ['وبعض حالات الفتق، والدوالى، والمرارة', 'وبعض حالات الفتق، والمرارة'],
+  ['some hernias, varicocele, gallbladder', 'some hernias, gallbladder'],
 ]
 function retireWording<T>(v: T): T {
-  if (typeof v === 'string') return RETIRED_WORDING.reduce((s, [a, b]) => s.split(a).join(b), v as string) as T
+  // final «ى» first, so the retired phrases (written with «ى» too) match content saved with either spelling
+  if (typeof v === 'string') return RETIRED_WORDING.reduce((s, [a, b]) => s.split(a).join(b), finalYa(v as string)) as T
   if (Array.isArray(v)) return v.map(retireWording) as T
   if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, retireWording(x)])) as T
   return v
@@ -261,7 +268,7 @@ function withDoctorEdits(d: ContentDB, s: ContentDB): ContentDB {
   let surgeries = d.surgeries.filter(x => x.slug !== 'varicocele').map(x => {
     const seedX = seedOf(x.slug)
     if (!seedX) return x
-    if (x.slug === 'inguinal-hernia' && x.name.ar === 'الفتق الإربي') return { ...x, name: seedX.name, hero: seedX.hero }
+    if (x.slug === 'inguinal-hernia' && x.name.ar === 'الفتق الإربى') return { ...x, name: seedX.name, hero: seedX.hero }
     if (x.slug === 'neck-swellings') {
       const what = x.what.ar.includes('الخيشومى') ? x.what : seedX.what
       const signs = x.signs.some(g => g.ar.includes('الخيشومى')) ? x.signs : seedX.signs
@@ -277,10 +284,10 @@ function withDoctorEdits(d: ContentDB, s: ContentDB): ContentDB {
 
   const doc = d.doctor
   // seed text (any earlier version) is replaced; text the clinic wrote itself is kept
-  const oldStory = (doc.story.ar.includes('بيستقبل الأهالي في التجمع الخامس والجيزة. من أول كشف') && !doc.story.ar.includes('قصر العينى')) || doc.story.ar.includes('وليه أكتر من 30 بحث منشور فى مجلات علمية متخصصة، أغلبها عن الإحليل السفلى، والفتق الإربى بالمنظار، وتشوهات الشرج الخلقية، والشفة الأرنبية، وجراحات المناظير للأطفال.')
+  const oldStory = (doc.story.ar.includes('بيستقبل الأهالى فى التجمع الخامس والجيزة. من أول كشف') && !doc.story.ar.includes('قصر العينى')) || doc.story.ar.includes('وليه أكتر من 30 بحث منشور فى مجلات علمية متخصصة، أغلبها عن الإحليل السفلى، والفتق الإربى بالمنظار، وتشوهات الشرج الخلقية، والشفة الأرنبية، وجراحات المناظير للأطفال.')
   const oldTimeline = doc.timeline.some(m => m.d.ar.includes('(يتأكد من الدكتور)'))
-  const oldBio = doc.bio.ar.startsWith('أكتر من 17 سنة في جراحة الأطفال') || doc.bio.ar.startsWith('أكتر من 15 سنة في جراحة الأطفال') || doc.bio.ar.startsWith('أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة، بخبرة 17 سنة وأكتر من 30 بحث')
-  const oldHighlights = !doc.highlights.some(h => h.ar.includes('بحث')) || (doc.highlights.some(h => h.ar === 'شرح مكتوب قبل أي قرار') && !doc.highlights.some(h => h.ar.includes('1500')))
+  const oldBio = doc.bio.ar.startsWith('أكتر من 17 سنة فى جراحة الأطفال') || doc.bio.ar.startsWith('أكتر من 15 سنة فى جراحة الأطفال') || doc.bio.ar.startsWith('أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة، بخبرة 17 سنة وأكتر من 30 بحث')
+  const oldHighlights = !doc.highlights.some(h => h.ar.includes('بحث')) || (doc.highlights.some(h => h.ar === 'شرح مكتوب قبل أى قرار') && !doc.highlights.some(h => h.ar.includes('1500')))
   const doctor = {
     ...doc,
     story: oldStory ? s.doctor.story : doc.story,
@@ -293,7 +300,7 @@ function withDoctorEdits(d: ContentDB, s: ContentDB): ContentDB {
   let faqs = d.faqs
   if (arrival && !faqs.some(f => f.q.ar === arrival.q.ar)) {
     const cat = d.faqCategories.some(c => c.id === 'booking') ? 'booking' : arrival.category
-    const at = faqs.findIndex(f => f.q.ar === 'إزاي أحجز كشف؟')
+    const at = faqs.findIndex(f => f.q.ar === 'إزاى أحجز كشف؟')
     const item = { ...arrival, category: cat }
     faqs = at < 0 ? [item, ...faqs] : [...faqs.slice(0, at + 1), item, ...faqs.slice(at + 1)]
   }
