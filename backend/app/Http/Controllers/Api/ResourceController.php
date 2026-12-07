@@ -9,7 +9,7 @@ use Illuminate\Http\Request;
 
 /**
  * REST for every kind of website content:
- * procedures, faqs, faq-categories, branches, stats, socials, videos, surgical-videos, guide, articles, media.
+ * procedures, faqs, faq-categories, branches, stats, socials, videos, surgical-videos, guide, aftercare, articles, media.
  */
 class ResourceController extends Controller
 {

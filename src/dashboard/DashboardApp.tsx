@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useState, type FormEvent } from 'react'
 import { NavLink, Navigate, Route, Routes, Link } from 'react-router-dom'
-import { LayoutDashboard, CalendarDays, CalendarClock, Inbox, Star, Settings as Cog, LogOut, Globe, Menu, X, ExternalLink, Stethoscope, MessagesSquare, MapPin, UserRound, Images, Phone, SquarePlay, ClipboardList, Newspaper, ChartLine, BadgeCheck } from 'lucide-react'
+import { LayoutDashboard, CalendarDays, CalendarClock, Inbox, Star, Settings as Cog, LogOut, Globe, Menu, X, ExternalLink, Stethoscope, MessagesSquare, MapPin, UserRound, Images, Phone, SquarePlay, ClipboardList, FileHeart, Newspaper, ChartLine, BadgeCheck } from 'lucide-react'
 import { FullLogo, Mark } from '../components/site/Logo'
 import { useI18n } from '../lib/i18n'
 import { clearDashboard, loadDashboard, type BranchId } from '../lib/store'
@@ -45,6 +45,7 @@ const webItems = [
   { to: '/dashboard/website/contact', icon: Phone, k: 'wContact' },
   { to: '/dashboard/website/videos', icon: SquarePlay, k: 'wVideos' },
   { to: '/dashboard/website/guide', icon: ClipboardList, k: 'wGuide' },
+  { to: '/dashboard/website/aftercare', icon: FileHeart, k: 'wAftercare' },
   { to: '/dashboard/website/articles', icon: Newspaper, k: 'wArticles' },
   { to: '/dashboard/website/media', icon: Images, k: 'wMedia' },
   { to: '/dashboard/website/google', icon: BadgeCheck, k: 'wGoogle' },
@@ -193,7 +194,8 @@ export default function DashboardApp() {
               <Route path="website/branches" element={<ContentBranches />} />
               <Route path="website/doctor" element={<ContentDoctor />} />
               <Route path="website/videos" element={<ContentVideos />} />
-              <Route path="website/guide" element={<ContentGuide />} />
+              <Route path="website/guide" element={<ContentGuide key="guide" />} />
+              <Route path="website/aftercare" element={<ContentGuide key="aftercare" kind="aftercare" />} />
               <Route path="website/articles" element={<ContentArticles />} />
               <Route path="website/media" element={<ContentMedia />} />
               <Route path="website/contact" element={<ContentContact />} />

@@ -32,6 +32,8 @@ class ApiTest extends TestCase
         $this->assertCount(16, $r->json('content.surgeries'));
         $this->assertSame('', $r->json('content.youtube.apiKey'));
         $this->assertSame('tagamoa', $r->json('content.branches.0.id'));
+        $this->assertCount(7, $r->json('content.aftercare'));
+        $this->assertCount(7, $this->getJson('/api/aftercare')->assertOk()->json('data'));
         $this->getJson('/api/procedures/circumcision')->assertOk()->assertJsonPath('data.slug', 'circumcision');
         // scheduled articles stay hidden until their day
         $future = collect(json_decode(file_get_contents(database_path('seeders/data/content.json')), true)['articles'])->firstWhere(fn ($a) => $a['date'] > now('Africa/Cairo')->toDateString());
@@ -62,6 +64,10 @@ class ApiTest extends TestCase
         $ids = $this->getJson('/api/admin/branches', $h)->json('data.*.id');
         $this->putJson('/api/admin/branches/order', ['ids' => array_reverse($ids)], $h)->assertNoContent();
         $this->assertSame(array_reverse($ids), $this->getJson('/api/branches')->json('data.*.id'));
+
+        $this->putJson('/api/admin/aftercare/ac1', ['title' => ['ar' => 'قسم', 'en' => 'Section'], 'items' => ['ar' => 'نقطة', 'en' => 'Point'], 'enabled' => false], $h)->assertOk();
+        $this->assertDatabaseHas('aftercare_sections', ['id' => 'ac1', 'enabled' => false]);
+        $this->assertCount(7, $this->getJson('/api/aftercare')->json('data'));
 
         $this->putJson('/api/admin/settings/doctor', ['name' => ['ar' => 'د. خالد صلاح', 'en' => 'Dr. Khaled Salah'], 'portrait' => null], $h)->assertOk();
         $this->putJson('/api/admin/settings/secrets', ['x' => 1], $h)->assertClientError();

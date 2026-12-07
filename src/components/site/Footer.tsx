@@ -65,6 +65,7 @@ export default function Footer() {
               {surgical.show && surgical.videos.length > 0 && <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/surgical-videos">{lang === 'ar' ? 'العمليات بالتفصيل' : 'Operations in detail'}</Link></li>}
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/faq">{t(ui.nav.faq)}</Link></li>
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/before-your-visit">{t(ui.nav.guide)}</Link></li>
+              <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/after-circumcision">{t(ui.nav.aftercare)}</Link></li>
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/articles">{t(ui.nav.articles)}</Link></li>
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/contact">{t(ui.nav.contact)}</Link></li>
               <li><Link className="inline-flex min-h-11 items-center hover:text-cloud" to="/book">{t(ui.nav.book)}</Link></li>

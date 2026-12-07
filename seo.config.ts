@@ -20,7 +20,7 @@ export function seoFiles(): Plugin {
   const today = new Date().toISOString().slice(0, 10)
   const paths = [
     ['/', '1.0'], ['/about', '0.8'], ['/procedures', '0.9'], ['/branches', '0.8'], ['/book', '0.9'],
-    ['/before-your-visit', '0.7'], ['/faq', '0.7'], ['/videos', '0.6'], ['/articles', '0.6'], ['/contact', '0.6'], ['/privacy', '0.3'],
+    ['/before-your-visit', '0.7'], ['/after-circumcision', '0.6'], ['/faq', '0.7'], ['/videos', '0.6'], ['/articles', '0.6'], ['/contact', '0.6'], ['/privacy', '0.3'],
     ...[...slugs('./src/content/site.ts'), ...slugs('./src/content/surgeries-extra.ts')].map(s => [`/procedures/${s}`, '0.8']),
     ...slugs('./src/content/guide-articles.ts', 'articleSeed').map(s => [`/articles/${s}`, '0.5']),
   ]
