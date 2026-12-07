@@ -268,6 +268,7 @@ export const ui = {
     branches: { ar: 'الفروع', en: 'Branches' },
     faq: { ar: 'أسئلة الأهالى', en: 'Parents\' Questions' },
     videos: { ar: 'الفيديوهات', en: 'Videos' },
+    operatingRoom: { ar: 'من غرفة العمليات', en: 'From the OR' },
     guide: { ar: 'قبل زيارتك', en: 'Before your visit' },
     articles: { ar: 'مقالات للأهالى', en: 'Articles for parents' },
     contact: { ar: 'تواصل معنا', en: 'Contact' },

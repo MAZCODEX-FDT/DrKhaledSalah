@@ -37,8 +37,8 @@ export default function Footer() {
 
         <div className="grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-5">
+            {/* The logo already carries the name and title, so the title line under it is gone */}
             <Logo className="h-20" />
-            <p className="text-sm leading-relaxed text-cloud/55">{t(doctor.title)}</p>
             <div className="flex gap-2">
               {socials.map(s => (
                 <a key={s.id} href={s.url} target="_blank" rel="noreferrer" className="flex size-10 items-center justify-center rounded-full border hairline text-cloud/70 transition hover:border-gold hover:text-gold" aria-label={s.label}><SocialIcon platform={s.platform} /></a>

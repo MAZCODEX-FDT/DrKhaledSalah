@@ -5,13 +5,15 @@ import Logo from './Logo'
 import { useI18n } from '../../lib/i18n'
 import { ui } from '../../content/site'
 import { getLenis } from '../../lib/smooth'
+import { useSite } from '../../lib/content'
 
-const links = [
+const allLinks = [
   { to: '/', k: 'home' },
   { to: '/about', k: 'about' },
   { to: '/procedures', k: 'surgeries' },
   { to: '/branches', k: 'branches' },
   { to: '/videos', k: 'videos' },
+  { to: '/surgical-videos', k: 'operatingRoom' },
   { to: '/faq', k: 'faq' },
   { to: '/before-your-visit', k: 'guide' },
   { to: '/articles', k: 'articles' },
@@ -19,7 +21,7 @@ const links = [
 ] as const
 
 // Shorter labels so nine links fit the desktop bar (the menu sheet and footer keep the full names)
-const short: Partial<Record<(typeof links)[number]['k'], { ar: string; en: string }>> = {
+const short: Partial<Record<(typeof allLinks)[number]['k'], { ar: string; en: string }>> = {
   faq: { ar: 'الأسئلة', en: 'FAQ' },
   articles: { ar: 'المدونة', en: 'Blog' },
   contact: { ar: 'تواصل', en: 'Contact' },
@@ -27,6 +29,9 @@ const short: Partial<Record<(typeof links)[number]['k'], { ar: string; en: strin
 
 export default function Navbar() {
   const { t, toggle, lang } = useI18n()
+  // «من غرفة العمليات» shows only while Dashboard → YouTube videos → operation videos page is switched on
+  const { surgical } = useSite()
+  const links = allLinks.filter(l => l.k !== 'operatingRoom' || surgical.show)
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
 
@@ -48,7 +53,7 @@ export default function Navbar() {
           scrolled ? 'bg-navy/95 backdrop-blur-xl border border-white/10 shadow-[0_20px_60px_-30px_rgba(0,0,0,.7)]' : 'bg-transparent'
         }`}
       >
-        <Logo className={`transition-all duration-700 ease-lux ${scrolled ? 'h-12' : 'h-[4.75rem]'}`} />
+        <Logo className={`transition-all duration-700 ease-lux ${scrolled ? 'h-14' : 'h-[4.75rem]'}`} />
         <ul className="hidden items-center xl:flex">
           {links.filter(l => l.k !== 'home').map(l => (
             <li key={l.to}>

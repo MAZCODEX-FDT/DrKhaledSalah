@@ -119,7 +119,7 @@ export default function ContentVideos() {
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
             <h3 className="font-semibold">{t(tr('القناة التانية: العمليات بالتفصيل', 'Second channel: operations in detail'))}</h3>
-            <p className="mt-1 max-w-2xl text-sm text-[#5e6a7a]">{t(tr('فيديوهات العمليات من قناة الدكتور التانية، فى صفحة لوحدها (/surgical-videos) عليها تنبيه إنها للكبار والمتخصصين. الصفحة مقفولة لحد ما الدكتور يقرر يظهرها.', 'Operation videos from the doctor\'s second channel, on their own page (/surgical-videos) with a notice that they are for adults and professionals. The page stays off until the doctor decides to show it.'))}</p>
+            <p className="mt-1 max-w-2xl text-sm text-[#5e6a7a]">{t(tr('فيديوهات العمليات من قناة الدكتور التانية، فى صفحة لوحدها (/surgical-videos) عليها تنبيه إنها للكبار والمتخصصين. وهى نفسها «من غرفة العمليات» فى قايمة الموقع فوق. لو قفلتها، الرابط بيختفى من القايمة والفوتر.', 'Operation videos from the doctor\'s second channel, on their own page (/surgical-videos) with a notice that they are for adults and professionals. It is the «From the OR» link in the site header; switching it off hides that link and the footer link.'))}</p>
           </div>
           <Btn onClick={runSurgSync} disabled={(!yt.apiKey && !sk.youtube) || surgSyncing}><RefreshCw className={`size-4 ${surgSyncing ? 'animate-spin' : ''}`} />{t(tr('اسحب دلوقتى', 'Sync now'))}</Btn>
         </div>
