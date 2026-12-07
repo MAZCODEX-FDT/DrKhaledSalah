@@ -110,7 +110,7 @@ function seed(): ContentDB {
     socials: contactSeed.socials.map(x => ({ ...x, id: uid(), enabled: true })),
     videos: seedVideos,
     youtube: { channel: 'UCmHqUf0vI7lohE_7NbLd3DA', apiKey: '', autoShow: false, lastSync: null, lastError: null },
-    surgical: { channel: SURGICAL_CHANNEL, show: false, lastSync: null, lastError: null, videos: [] },
+    surgical: { channel: SURGICAL_CHANNEL, show: true, lastSync: null, lastError: null, videos: [] },
     tracking: { ga4: '', pixel: '', askConsent: true },
     google: { placeId: '', placeName: '', apiKey: '', rating: null, count: null, mapsUrl: '', reviews: [], lastSync: null, lastError: null },
     guide: guideSeed.map(g => ({ ...g, id: uid(), enabled: true })),
