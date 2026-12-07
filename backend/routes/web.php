@@ -1,25 +1,21 @@
 <?php
 
-use App\Support\Documents;
+use App\Models\Article;
+use App\Models\Procedure;
 use Illuminate\Support\Facades\Route;
 
 // Built from the current content, so new procedures and articles appear without a redeploy
 Route::get('/sitemap.xml', function () {
     $site = rtrim(config('app.url'), '/');
-    $c = Documents::get(Documents::CONTENT) ?? [];
     $paths = [['/', '1.0'], ['/about', '0.8'], ['/procedures', '0.9'], ['/branches', '0.8'], ['/book', '0.9'],
         ['/before-your-visit', '0.7'], ['/faq', '0.7'], ['/videos', '0.6'], ['/articles', '0.6'], ['/contact', '0.6']];
-    foreach ($c['surgeries'] ?? [] as $s) {
-        if (($s['enabled'] ?? true) && ! empty($s['slug'])) {
-            $paths[] = ['/procedures/'.$s['slug'], '0.8'];
-        }
+    foreach (Procedure::where('enabled', true)->orderBy('position')->pluck('slug') as $slug) {
+        $paths[] = ['/procedures/'.$slug, '0.8'];
     }
+    // scheduled articles (date still ahead, Cairo time) join the sitemap on their day
     $cairoToday = now('Africa/Cairo')->toDateString();
-    foreach ($c['articles'] ?? [] as $a) {
-        // scheduled articles (date still ahead) join the sitemap on their day
-        if (! empty($a['enabled']) && ! empty($a['slug']) && ($a['date'] ?? '') <= $cairoToday) {
-            $paths[] = ['/articles/'.$a['slug'], '0.5'];
-        }
+    foreach (Article::where('enabled', true)->where('slug', '!=', '')->where(fn ($q) => $q->whereNull('date')->orWhere('date', '<=', $cairoToday))->orderBy('position')->pluck('slug') as $slug) {
+        $paths[] = ['/articles/'.$slug, '0.5'];
     }
     $today = now()->toDateString();
     $urls = implode("\n", array_map(fn ($p) => "  <url><loc>{$site}".e($p[0])."</loc><lastmod>{$today}</lastmod><priority>{$p[1]}</priority></url>", $paths));

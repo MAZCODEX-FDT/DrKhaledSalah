@@ -31,4 +31,18 @@ class AuthController extends Controller
 
         return response()->noContent();
     }
+
+    /** Staff change their own password (all other sign-ins of that account end). */
+    public function password(Request $r)
+    {
+        $d = $r->validate(['current' => 'required|string', 'password' => 'required|string|min:10|confirmed']);
+        $user = $r->user();
+        if (! Hash::check($d['current'], $user->password)) {
+            return response()->json(['message' => 'Current password is wrong'], 422);
+        }
+        $user->update(['password' => $d['password']]);
+        $user->tokens()->where('id', '!=', $user->currentAccessToken()->id)->delete();
+
+        return response()->noContent();
+    }
 }

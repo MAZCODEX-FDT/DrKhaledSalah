@@ -1,7 +1,9 @@
 # Putting the site on Bluehost (shared hosting)
 
 The website and its dashboard run as one Laravel app with a MySQL database.
-Laravel 13 needs **PHP 8.3 or newer** (cPanel → MultiPHP Manager).
+Bluehost shared hosting has no Node server, and none is needed: the React site is built ahead of time and Laravel serves it.
+
+**Needs:** PHP 8.3 or newer (cPanel → MultiPHP Manager) and MySQL 5.7+ or MariaDB 10.3+ (every current Bluehost plan has both).
 
 ## What you upload
 
@@ -12,66 +14,113 @@ Laravel 13 needs **PHP 8.3 or newer** (cPanel → MultiPHP Manager).
 
 ## First setup (once)
 
-1. **Database.** In cPanel → MySQL Databases, create a database and a user. Give the user all privileges on that database. Bluehost adds your cPanel prefix to both names, for example `abcd_clinic`.
-2. **Upload.** In cPanel → File Manager, upload `clinic-server.zip` to your home folder (next to `public_html`, not inside it). Extract it. This gives `~/clinic/`.
+1. **Database.** cPanel → MySQL Databases: create a database and a user, then add the user to the database with **All privileges**. Bluehost adds your cPanel prefix to both names, for example `abcd_clinic`.
+2. **Upload.** cPanel → File Manager: upload `clinic-server.zip` to your home folder (next to `public_html`, not inside it) and extract it. This gives `~/clinic/`.
 3. **Point the domain at `clinic/public`.**
    - **Option A (recommended).** cPanel → Domains → manage the domain → set its document root to `clinic/public`.
-   - **Option B.** Use this if the main domain must stay on `public_html`. Move `clinic/` into `public_html/clinic/`. Then copy `clinic/deploy/public_html.htaccess` to `public_html/.htaccess`.
-4. **Settings.** In `clinic/`, copy `.env.example` to `.env` and fill in these values:
+   - **Option B.** If the main domain must stay on `public_html`: move `clinic/` into `public_html/clinic/`, then copy `clinic/deploy/public_html.htaccess` to `public_html/.htaccess`.
+4. **Settings.** In `clinic/`, copy `.env.example` to `.env` and fill in:
    - `APP_URL`: the live address, for example `https://drkhaledsalah.com`.
-   - `DB_DATABASE`, `DB_USERNAME` and `DB_PASSWORD`: from step 1.
-   - Optionally `GOOGLE_PLACES_API_KEY` and `YOUTUBE_API_KEY`. Keys set here never reach the browser.
-5. **Finish in Terminal.** Open cPanel → Terminal, or connect over SSH. Then run:
+   - `DB_DATABASE`, `DB_USERNAME`, `DB_PASSWORD`: from step 1 (with the prefix).
+   - `ADMIN_EMAIL`, `ADMIN_PASSWORD` (10+ characters), `ADMIN_NAME`: the first dashboard account. Delete the password line after step 5.
+   - Optional: `YOUTUBE_API_KEY` and `GOOGLE_PLACES_API_KEY`. Keys set here never reach the browser. If empty, the keys typed in Dashboard → YouTube / Google reviews are used (stored encrypted).
+5. **Finish in Terminal.** cPanel → Terminal (or SSH):
    ```
    cd ~/clinic
    php artisan key:generate
    php artisan migrate --force
-   php artisan clinic:admin you@example.com --name="Hagar"
+   php artisan db:seed --force
    php artisan config:cache && php artisan route:cache
    ```
-   `clinic:admin` asks for a password of at least 10 characters. Run it again for each staff member. Running it again for an existing email resets that person's password.
-6. **Cron.** In cPanel → Cron Jobs, add a job that runs every minute (`* * * * *`):
+   - `migrate` creates the tables (list below).
+   - `db:seed` loads the site's current content (16 procedures with their questions, FAQs by category, both branches, the doctor, numbers, socials, 79 YouTube videos, the visit guide, 46 articles, the image library) and creates the dashboard account from `ADMIN_EMAIL`. It never overwrites content that already exists, so running it again is safe.
+   - More staff accounts, or a password reset: `php artisan clinic:admin name@example.com --name="Aya"`.
+6. **Cron.** cPanel → Cron Jobs → every minute (`* * * * *`):
    ```
    cd ~/clinic && php artisan schedule:run >> /dev/null 2>&1
    ```
-   This runs the Google rating and reviews refresh every Monday at 4:00 AM Cairo time, and the YouTube videos refresh every day at 4:30 AM.
-7. **HTTPS.** Turn on cPanel → SSL/TLS Status → AutoSSL for the domain. `public/.htaccess` then sends every visit to `https://` and the bare domain (no `www`).
-   - **Old site.** If the old site lived on another domain, point that domain at the same folder or add a cPanel redirect (Domains → Redirects, 301) to the new domain. For old page paths, add one `RewriteRule` line each in the "Old site pages" block of `public/.htaccess`.
-   - **Search Console.** Verify the domain with a DNS TXT record (cPanel → Zone Editor), or build with `GSC_VERIFICATION=<code>` to add the HTML tag.
+   This refreshes the Google rating and reviews every Monday at 4:00 AM Cairo time, and the YouTube videos every day at 4:30 AM (operations channel at 4:45 AM).
+7. **HTTPS.** cPanel → SSL/TLS Status → run AutoSSL for the domain. `public/.htaccess` then sends every visit to `https://` and the bare domain (no `www`).
+   - **Old site.** Point the old domain at the same folder, or add a 301 redirect (cPanel → Domains → Redirects). For old page paths, add one `RewriteRule` line each in the "Old site pages" block of `public/.htaccess`.
+   - **Search Console.** Verify with a DNS TXT record (cPanel → Zone Editor), or build with `GSC_VERIFICATION=<code>` to add the HTML tag.
+8. **Google keys.** In Google Cloud (project "Dr Khaled Salah Website"), add the real domain to the YouTube key's website restrictions. The Google reviews refresh uses the Places API, which only works once **billing is linked** to the project (Billing → Link a billing account); the monthly free credit covers a weekly refresh.
 
-Open `/dashboard`, sign in, and the site's built-in content is published on your first sign-in. From then on, every save in Dashboard → Website goes live for all visitors.
+Open `https://<domain>/dashboard` and sign in. Every save in the dashboard goes live for all visitors at once.
 
 ## Updating the site later
 
-1. Upload and extract the new zip over `~/clinic/`.
-2. Your `.env` and the images uploaded from the dashboard (`public/uploads/`) are not in the zip, so they stay as they are.
-3. Then run:
+1. Upload the new zip and extract it over `~/clinic/`. Your `.env` and the images uploaded from the dashboard (`public/uploads/`) are not in the zip, so they stay.
+2. Run:
    ```
    cd ~/clinic && php artisan migrate --force && php artisan config:cache && php artisan route:cache
    ```
 
-## What lives where
+## The database
 
-| What | Where |
+| Table | What's in it |
 |---|---|
-| Website content (procedures, FAQs, branches, videos, articles…) | MySQL table `documents`, key `content` |
-| Patients, appointments, inquiries, review requests | MySQL table `documents`, key `dashboard`. Encrypted with `APP_KEY`. |
-| Dashboard staff accounts | MySQL table `users` |
-| Images uploaded in the dashboard | `public/uploads/media/` |
-| Sitemap and robots.txt | Built live at `/sitemap.xml` and `/robots.txt` |
+| `procedures`, `procedure_faqs` | Procedure pages and each page's questions |
+| `faq_categories`, `faqs` | Parents' questions by category |
+| `branches` | Settlement and Giza: address, hours, WhatsApp, map, photo |
+| `settings` | The doctor (bio, story, timeline, photos), contact, YouTube and Google settings, analytics IDs, dashboard goals. The API keys typed in the dashboard are in the `secrets` row, encrypted |
+| `stats`, `socials`, `guide_sections` | Home numbers, social links, "Before your visit" |
+| `videos` | YouTube videos: `channel` = `main` (the doctor's explanations) or `surgical` (operations channel) |
+| `articles` | Articles for parents. A date after today keeps an article scheduled until that day (Cairo time) |
+| `media` | Image library. Uploaded files are in `public/uploads/media/` |
+| `google_reviews` | The latest Google reviews, with the ones hidden in the dashboard |
+| `inquiries` | Leads: name, mobile, child's age, procedure, branch, preferred day (no clock time), source, stage |
+| `patients`, `appointments`, `review_requests` | The clinic dashboard |
+| `users`, `personal_access_tokens` | Dashboard accounts and sign-ins (12 hours) |
 
-**Back up two things.** The database (cPanel → Backup) and `public/uploads/`.
+Names, phone numbers, notes and messages of families are **encrypted** in MySQL with `APP_KEY`.
 
-**Keep `.env` safe.** If `APP_KEY` changes or is lost, the encrypted patient data cannot be read.
+**Back up** the database (cPanel → Backup, or phpMyAdmin → Export) and `public/uploads/`.
+**Keep `.env` safe.** If `APP_KEY` is lost or changed, the encrypted family data cannot be read.
 
-## API (for reference)
+## API
 
-| Method | Path | Who |
+All responses are JSON. Bilingual text is `{"ar": "...", "en": "..."}`.
+
+**Public (the website)**
+
+| Method | Path | |
 |---|---|---|
-| GET | `/api/content` | public (API keys removed) |
-| POST | `/api/inquiries` | public booking form (6 per minute per visitor) |
-| POST | `/api/login` | staff sign-in, returns a 12-hour token (5 tries per minute) |
-| GET / PUT | `/api/admin/content` | staff |
-| GET / PUT | `/api/admin/dashboard` | staff |
-| POST | `/api/admin/sync/google`, `/api/admin/sync/youtube` | staff ("Update now" buttons) |
-| GET | `/api/admin/places?q=` | staff (find the clinic's Google listing) |
+| GET | `/api/content` | Everything the site shows, in one request (API keys and hidden reviews removed) |
+| GET | `/api/procedures`, `/api/procedures/{slug}` | Visible procedures with their questions |
+| GET | `/api/articles`, `/api/articles/{slug}` | Published articles (scheduled ones appear on their day) |
+| GET | `/api/faqs`, `/api/faq-categories`, `/api/branches`, `/api/stats`, `/api/socials`, `/api/videos`, `/api/surgical-videos`, `/api/guide` | Visible items, in the dashboard's order |
+| POST | `/api/inquiries` | Booking form: `name`, `phone`, `childAge`, `branch`, `procedure`, `preferredDay`, `message`. 6 per minute per visitor |
+| POST | `/api/login` | `email`, `password` → a 12-hour token. 5 tries per minute |
+
+**Dashboard** (header `Authorization: Bearer <token>`)
+
+| Method | Path | |
+|---|---|---|
+| GET | `/api/admin/content` | Everything, with the API keys typed in the dashboard |
+| PUT | `/api/admin/content` | Replace all content at once (`{"content": {...}}`) |
+| GET, POST | `/api/admin/{type}` | List, create. `{type}` = `procedures`, `faqs`, `faq-categories`, `branches`, `stats`, `socials`, `videos`, `surgical-videos`, `guide`, `articles`, `media` |
+| PUT, DELETE | `/api/admin/{type}/{id}` | Create or update, delete. Deleting an image clears every slot that used it |
+| PUT | `/api/admin/{type}/order` | `{"ids": [...]}` in the new order |
+| POST | `/api/admin/media/upload` | Image file upload (`multipart/form-data`: `file`, `alt_ar`, `alt_en`), up to 8 MB |
+| PUT | `/api/admin/settings/{key}` | `doctor`, `contact`, `youtube`, `surgical`, `google`, `tracking`: send only what changed |
+| POST | `/api/admin/sync/youtube`, `/api/admin/sync/youtube-surgical`, `/api/admin/sync/google` | "Sync now" buttons |
+| GET | `/api/admin/places?q=` | Find the clinic's Google listing |
+| GET | `/api/admin/dashboard` | Patients, appointments, leads, review requests and goals in one request |
+| GET, POST, PUT, DELETE | `/api/admin/{patients,appointments,inquiries,review-requests}[/{id}]` | Clinic records |
+| POST | `/api/admin/inquiries/{id}/convert` | Lead → patient + consultation (`date`) |
+| PUT | `/api/admin/dashboard/settings` | Monthly goals |
+| PUT | `/api/admin/password` | `current`, `password`, `password_confirmation` |
+| POST | `/api/admin/logout` | |
+
+## For developers
+
+```
+cd backend
+composer install
+cp .env.example .env && php artisan key:generate   # set DB_* for a local MySQL/MariaDB
+php artisan migrate --seed
+php artisan test                                    # feature tests (SQLite in memory)
+```
+
+The seed content (`database/seeders/data/content.json`) is exported from the React app's built-in copy with `node scripts/export-seed.mjs` (project root). Run it again after changing `src/content/*`.
+The GitHub Pages demo is built without the backend (`npm run build:demo`) and keeps its data in the browser.

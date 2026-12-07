@@ -45,7 +45,7 @@ All copy lives in `src/content/site.ts`.
 - [ ] Doctor portrait and clinic photos from the shoot (About page placeholder)
 - [ ] Real YouTube video IDs per procedure (`Videos.tsx`, `ProcedureDetail.tsx`)
 - [ ] Settlement Google review short link (`dashboard/pages/Reviews.tsx`)
-- [ ] Replace the demo localStorage store (`src/lib/store.ts`) and demo login with a real backend and authentication (patient data is health data)
+- [x] Real backend: Laravel + MySQL in `backend/` (staff sign-in, encrypted family data). Deploy steps: `backend/DEPLOY.md`
 - [ ] Final domain (drkhaledsalah.com vs dr-khaledsalah.com) and redirect from the old site
 
 ## Website content (CMS)
@@ -53,6 +53,10 @@ All copy lives in `src/content/site.ts`.
 Dashboard → **Website content** edits the public site: procedures (add, edit, delete, reorder, show/hide, cover image, YouTube video, FAQs), general FAQs, branches (photo, main branch), the doctor (name, title, bio, highlights, portrait, home banner image, numbers) and an image library.
 
 - Store: `src/lib/content.ts` (`useSite()` for the site, `cms.*` for edits). Seed copy lives in `src/content/site.ts` and `src/content/surgeries-extra.ts`.
-- Demo: content and uploaded images (compressed to WebP) are kept in this browser's localStorage, so edits are only visible in the same browser.
-- Before launch: replace `load`/`commit` with a backend (for example Supabase tables plus Storage for images) so edits publish for every visitor.
+- Live site (built with `VITE_BACKEND=1`, see `backend/DEPLOY.md`): content lives in MySQL tables (one per kind: procedures, FAQs, branches, videos, articles, images…). The site loads it from `/api/content`; each dashboard edit is sent to the REST API, and uploaded images are stored as files in `backend/public/uploads/`.
+- GitHub Pages demo: no server, so content and uploaded images (compressed to WebP) stay in this browser's localStorage.
+
+## Backend
+
+`backend/` is a Laravel 13 + MySQL app for Bluehost shared hosting: REST API for every content type, image uploads, staff sign-in (Sanctum tokens), leads from the booking form (name, mobile, child's age, procedure, branch, preferred day), patients and appointments (encrypted), daily YouTube sync and weekly Google reviews refresh (cron). Setup, tables and API list: [`backend/DEPLOY.md`](backend/DEPLOY.md).
 - The 12 added procedures are draft copy for Dr. Khaled Salah to review.

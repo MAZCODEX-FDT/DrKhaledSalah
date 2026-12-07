@@ -18,7 +18,7 @@ export default function Inquiries() {
   const [convert, setConvert] = useState<string | null>(null)
   const [adding, setAdding] = useState(false)
   const [when, setWhen] = useState({ date: todayISO(), time: '18:00' })
-  const [nf, setNf] = useState({ name: '', phone: '', branch: 'tagamoa' as BranchId, procedure: 'consultation' as ProcedureId, source: 'whatsapp' as Source, message: '' })
+  const [nf, setNf] = useState({ name: '', phone: '', branch: 'tagamoa' as BranchId, procedure: 'consultation' as ProcedureId, source: 'whatsapp' as Source, message: '', childAge: '', preferredDay: '' })
 
   const list = useMemo(() => inquiries.filter(q => branch === 'all' || q.branch === branch), [inquiries, branch])
   const booked = list.filter(q => q.stage === 'booked').length
@@ -51,7 +51,8 @@ export default function Inquiries() {
                         <p className="font-medium">{q.name}</p>
                         <Pill className="bg-[#e3f2fb] !px-2 !py-0.5 text-[.65rem] text-[#5e6a7a]">{t(sourceLabel[q.source])}</Pill>
                       </div>
-                      <p className="mt-1 text-xs text-[#5e6a7a]">{t(procLabel[q.procedure])} · {t(branchLabel[q.branch])}</p>
+                      <p className="mt-1 text-xs text-[#5e6a7a]">{t(procLabel[q.procedure] ?? { ar: q.procedure, en: q.procedure })} · {t(branchLabel[q.branch] ?? { ar: q.branch, en: q.branch })}</p>
+                      {(q.childAge || q.preferredDay) && <p className="mt-1 text-xs text-[#5e6a7a]">{[q.childAge && `${t(tr('السن', 'Age'))}: ${q.childAge}`, q.preferredDay && `${t(tr('اليوم', 'Day'))}: ${q.preferredDay}`].filter(Boolean).join(' · ')}</p>}
                       {q.message && <p className="mt-2 line-clamp-2 text-xs text-[#3a4652]">{q.message}</p>}
                       <div className="mt-3 flex items-center gap-1 border-t border-[#e3f2fb] pt-2">
                         <a href={`https://wa.me/${q.phone.replace(/\D/g, '')}`} target="_blank" rel="noreferrer" className="rounded-lg p-1.5 text-[#13917f] hover:bg-[#e3f2fb]" aria-label="WhatsApp"><MessageCircle className="size-4" /></a>
@@ -85,7 +86,7 @@ export default function Inquiries() {
       </Modal>
 
       <Modal open={adding} onClose={() => setAdding(false)} title={t(tr('استفسار جديد', 'New inquiry'))}>
-        <form onSubmit={e => { e.preventDefault(); actions.addInquiry(nf); setAdding(false); setNf({ ...nf, name: '', phone: '', message: '' }) }} className="grid gap-4 sm:grid-cols-2">
+        <form onSubmit={e => { e.preventDefault(); actions.addInquiry(nf); setAdding(false); setNf({ ...nf, name: '', phone: '', message: '', childAge: '', preferredDay: '' }) }} className="grid gap-4 sm:grid-cols-2">
           <Field label={t(tr('الاسم', 'Name'))}><input required value={nf.name} onChange={e => setNf({ ...nf, name: e.target.value })} /></Field>
           <Field label={t(tr('الموبايل', 'Phone'))}><input required dir="ltr" value={nf.phone} onChange={e => setNf({ ...nf, phone: e.target.value })} /></Field>
           <Field label={t(tr('الفرع', 'Branch'))}>
@@ -103,6 +104,8 @@ export default function Inquiries() {
               {procOrder.map(p => <option key={p} value={p}>{t(procLabel[p])}</option>)}
             </select>
           </Field></div>
+          <Field label={t(tr('سن الطفل', 'Child\'s age'))}><input value={nf.childAge} onChange={e => setNf({ ...nf, childAge: e.target.value })} /></Field>
+          <Field label={t(tr('اليوم المناسب', 'Preferred day'))}><input value={nf.preferredDay} onChange={e => setNf({ ...nf, preferredDay: e.target.value })} /></Field>
           <div className="sm:col-span-2"><Field label={t(tr('الرسالة', 'Message'))}><textarea rows={2} value={nf.message} onChange={e => setNf({ ...nf, message: e.target.value })} /></Field></div>
           <div className="flex justify-end gap-2 sm:col-span-2">
             <Btn type="button" variant="ghost" onClick={() => setAdding(false)}>{t(tr('إلغاء', 'Cancel'))}</Btn>
