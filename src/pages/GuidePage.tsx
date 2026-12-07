@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Check, Download, MessageCircle, Phone, Printer } from 'lucide-react'
+import { Check, Download, FileHeart, MessageCircle, Phone, Printer } from 'lucide-react'
 import PageHero from './PageHero'
 import Reveal from '../components/site/Reveal'
 import { FullLogo } from '../components/site/Logo'
@@ -62,6 +62,7 @@ export default function GuidePage() {
             <Link to="/book" className="btn-blue"><MessageCircle className="size-4" />{t(ui.nav.book)}</Link>
             <Link to="/faq" className="btn-ghost !border-ink/15 hover:!bg-night/5">{t(ui.nav.faq)}</Link>
             <Link to="/articles" className="btn-ghost !border-ink/15 hover:!bg-night/5">{t(ui.nav.articles)}</Link>
+            <Link to="/after-circumcision" className="btn-ghost !border-ink/15 hover:!bg-night/5"><FileHeart className="size-4" />{ar ? 'تعليمات بعد الطهارة' : 'Care after circumcision'}</Link>
           </div>
           <p className="mt-6 text-sm text-ink/50">{ar ? 'الإرشادات دى عامة. التعليمات اللى الدكتور بيكتبهالك فى الكشف هى اللى تمشى عليها.' : 'This guidance is general. Follow the instructions the doctor writes for you at the consultation.'}</p>
         </Reveal>

@@ -161,4 +161,8 @@ html[lang="ar"] .eyebrow { font-family: var(--ff-body); letter-spacing: 0; font-
   .ps-foot div { display: flex; flex-direction: column; }
   .ps-foot strong { color: #163e7a; }
   .ps-note { margin-top: 8pt; font-size: 8.5pt; color: #5e6a7a; }
+  /* blank boxes the clinic fills by hand (aftercare sheet) */
+  .ps-grid section.ps-fill { min-height: 62pt; border-style: dashed; }
+  .ps-fill p { margin-top: 2pt; }
+  .ps-fill small { display: block; margin-top: 14pt; font-size: 8pt; color: #5e6a7a; }
 }

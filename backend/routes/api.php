@@ -7,7 +7,7 @@ use App\Http\Controllers\Api\ResourceController;
 use App\Http\Controllers\Api\SettingsController;
 use Illuminate\Support\Facades\Route;
 
-$content = ['procedures', 'faqs', 'faq-categories', 'branches', 'stats', 'socials', 'videos', 'surgical-videos', 'guide', 'articles', 'media'];
+$content = ['procedures', 'faqs', 'faq-categories', 'branches', 'stats', 'socials', 'videos', 'surgical-videos', 'guide', 'aftercare', 'articles', 'media'];
 $clinic = ['patients', 'appointments', 'inquiries', 'review-requests'];
 
 /** Standard REST routes for each type: GET list, POST create, PUT /{id} create-or-update, DELETE /{id}. */

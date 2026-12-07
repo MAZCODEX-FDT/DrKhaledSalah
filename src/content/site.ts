@@ -270,6 +270,7 @@ export const ui = {
     videos: { ar: 'الفيديوهات', en: 'Videos' },
     operatingRoom: { ar: 'من غرفة العمليات', en: 'From the OR' },
     guide: { ar: 'قبل زيارتك', en: 'Before your visit' },
+    aftercare: { ar: 'بعد الطهارة', en: 'After circumcision' },
     articles: { ar: 'مقالات للأهالى', en: 'Articles for parents' },
     contact: { ar: 'تواصل معنا', en: 'Contact' },
     book: { ar: 'احجز كشف', en: 'Book a Visit' },

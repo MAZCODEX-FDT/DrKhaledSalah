@@ -14,6 +14,7 @@ const events: [string, [string, string]][] = [
   ['contact_call', ['ضغطة على زرار الاتصال، مع الفرع والصفحة', 'Call button tap, with branch and page']],
   ['video_play', ['تشغيل فيديو، مع اسمه', 'Video played, with its title']],
   ['guide_download', ['تحميل أو طباعة دليل قبل الزيارة', 'Before-your-visit sheet downloaded or printed']],
+  ['aftercare_download', ['تحميل أو طباعة ورقة تعليمات بعد الطهارة', 'After-circumcision sheet downloaded or printed']],
   ['nearest_branch', ['الزائر استخدم "أقرب فرع"', 'Visitor used "nearest branch"']],
 ]
 

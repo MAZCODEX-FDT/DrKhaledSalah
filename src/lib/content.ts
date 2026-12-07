@@ -6,6 +6,7 @@ import { extraSurgeries } from '../content/surgeries-extra'
 import { seedVideos } from '../content/videos'
 import { stockPhotos, STOCK_VERSION, realPhotoKeys } from '../content/stock'
 import { guideSeed, articleSeed } from '../content/guide-articles'
+import { aftercareSeed } from '../content/aftercare'
 import { scheduledArticles } from '../content/articles-scheduled'
 import { cairoToday, isScheduled } from './schedule'
 import { finalYa } from './arabic'
@@ -62,6 +63,8 @@ export interface ContentDB {
   surgical: SurgicalChannel
   google: GoogleSync
   guide: GuideSection[]
+  /** "After circumcision" home-care page and sheet. Same shape as the guide; the last section is the warning list. */
+  aftercare: GuideSection[]
   tracking: Tracking
   articles: Article[]
   branches: CmsBranch[]
@@ -114,6 +117,7 @@ function seed(): ContentDB {
     tracking: { ga4: '', pixel: '', askConsent: true },
     google: { placeId: '', placeName: '', apiKey: '', rating: null, count: null, mapsUrl: '', reviews: [], lastSync: null, lastError: null },
     guide: guideSeed.map(g => ({ ...g, id: uid(), enabled: true })),
+    aftercare: aftercareSeed.map(g => ({ ...g, id: uid(), enabled: true })),
     articles: [
       // newest first, so each scheduled article lands at the top of the list on its day
       ...[...scheduledArticles].sort((a, b) => b.date.localeCompare(a.date)).map(a => ({ ...a, id: uid(), image: null, procedure: a.procedure ?? '', enabled: true })),
@@ -321,6 +325,7 @@ function upgrade(d: ContentDB | null): ContentDB | null {
           // Browsers that never synced the channel get the built-in list of the most watched videos
           videos: d.videos?.length ? d.videos : s.videos,
           guide: d.guide ?? s.guide,
+          aftercare: d.aftercare ?? s.aftercare,
           tracking: { ...s.tracking, ...d.tracking },
           google: { ...s.google, ...d.google },
           surgical: { ...s.surgical, ...d.surgical },
@@ -374,7 +379,7 @@ let base: ContentDB | null = null
 const LISTS: [type: string, get: (d: ContentDB) => { id: string }[]][] = [
   ['media', d => d.media], ['faq-categories', d => d.faqCategories], ['procedures', d => d.surgeries], ['faqs', d => d.faqs],
   ['branches', d => d.branches], ['stats', d => d.stats], ['socials', d => d.socials], ['videos', d => d.videos],
-  ['surgical-videos', d => d.surgical.videos], ['guide', d => d.guide], ['articles', d => d.articles],
+  ['surgical-videos', d => d.surgical.videos], ['guide', d => d.guide], ['aftercare', d => d.aftercare], ['articles', d => d.articles],
 ]
 const SETTINGS: [key: string, get: (d: ContentDB) => object][] = [
   ['doctor', d => d.doctor], ['contact', d => d.contact], ['tracking', d => d.tracking], ['youtube', d => d.youtube],
@@ -515,7 +520,7 @@ const move = <T,>(list: T[], i: number, dir: -1 | 1) => {
   const j = i + dir; if (j < 0 || j >= list.length) return list
   const next = [...list]; [next[i], next[j]] = [next[j], next[i]]; return next
 }
-type ListKey = 'surgeries' | 'faqs' | 'branches' | 'stats' | 'media' | 'faqCategories' | 'socials' | 'videos' | 'guide' | 'articles'
+type ListKey = 'surgeries' | 'faqs' | 'branches' | 'stats' | 'media' | 'faqCategories' | 'socials' | 'videos' | 'guide' | 'aftercare' | 'articles'
 
 export const cms = {
   setDoctor(patch: Partial<CmsDoctor>) { commit({ ...db, doctor: { ...db.doctor, ...patch } }) },
@@ -651,6 +656,7 @@ export function useSite() {
     // The featured video, or the first live one when none is marked
     featuredVideo: d.videos.find(v => v.featured && v.enabled && youtubeId(v.url)) ?? d.videos.find(v => v.enabled && youtubeId(v.url)) ?? null,
     guide: d.guide.filter(g => g.enabled),
+    aftercare: d.aftercare.filter(g => g.enabled),
     // scheduled articles (date still ahead, Cairo time) stay hidden until their day
     articles: d.articles.filter(a => a.enabled && a.slug && !isScheduled(a.date, today)),
     img: (id: string | null | undefined) => imageSrc(d, id),

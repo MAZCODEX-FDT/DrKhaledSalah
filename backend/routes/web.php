@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\Route;
 Route::get('/sitemap.xml', function () {
     $site = rtrim(config('app.url'), '/');
     $paths = [['/', '1.0'], ['/about', '0.8'], ['/procedures', '0.9'], ['/branches', '0.8'], ['/book', '0.9'],
-        ['/before-your-visit', '0.7'], ['/faq', '0.7'], ['/videos', '0.6'], ['/articles', '0.6'], ['/contact', '0.6']];
+        ['/before-your-visit', '0.7'], ['/after-circumcision', '0.6'], ['/faq', '0.7'], ['/videos', '0.6'], ['/articles', '0.6'], ['/contact', '0.6']];
     foreach (Procedure::where('enabled', true)->orderBy('position')->pluck('slug') as $slug) {
         $paths[] = ['/procedures/'.$slug, '0.8'];
     }

@@ -1,5 +1,5 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
-import { ArrowLeft, ArrowRight, ClipboardList, MessageCircle } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ClipboardList, FileHeart, MessageCircle } from 'lucide-react'
 import PageHero from './PageHero'
 import Reveal from '../components/site/Reveal'
 import ProcedureArt from '../components/site/ProcedureArt'
@@ -85,6 +85,7 @@ export function ArticlePage() {
               <Link to="/book" className="btn-blue"><MessageCircle className="size-4" />{t(ui.nav.book)}</Link>
               {s && <Link to={`/procedures/${s.slug}`} className="btn-ghost !border-ink/15 hover:!bg-night/5">{t(s.name)} <Arrow className="size-4" /></Link>}
               <Link to="/before-your-visit" className="btn-ghost !border-ink/15 hover:!bg-night/5"><ClipboardList className="size-4" />{t(ui.nav.guide)}</Link>
+              {a.procedure === 'circumcision' && <Link to="/after-circumcision" className="btn-ghost !border-ink/15 hover:!bg-night/5"><FileHeart className="size-4" />{lang === 'ar' ? 'ورقة تعليمات بعد الطهارة' : 'After-circumcision care sheet'}</Link>}
             </div>
           </div>
         </div>

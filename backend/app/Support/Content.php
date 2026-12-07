@@ -7,6 +7,7 @@ use App\Models\Branch;
 use App\Models\Faq;
 use App\Models\FaqCategory;
 use App\Models\GoogleReview;
+use App\Models\AftercareSection;
 use App\Models\GuideSection;
 use App\Models\Media;
 use App\Models\Procedure;
@@ -41,6 +42,7 @@ class Content
         'videos' => [Video::class, 'videos', ['channel' => 'main']],
         'surgical-videos' => [Video::class, 'surgical.videos', ['channel' => 'surgical']],
         'guide' => [GuideSection::class, 'guide', []],
+        'aftercare' => [AftercareSection::class, 'aftercare', []],
         'articles' => [Article::class, 'articles', []],
     ];
 
@@ -82,6 +84,7 @@ class Content
                 'reviews' => GoogleReview::orderByDesc('time')->get()->filter(fn ($r) => $admin || ! $r->hidden)->map->toApi()->values()->all(),
             ],
             'guide' => $list('guide'),
+            'aftercare' => $list('aftercare'),
             'tracking' => Setting::get('tracking', ['ga4' => '', 'pixel' => '', 'askConsent' => true]),
             'articles' => $list('articles'),
             'branches' => $list('branches'),

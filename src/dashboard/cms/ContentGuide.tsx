@@ -9,15 +9,26 @@ import { DemoNote, emptyL, ImagePicker, LInput, RowActions, StatusPill } from '.
 
 const slugify = (s: string) => s.toLowerCase().trim().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').slice(0, 60)
 
-/** "Before your visit" guide sections. */
-export function ContentGuide() {
+const SHEETS = {
+  guide: {
+    title: tr('دليل قبل الزيارة', 'Before your visit'),
+    sub: tr('الأقسام دى بتظهر فى صفحة "قبل زيارتك" وفى الورقة اللى الأهل بيطبعوها أو بيحفظوها PDF. كل سطر = نقطة.', 'These sections appear on the "Before your visit" page and on the sheet parents print or save as PDF. One line = one point.'),
+  },
+  aftercare: {
+    title: tr('تعليمات بعد الطهارة', 'After circumcision'),
+    sub: tr('الأقسام دى بتظهر فى صفحة "تعليمات بعد الطهارة" (/after-circumcision) وفى الورقة اللى الأهل بيطبعوها أو بيحفظوها PDF. كل سطر = نقطة. آخر قسم بيظهر مميز كعلامات "كلّمونا فورًا".', 'These sections appear on the "After circumcision" page (/after-circumcision) and on the sheet parents print or save as PDF. One line = one point. The last section is highlighted as the "call us straight away" list.'),
+  },
+} as const
+
+/** Sections of a printable parents' sheet: "Before your visit" or "After circumcision". */
+export function ContentGuide({ kind = 'guide' }: { kind?: keyof typeof SHEETS }) {
   const { t } = useI18n()
-  const list = useContent(d => d.guide)
+  const list = useContent(d => d[kind])
   const [edit, setEdit] = useState<GuideSection | null>(null)
   return (
     <>
-      <PageTitle title={t(tr('دليل قبل الزيارة', 'Before your visit'))}
-        sub={t(tr('الأقسام دى بتظهر فى صفحة "قبل زيارتك" وفى الورقة اللى الأهل بيطبعوها أو بيحفظوها PDF. كل سطر = نقطة.', 'These sections appear on the "Before your visit" page and on the sheet parents print or save as PDF. One line = one point.'))}
+      <PageTitle title={t(SHEETS[kind].title)}
+        sub={t(SHEETS[kind].sub)}
         action={<Btn onClick={() => setEdit({ id: uid(), title: emptyL(), items: emptyL(), enabled: true })}><Plus className="size-4" />{t(tr('قسم جديد', 'New section'))}</Btn>} />
       <DemoNote />
       <Card>
@@ -28,20 +39,20 @@ export function ContentGuide() {
                 <div className="flex flex-wrap items-center gap-2"><span className="font-medium">{t(g.title)}</span><StatusPill on={g.enabled} /></div>
                 <p className="line-clamp-1 text-xs text-[#5e6a7a]">{t(g.items).split('\n').filter(Boolean).length} {t(tr('نقط', 'points'))} · {t(g.items).split('\n')[0]}</p>
               </div>
-              <RowActions enabled={g.enabled} onToggle={() => cms.toggle('guide', g.id)} onUp={() => cms.move('guide', g.id, -1)} onDown={() => cms.move('guide', g.id, 1)}
-                onEdit={() => setEdit(g)} onDelete={() => cms.remove('guide', g.id)} />
+              <RowActions enabled={g.enabled} onToggle={() => cms.toggle(kind, g.id)} onUp={() => cms.move(kind, g.id, -1)} onDown={() => cms.move(kind, g.id, 1)}
+                onEdit={() => setEdit(g)} onDelete={() => cms.remove(kind, g.id)} />
             </li>
           ))}
         </ul>
       </Card>
-      <Modal open={!!edit} onClose={() => setEdit(null)} title={t(tr('قسم فى الدليل', 'Guide section'))} wide>
+      <Modal open={!!edit} onClose={() => setEdit(null)} title={t(tr('قسم', 'Section'))} wide>
         {edit && (
           <div className="space-y-4">
             <LInput label={t(tr('العنوان', 'Title'))} value={edit.title} onChange={title => setEdit({ ...edit, title })} />
             <LInput label={t(tr('النقط (كل سطر نقطة)', 'Points (one per line)'))} value={edit.items} onChange={items => setEdit({ ...edit, items })} area rows={7} />
             <div className="flex justify-end gap-2">
               <Btn variant="ghost" onClick={() => setEdit(null)}>{t(tr('إلغاء', 'Cancel'))}</Btn>
-              <Btn onClick={() => { cms.upsert('guide', edit); setEdit(null) }}>{t(tr('حفظ', 'Save'))}</Btn>
+              <Btn onClick={() => { cms.upsert(kind, edit); setEdit(null) }}>{t(tr('حفظ', 'Save'))}</Btn>
             </div>
           </div>
         )}

@@ -1,5 +1,5 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
-import { ArrowDown, ArrowLeft, ArrowRight, Check, ClipboardList, MessageCircle, Play } from 'lucide-react'
+import { ArrowDown, ArrowLeft, ArrowRight, Check, ClipboardList, FileHeart, MessageCircle, Play } from 'lucide-react'
 import { ArticleCard } from './Articles'
 import YouTubePlayer from '../components/site/YouTubePlayer'
 import VideoCard from '../components/site/VideoCard'
@@ -67,6 +67,11 @@ export default function ProcedureDetail() {
               <Link to="/before-your-visit" className="flex min-h-11 items-center justify-center gap-2 text-sm text-cloud/70 underline-offset-4 hover:text-gold hover:underline">
                 <ClipboardList className="size-4" />{lang === 'ar' ? 'اقرا دليل قبل الزيارة' : 'Read the before-your-visit guide'}
               </Link>
+              {s.slug === 'circumcision' && (
+                <Link to="/after-circumcision" className="flex min-h-11 items-center justify-center gap-2 text-sm text-cloud/70 underline-offset-4 hover:text-gold hover:underline">
+                  <FileHeart className="size-4" />{lang === 'ar' ? 'تعليمات بعد الطهارة (ورقة تتطبع)' : 'Care after circumcision (printable sheet)'}
+                </Link>
+              )}
             </div>
           </div>
         </Reveal>

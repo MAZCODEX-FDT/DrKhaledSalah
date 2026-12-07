@@ -8,6 +8,7 @@ use Illuminate\Database\Seeder;
 /**
  * Fills the website tables with the site's current built-in content: 16 procedures with their questions,
  * FAQs by category, both branches, the doctor, numbers, socials, YouTube videos, the "Before your visit" guide,
+ * the "After circumcision" care sheet,
  * the articles (scheduled ones stay hidden until their day) and the image library.
  *
  * The data comes from data/content.json, exported from the React app by `node scripts/export-seed.mjs`.

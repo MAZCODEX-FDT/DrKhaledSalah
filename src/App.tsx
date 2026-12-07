@@ -18,6 +18,7 @@ import VideosPage from './pages/VideosPage'
 import SurgicalVideosPage from './pages/SurgicalVideosPage'
 import Privacy from './pages/Privacy'
 import GuidePage from './pages/GuidePage'
+import AftercarePage from './pages/AftercarePage'
 import { ArticlesPage, ArticlePage } from './pages/Articles'
 
 const Dashboard = lazy(() => import('./dashboard/DashboardApp'))
@@ -50,6 +51,7 @@ export default function App() {
         <Route path="videos" element={<VideosPage />} />
         <Route path="surgical-videos" element={<SurgicalVideosPage />} />
         <Route path="before-your-visit" element={<GuidePage />} />
+        <Route path="after-circumcision" element={<AftercarePage />} />
         <Route path="articles" element={<ArticlesPage />} />
         <Route path="articles/:slug" element={<ArticlePage />} />
         <Route path="privacy" element={<Privacy />} />

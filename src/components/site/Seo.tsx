@@ -87,7 +87,7 @@ export default function Seo() {
     } else {
       const pages: Record<string, [{ ar: string; en: string }, string?]> = {
         '/about': [ui.nav.about], '/procedures': [ui.nav.surgeries], '/branches': [ui.nav.branches], '/faq': [ui.nav.faq],
-        '/videos': [ui.nav.videos], '/contact': [ui.nav.contact], '/book': [ui.nav.book], '/before-your-visit': [ui.nav.guide], '/articles': [ui.nav.articles],
+        '/videos': [ui.nav.videos], '/contact': [ui.nav.contact], '/book': [ui.nav.book], '/before-your-visit': [ui.nav.guide], '/after-circumcision': [ui.nav.aftercare], '/articles': [ui.nav.articles],
       }
       const p = pages[pathname]
       if (p) { title = `${t(p[0])} | ${name}`; ld = [crumbs([[home, '/'], [t(p[0]), pathname]])] }
