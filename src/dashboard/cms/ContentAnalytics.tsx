@@ -9,7 +9,7 @@ import { DemoNote, Toggle } from './kit'
 
 const events: [string, [string, string]][] = [
   ['page_view', ['كل صفحة اتفتحت (العمليات والمقالات وغيرها)', 'Every page opened (procedures, articles and more)']],
-  ['book_submit', ['طلب حجز من صفحة الحجز (Lead في ميتا)', 'Booking request from the Book page (Lead in Meta)']],
+  ['book_submit', ['طلب حجز من صفحة الحجز (Lead فى ميتا)', 'Booking request from the Book page (Lead in Meta)']],
   ['contact_whatsapp', ['ضغطة على زرار واتساب، مع الفرع والصفحة', 'WhatsApp button tap, with branch and page']],
   ['contact_call', ['ضغطة على زرار الاتصال، مع الفرع والصفحة', 'Call button tap, with branch and page']],
   ['video_play', ['تشغيل فيديو، مع اسمه', 'Video played, with its title']],
@@ -30,7 +30,7 @@ export default function ContentAnalytics() {
   return (
     <>
       <PageTitle title={t(tr('القياس والإحصائيات', 'Analytics'))}
-        sub={t(tr('اربط Google Analytics وMeta Pixel عشان تعرف أنهي عمليات وفيديوهات بتجيب حجوزات. الأرقام دي عامة وبتظهر في كود أي موقع، فمفيش مشكلة تتحط هنا.', 'Connect Google Analytics and Meta Pixel to see which procedures and videos bring bookings. These IDs are public and appear in any site\'s code, so they are safe to store here.'))} />
+        sub={t(tr('اربط Google Analytics وMeta Pixel عشان تعرف أنهى عمليات وفيديوهات بتجيب حجوزات. الأرقام دى عامة وبتظهر فى كود أى موقع، فمفيش مشكلة تتحط هنا.', 'Connect Google Analytics and Meta Pixel to see which procedures and videos bring bookings. These IDs are public and appear in any site\'s code, so they are safe to store here.'))} />
       <DemoNote />
       <div className="grid gap-6 xl:grid-cols-2">
         <Card title={t(tr('الربط', 'Connections'))}>
@@ -46,7 +46,7 @@ export default function ContentAnalytics() {
             <div className="flex items-start justify-between gap-4 rounded-xl bg-[#f5f8fc] p-3.5">
               <div>
                 <p className="text-sm font-medium">{t(tr('اسأل الزائر الأول (موصى بيه)', 'Ask the visitor first (recommended)'))}</p>
-                <p className="text-xs text-[#5e6a7a]">{t(tr('القياس بيبدأ بس بعد ما الزائر يوافق في رسالة صغيرة تحت.', 'Measurement starts only after the visitor accepts a small notice.'))}</p>
+                <p className="text-xs text-[#5e6a7a]">{t(tr('القياس بيبدأ بس بعد ما الزائر يوافق فى رسالة صغيرة تحت.', 'Measurement starts only after the visitor accepts a small notice.'))}</p>
               </div>
               <Toggle on={c.askConsent} onClick={() => set({ askConsent: !c.askConsent })} />
             </div>
@@ -56,7 +56,7 @@ export default function ContentAnalytics() {
             </div>
           </div>
         </Card>
-        <Card title={t(tr('اللي بيتقاس', 'What gets measured'))}>
+        <Card title={t(tr('اللى بيتقاس', 'What gets measured'))}>
           <ul className="divide-y divide-[#eef2f5]">
             {events.map(([k, d]) => (
               <li key={k} className="flex flex-wrap items-center justify-between gap-2 py-2.5">

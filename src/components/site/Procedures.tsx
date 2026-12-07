@@ -27,7 +27,7 @@ export default function Procedures({ heading = true, grid = false }: { heading?:
             </div>
             <p data-reveal className="max-w-md text-ink/65 lg:justify-self-end">
               {lang === 'ar'
-                ? 'كل عملية ليها صفحة بتجاوب على الأسئلة اللي الأهالي فعلًا بيسألوها، وفيديو شرح من الدكتور.'
+                ? 'كل عملية ليها صفحة بتجاوب على الأسئلة اللى الأهالى فعلًا بيسألوها، وفيديو شرح من الدكتور.'
                 : 'Each procedure has a page answering the questions parents actually ask, with an explainer from the doctor.'}
             </p>
           </Reveal>

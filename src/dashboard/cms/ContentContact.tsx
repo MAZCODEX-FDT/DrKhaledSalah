@@ -26,13 +26,13 @@ export default function ContentContact() {
   )
   return (
     <>
-      <PageTitle title={t(tr('تواصل معنا', 'Contact'))} sub={t(tr('الكروت والروابط اللي بتظهر في صفحة تواصل معنا والفوتر.', 'Cards and links shown on the Contact page and in the footer.'))} />
+      <PageTitle title={t(tr('تواصل معنا', 'Contact'))} sub={t(tr('الكروت والروابط اللى بتظهر فى صفحة تواصل معنا والفوتر.', 'Cards and links shown on the Contact page and in the footer.'))} />
       <DemoNote />
       <div className="grid gap-6 xl:grid-cols-2">
         <Card title={t(tr('كروت التواصل', 'Contact cards'))}>
           <div className="space-y-4">
-            {row(t(tr('رقم واتساب (بالكود الدولي)', 'WhatsApp (international, digits)')), 'whatsapp', 'showWhatsapp', '2010…')}
-            {row(t(tr('البريد الإلكتروني', 'Email')), 'email', 'showEmail', 'info@…')}
+            {row(t(tr('رقم واتساب (بالكود الدولى)', 'WhatsApp (international, digits)')), 'whatsapp', 'showWhatsapp', '2010…')}
+            {row(t(tr('البريد الإلكترونى', 'Email')), 'email', 'showEmail', 'info@…')}
             {row(t(tr('الموقع', 'Website')), 'website', 'showWebsite', 'drkhaledsalah.com')}
             <div className="flex items-center justify-end gap-3">
               {done && <span className="text-sm text-[#2f6fd1]">{t(tr('اتحفظ', 'Saved'))}</span>}

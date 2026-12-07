@@ -16,7 +16,7 @@ export default function ContentDoctor() {
   const set = (p: Partial<CmsDoctor>) => { setDoc(d => ({ ...d, ...p })); setDone(false) }
   return (
     <>
-      <PageTitle title={t(tr('عن الدكتور', 'About the doctor'))} sub={t(tr('الاسم والنبذة والصور اللي بتظهر في الصفحة الرئيسية وصفحة عن الدكتور.', 'Name, bio and photos shown on the home page and the About page.'))} />
+      <PageTitle title={t(tr('عن الدكتور', 'About the doctor'))} sub={t(tr('الاسم والنبذة والصور اللى بتظهر فى الصفحة الرئيسية وصفحة عن الدكتور.', 'Name, bio and photos shown on the home page and the About page.'))} />
       <DemoNote />
       <div className="grid gap-6 xl:grid-cols-[1.4fr_1fr]">
         <Card title={t(tr('البيانات', 'Details'))}>
@@ -27,7 +27,7 @@ export default function ContentDoctor() {
             <LInput label={t(tr('الوعد', 'Promise'))} value={doc.promise} onChange={promise => set({ promise })} area rows={3} />
             <LInput label={t(tr('نبذة', 'Bio'))} value={doc.bio} onChange={bio => set({ bio })} area rows={4} />
             <LInput label={t(tr('اقتباس (صفحة عن الدكتور)', 'Quote (About page)'))} value={doc.quote} onChange={quote => set({ quote })} area rows={2} />
-            <LInput label={t(tr('الحكاية (سطر فاضي بين كل فقرة)', 'Story (blank line between paragraphs)'))} value={doc.story} onChange={story => set({ story })} area rows={8} />
+            <LInput label={t(tr('الحكاية (سطر فاضى بين كل فقرة)', 'Story (blank line between paragraphs)'))} value={doc.story} onChange={story => set({ story })} area rows={8} />
             <ListEditor label={t(tr('طريقة الشغل', 'How we work'))} items={doc.values} onChange={values => set({ values })} make={() => ({ t: emptyL(), d: emptyL() })}
               render={(v, setV) => (
                 <div className="space-y-2">
@@ -56,10 +56,10 @@ export default function ContentDoctor() {
             <div className="space-y-5">
               <ImagePicker label={t(tr('صورة الدكتور (دائرية)', 'Doctor portrait (circle)'))} value={saved.portrait} onChange={portrait => { cms.setDoctor({ portrait }); setDoc(d => ({ ...d, portrait })) }}
                 hint={t(tr('صورة مربعة للدكتور بس، من غير أطفال.', 'A square photo of the doctor only, no children.'))} />
-              <ImagePicker label={t(tr('صورة البانر الرئيسي', 'Home banner image'))} value={saved.heroImage} onChange={heroImage => { cms.setDoctor({ heroImage }); setDoc(d => ({ ...d, heroImage })) }}
+              <ImagePicker label={t(tr('صورة البانر الرئيسى', 'Home banner image'))} value={saved.heroImage} onChange={heroImage => { cms.setDoctor({ heroImage }); setDoc(d => ({ ...d, heroImage })) }}
                 hint={t(tr('لو فاضية، البانر بيعرض نقشة KS Play.', 'If empty, the banner shows the KS Play pattern.'))} />
               <ImagePicker label={t(tr('صورة عريضة لصفحة عن الدكتور', 'Wide photo for the About page'))} value={saved.aboutImage ?? null} onChange={aboutImage => { cms.setDoctor({ aboutImage }); setDoc(d => ({ ...d, aboutImage })) }}
-                hint={t(tr('مثلًا العيادة أو الدكتور في الكشف، من غير وشوش أطفال.', 'For example the clinic or the doctor at work, with no children\'s faces.'))} />
+                hint={t(tr('مثلًا العيادة أو الدكتور فى الكشف، من غير وشوش أطفال.', 'For example the clinic or the doctor at work, with no children\'s faces.'))} />
             </div>
           </Card>
           <Card title={t(tr('الأرقام', 'Numbers'))} action={<button onClick={() => setStat({ id: uid(), value: 0, suffix: '', label: emptyL(), enabled: true })} className="flex items-center gap-1 text-xs font-medium text-[#2f6fd1]"><Plus className="size-3.5" />{t(tr('إضافة', 'Add'))}</button>}>

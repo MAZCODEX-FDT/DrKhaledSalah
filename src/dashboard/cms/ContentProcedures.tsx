@@ -52,7 +52,7 @@ function Editor({ value, onClose }: { value: CmsSurgery; onClose: () => void }) 
     <div className="space-y-5">
       <LInput label={t(tr('اسم العملية', 'Procedure name'))} value={s.name} onChange={name => set({ name })} />
       <div className="grid gap-3 sm:grid-cols-2">
-        <Field label={t(tr('الرابط (إنجليزي)', 'URL slug'))}><input dir="ltr" value={s.slug} placeholder="e.g. umbilical-hernia" onChange={e => set({ slug: e.target.value })} /></Field>
+        <Field label={t(tr('الرابط (إنجليزى)', 'URL slug'))}><input dir="ltr" value={s.slug} placeholder="e.g. umbilical-hernia" onChange={e => set({ slug: e.target.value })} /></Field>
         <Field label={t(tr('فيديو يوتيوب (ID أو رابط)', 'YouTube video (ID or link)'))}>
           <input dir="ltr" value={s.video} placeholder="dQw4w9WgXcQ" onChange={e => {
             const v = e.target.value.trim(); const m = v.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{6,})/); set({ video: m ? m[1] : v })
@@ -64,9 +64,9 @@ function Editor({ value, onClose }: { value: CmsSurgery; onClose: () => void }) 
       <LInput label={t(tr('وصف قصير', 'Short description'))} value={s.short} onChange={short => set({ short })} area rows={2} />
       <LInput label={t(tr('عنوان الصفحة', 'Page headline'))} value={s.hero} onChange={hero => set({ hero })} />
       <LInput label={t(tr('الشرح', 'Explanation'))} value={s.what} onChange={what => set({ what })} area rows={4} />
-      <ListEditor label={t(tr('النقط اللي بتتشرح في الكشف', 'Topics explained at the consultation'))} items={s.signs} onChange={signs => set({ signs })} make={emptyL}
+      <ListEditor label={t(tr('النقط اللى بتتشرح فى الكشف', 'Topics explained at the consultation'))} items={s.signs} onChange={signs => set({ signs })} make={emptyL}
         render={(v, setV) => <LInput label="" value={v} onChange={setV} />} />
-      <ListEditor label={t(tr('اللي هتلاقيه معانا', 'What you can expect'))} items={s.approach} onChange={approach => set({ approach })} make={emptyL}
+      <ListEditor label={t(tr('اللى هتلاقيه معانا', 'What you can expect'))} items={s.approach} onChange={approach => set({ approach })} make={emptyL}
         render={(v, setV) => <LInput label="" value={v} onChange={setV} />} />
       <ListEditor label={t(tr('الخطوات', 'Steps'))} items={s.steps} onChange={steps => set({ steps })} make={() => ({ t: emptyL(), d: emptyL() })}
         render={(v, setV) => (

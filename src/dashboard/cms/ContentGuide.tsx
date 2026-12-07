@@ -17,7 +17,7 @@ export function ContentGuide() {
   return (
     <>
       <PageTitle title={t(tr('دليل قبل الزيارة', 'Before your visit'))}
-        sub={t(tr('الأقسام دي بتظهر في صفحة "قبل زيارتك" وفي الورقة اللي الأهل بيطبعوها أو بيحفظوها PDF. كل سطر = نقطة.', 'These sections appear on the "Before your visit" page and on the sheet parents print or save as PDF. One line = one point.'))}
+        sub={t(tr('الأقسام دى بتظهر فى صفحة "قبل زيارتك" وفى الورقة اللى الأهل بيطبعوها أو بيحفظوها PDF. كل سطر = نقطة.', 'These sections appear on the "Before your visit" page and on the sheet parents print or save as PDF. One line = one point.'))}
         action={<Btn onClick={() => setEdit({ id: uid(), title: emptyL(), items: emptyL(), enabled: true })}><Plus className="size-4" />{t(tr('قسم جديد', 'New section'))}</Btn>} />
       <DemoNote />
       <Card>
@@ -34,7 +34,7 @@ export function ContentGuide() {
           ))}
         </ul>
       </Card>
-      <Modal open={!!edit} onClose={() => setEdit(null)} title={t(tr('قسم في الدليل', 'Guide section'))} wide>
+      <Modal open={!!edit} onClose={() => setEdit(null)} title={t(tr('قسم فى الدليل', 'Guide section'))} wide>
         {edit && (
           <div className="space-y-4">
             <LInput label={t(tr('العنوان', 'Title'))} value={edit.title} onChange={title => setEdit({ ...edit, title })} />
@@ -60,7 +60,7 @@ export function ContentArticles() {
   return (
     <>
       <PageTitle title={t(tr('المقالات', 'Articles'))}
-        sub={t(tr('مقالات قصيرة بتجاوب على أسئلة الأهالي، وبتساعد الموقع يظهر في جوجل. المقال المربوط بعملية بيظهر في صفحتها. المقال اللي تاريخه لسه مجاش بيبقى مجدول ويظهر على الموقع في يومه.', 'Short articles answering parents\' questions, which help the site show up on Google. An article linked to a procedure also appears on its page. An article dated in the future is scheduled and appears on the site on that day.'))}
+        sub={t(tr('مقالات قصيرة بتجاوب على أسئلة الأهالى، وبتساعد الموقع يظهر فى جوجل. المقال المربوط بعملية بيظهر فى صفحتها. المقال اللى تاريخه لسه مجاش بيبقى مجدول ويظهر على الموقع فى يومه.', 'Short articles answering parents\' questions, which help the site show up on Google. An article linked to a procedure also appears on its page. An article dated in the future is scheduled and appears on the site on that day.'))}
         action={<Btn onClick={() => setEdit({ id: uid(), slug: '', title: emptyL(), excerpt: emptyL(), body: emptyL(), image: null, procedure: '', date: new Date().toISOString().slice(0, 10), enabled: false })}><Plus className="size-4" />{t(tr('مقال جديد', 'New article'))}</Btn>} />
       <DemoNote />
       <Card>
@@ -83,7 +83,7 @@ export function ContentArticles() {
           <div className="space-y-4">
             <LInput label={t(tr('العنوان', 'Title'))} value={edit.title} onChange={title => setEdit({ ...edit, title, slug: edit.slug || slugify(title.en) })} />
             <div className="grid gap-3 sm:grid-cols-3">
-              <Field label={t(tr('الرابط (إنجليزي)', 'Link (English)'))}>
+              <Field label={t(tr('الرابط (إنجليزى)', 'Link (English)'))}>
                 <input dir="ltr" value={edit.slug} onChange={e => setEdit({ ...edit, slug: slugify(e.target.value) })} placeholder="circumcision-timing" />
               </Field>
               <Field label={t(tr('العملية المرتبطة', 'Linked procedure'))}>
@@ -94,10 +94,10 @@ export function ContentArticles() {
               </Field>
               <Field label={t(tr('تاريخ النشر', 'Publish date'))}><input type="date" value={edit.date} onChange={e => setEdit({ ...edit, date: e.target.value })} /></Field>
             </div>
-            {taken(edit) && <p className="text-xs text-rose-600">{t(tr('الرابط ده مستخدم في مقال تاني.', 'This link is used by another article.'))}</p>}
+            {taken(edit) && <p className="text-xs text-rose-600">{t(tr('الرابط ده مستخدم فى مقال تانى.', 'This link is used by another article.'))}</p>}
             <LInput label={t(tr('ملخص قصير', 'Short summary'))} value={edit.excerpt} onChange={excerpt => setEdit({ ...edit, excerpt })} area rows={2} />
-            <LInput label={t(tr('النص (سطر يبدأ بـ ## = عنوان فرعي، وسطر فاضي بين الفقرات)', 'Text (a line starting with ## is a heading; blank line between paragraphs)'))} value={edit.body} onChange={body => setEdit({ ...edit, body })} area rows={12} />
-            <ImagePicker label={t(tr('صورة المقال (اختياري)', 'Article image (optional)'))} value={edit.image} onChange={image => setEdit({ ...edit, image })} />
+            <LInput label={t(tr('النص (سطر يبدأ بـ ## = عنوان فرعى، وسطر فاضى بين الفقرات)', 'Text (a line starting with ## is a heading; blank line between paragraphs)'))} value={edit.body} onChange={body => setEdit({ ...edit, body })} area rows={12} />
+            <ImagePicker label={t(tr('صورة المقال (اختيارى)', 'Article image (optional)'))} value={edit.image} onChange={image => setEdit({ ...edit, image })} />
             <div className="flex justify-end gap-2">
               <Btn variant="ghost" onClick={() => setEdit(null)}>{t(tr('إلغاء', 'Cancel'))}</Btn>
               <Btn disabled={!edit.slug || taken(edit)} onClick={() => { cms.upsert('articles', edit); setEdit(null) }}>{t(tr('حفظ', 'Save'))}</Btn>

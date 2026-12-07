@@ -18,7 +18,7 @@ export default function ContentFaqs() {
   const shown = filter === 'all' ? list : list.filter(f => (filter === 'none' ? !cats.some(c => c.id === f.category) : f.category === filter))
   return (
     <>
-      <PageTitle title={t(tr('أسئلة الأهالي', 'Parents\' questions'))}
+      <PageTitle title={t(tr('أسئلة الأهالى', 'Parents\' questions'))}
         sub={t(tr('الأسئلة العامة متقسمة لتصنيفات. أسئلة كل عملية بتظهر تحت اسمها تلقائيًا، وبتتعدل من صفحة العمليات.', 'General questions are grouped by category. Each procedure\'s questions appear under its name automatically and are edited on the Procedures page.'))}
         action={<Btn onClick={() => setEdit({ ...newQA(), category: filter !== 'all' && filter !== 'none' ? filter : cats[0]?.id })}><Plus className="size-4" />{t(tr('سؤال جديد', 'New question'))}</Btn>} />
       <DemoNote />

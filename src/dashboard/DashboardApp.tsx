@@ -83,7 +83,7 @@ function Login({ onIn }: { onIn: () => void }) {
         <form onSubmit={submit} className="w-full max-w-sm space-y-5">
           <div className="flex items-center justify-between">
             <Mark tone="navy" className="h-10 w-12 lg:hidden" />
-            <button type="button" onClick={toggle} className="ms-auto flex items-center gap-1.5 text-sm text-[#5e6a7a]"><Globe className="size-4" />{lang === 'ar' ? 'English' : 'عربي'}</button>
+            <button type="button" onClick={toggle} className="ms-auto flex items-center gap-1.5 text-sm text-[#5e6a7a]"><Globe className="size-4" />{lang === 'ar' ? 'English' : 'عربى'}</button>
           </div>
           <h2 className="font-display text-3xl font-light">{t(tr('تسجيل الدخول', 'Sign in'))}</h2>
           <input type="email" dir="ltr" required autoComplete="username" aria-label="Email" placeholder="name@example.com" value={email} onChange={e => setEmail(e.target.value)} />
@@ -91,7 +91,7 @@ function Login({ onIn }: { onIn: () => void }) {
           {err && <p role="alert" className="text-sm text-rose-700">{t(tr('الإيميل أو كلمة السر غلط', 'Wrong email or password'))}</p>}
           <button disabled={busy} className="w-full rounded-xl bg-[#163e7a] py-3 font-medium text-cloud hover:bg-[#2f6fd1] disabled:opacity-60">{t(tr('دخول', 'Sign in'))}</button>
           {!BACKEND && <p className="rounded-xl bg-[#e9eef2] p-3 text-xs leading-relaxed text-[#5e6a7a]">
-            {t(tr('نسخة عرض: كلمة السر demo2026. الدخول الحقيقي هيتربط بنظام مصادقة قبل الإطلاق.', 'Demo build: password is demo2026. Real authentication will be wired in before launch.'))}
+            {t(tr('نسخة عرض: كلمة السر demo2026. الدخول الحقيقى هيتربط بنظام مصادقة قبل الإطلاق.', 'Demo build: password is demo2026. Real authentication will be wired in before launch.'))}
           </p>}
           <Link to="/" className="block text-center text-sm text-[#5e6a7a] hover:text-[#1a2433]">{t(tr('رجوع للموقع', 'Back to website'))}</Link>
         </form>
@@ -213,6 +213,6 @@ function SaveBadge() {
   const { t } = useI18n()
   const { state, error } = useSaveState()
   if (state === 'idle') return null
-  const label = state === 'saving' ? tr('بيتحفظ…', 'Saving…') : state === 'saved' ? tr('اتحفظ ونزل على الموقع', 'Saved and live') : tr('ما اتحفظش، جرّب تاني', 'Not saved, try again')
+  const label = state === 'saving' ? tr('بيتحفظ…', 'Saving…') : state === 'saved' ? tr('اتحفظ ونزل على الموقع', 'Saved and live') : tr('ما اتحفظش، جرّب تانى', 'Not saved, try again')
   return <span role="status" title={error || undefined} className={`hidden rounded-lg px-3 py-1.5 text-xs sm:inline ${state === 'error' ? 'bg-rose-50 text-rose-700' : 'text-[#5e6a7a]'}`}>{t(label)}</span>
 }

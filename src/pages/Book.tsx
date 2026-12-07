@@ -43,7 +43,7 @@ export default function Book() {
   return (
     <>
       <PageHero eyebrow={t(ui.nav.book)} title={lang === 'ar' ? 'خلّينا نتكلم الأول' : 'Let\'s talk first'}>
-        {lang === 'ar' ? 'سيب بياناتك ونرد على حضرتك خلال 15 دقيقة في مواعيد العمل. التكلفة والتفاصيل بتتقال في رسالة خاصة. الحجز المسبق لازم، والدخول يوم الكشف بأسبقية الحضور.' : 'Leave your details and we\'ll reply within 15 minutes during working hours. Costs and details are shared privately. Booking ahead is required, and on the day patients are seen in order of arrival.'}
+        {lang === 'ar' ? 'سيب بياناتك ونرد على حضرتك خلال 15 دقيقة فى مواعيد العمل. التكلفة والتفاصيل بتتقال فى رسالة خاصة. الحجز المسبق لازم، والدخول يوم الكشف بأسبقية الحضور.' : 'Leave your details and we\'ll reply within 15 minutes during working hours. Costs and details are shared privately. Booking ahead is required, and on the day patients are seen in order of arrival.'}
       </PageHero>
       <section className="bg-cloud py-24 text-ink">
         <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-[1.4fr_1fr]">
@@ -58,7 +58,7 @@ export default function Book() {
           ) : (
             <form onSubmit={submit} className="space-y-5">
               <div>
-                <label className="mb-3 block text-sm text-ink/60">{lang === 'ar' ? 'أنهي فرع أقرب لحضرتك؟' : 'Which branch is closer to you?'}</label>
+                <label className="mb-3 block text-sm text-ink/60">{lang === 'ar' ? 'أنهى فرع أقرب لحضرتك؟' : 'Which branch is closer to you?'}</label>
                 <div className="grid grid-cols-2 gap-3">
                   {branches.map(x => (
                     <button type="button" key={x.id} onClick={() => setBranch(x.id as BranchId)}
@@ -77,7 +77,7 @@ export default function Book() {
                 <option value="consultation">{lang === 'ar' ? 'استشارة عامة' : 'General consultation'}</option>
                 {surgeries.map(s => <option key={s.slug} value={s.slug}>{t(s.name)}</option>)}
               </select>
-              <textarea rows={4} className={field} placeholder={lang === 'ar' ? 'سؤالك أو أي تفاصيل حابب تقولها (اختياري)' : 'Your question or any details (optional)'} value={form.message} onChange={e => setForm({ ...form, message: e.target.value })} />
+              <textarea rows={4} className={field} placeholder={lang === 'ar' ? 'سؤالك أو أى تفاصيل حابب تقولها (اختيارى)' : 'Your question or any details (optional)'} value={form.message} onChange={e => setForm({ ...form, message: e.target.value })} />
               <button className="btn-gold">{lang === 'ar' ? 'ابعت الطلب' : 'Send request'}</button>
               <p className="text-xs text-ink/45">{lang === 'ar' ? 'بياناتك بتستخدم للتواصل معاك بس.' : 'Your details are used only to contact you.'}</p>
             </form>

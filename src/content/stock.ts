@@ -11,7 +11,7 @@ const hf = (f: string) => `https://d8j0ntlcm91z4.cloudfront.net/user_3KeFpLBceWP
 /** Illustrations made in Canva (brand v2 style), hosted on the same CDN. */
 const cv = (f: string) => `https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/${f}`
 const illo = (slug: string, file: string, ar: string, en: string) =>
-  ({ key: `canva-${slug}`, target: `procedure:${slug}`, src: cv(file), alt: { ar: `رسم توضيحي عن ${ar}`, en: `A calm illustration about ${en}` } })
+  ({ key: `canva-${slug}`, target: `procedure:${slug}`, src: cv(file), alt: { ar: `رسم توضيحى عن ${ar}`, en: `A calm illustration about ${en}` } })
 
 /** The doctor's own photos: kept when the sample photos are removed. */
 export const realPhotoKeys = new Set(['doctor-cutout', 'doctor-scrubs', 'doctor-seated'])
@@ -28,7 +28,7 @@ export const stockPhotos: { key: string; target: string; src: string; alt: L }[]
   { key: 'proc-steth', target: 'procedure:undescended-testis', src: hf('20261122_212732_948eb1c1-9903-4b62-ba60-f072eeb7eaac'), alt: { ar: 'سماعة طبية وعدسة مكبرة', en: 'A stethoscope and a magnifying glass' } },
   { key: 'proc-teddy-bed', target: 'procedure:inguinal-hernia', src: hf('20261122_212732_9e17fe91-3078-4090-b62e-90784ff3df17'), alt: { ar: 'دبدوب مرتاح على سرير صغير', en: 'A teddy bear resting on a little bed' } },
   illo('circumcision', 'e80de22f-ff09-400c-b694-3fd8a03d5613.png', 'طهارة الأطفال', 'circumcision'),
-  illo('hypospadias', 'c5d75537-a454-402e-a047-9ab6f8ab738c.jpg', 'الإحليل السفلي', 'hypospadias'),
+  illo('hypospadias', 'c5d75537-a454-402e-a047-9ab6f8ab738c.jpg', 'الإحليل السفلى', 'hypospadias'),
   illo('umbilical-hernia', 'd2c1c433-8c64-47be-bdb6-29411610db8b.jpg', 'فتق السرة', 'umbilical hernia'),
   illo('hydrocele', '7cd314cc-615e-4490-afe7-9318a7b31a73.jpg', 'القيلة المائية', 'hydrocele'),
   illo('tongue-tie', '018ea8ea-c4f8-4087-95ce-660a6680ea29.jpg', 'لجام اللسان', 'tongue-tie'),
@@ -52,7 +52,7 @@ export const stockPhotos: { key: string; target: string; src: string; alt: L }[]
   art('umbilical-hernia-myths', '1594150878496-a921e5af8907', 'جزمة أطفال صغيرة', 'Little baby shoes'),
   art('retractile-vs-undescended', '1655913197692-012897652d13', 'سماعة طبية', 'A stethoscope'),
   art('tongue-tie-feeding', '1543346242-2b8e41fb91ca', 'لعبة معلقة فوق سرير طفل', 'A baby mobile'),
-  art('appendicitis-signs', '1778151270902-cb0ca572f2ee', 'غرفة في مستشفى', 'A hospital room'),
+  art('appendicitis-signs', '1778151270902-cb0ca572f2ee', 'غرفة فى مستشفى', 'A hospital room'),
   art('newborn-vomiting-pyloric', '1648311203209-da34f7d0d800', 'دبدوب', 'A teddy bear'),
   art('laparoscopy-children', '1727830968495-ea2798aaee35', 'سرير مستشفى وأجهزة طبية', 'A hospital bed and equipment'),
   art('back-to-school-sports', '1543351611-58f69d7c1781', 'كورة', 'A football'),
@@ -61,6 +61,6 @@ export const stockPhotos: { key: string; target: string; src: string; alt: L }[]
   art('circumcision-timing', '1639751907353-3629fc00d2b2', 'غرفة طفل فيها سرير أبيض', 'A nursery with a white crib'),
   art('inguinal-hernia-wait', '1618842676088-c4d48a6a7c9d', 'لعبة حلقات ملونة', 'A colourful stacking toy'),
   art('undescended-testis-questions', '1687708522434-6197bb47c933', 'ألعاب قطيفة', 'Soft toys'),
-  { key: 'canva-branch-settlement', target: 'branch:0', src: cv('0dcc9aed-e233-4a90-baa5-14c0a90c5493.jpg'), alt: { ar: 'مبنى عيادة حديث بين النخيل في التجمع', en: 'A modern clinic building among palm trees in New Cairo' } },
-  { key: 'canva-branch-giza-square', target: 'branch:1', src: cv('92a881fc-9d00-418c-80f6-3373efcc22a1.jpg'), alt: { ar: 'مبنى عيادة بطراز قاهري كلاسيكي في ميدان الجيزة', en: 'A clinic in a classic Cairo building on Giza Square' } },
+  { key: 'canva-branch-settlement', target: 'branch:0', src: cv('0dcc9aed-e233-4a90-baa5-14c0a90c5493.jpg'), alt: { ar: 'مبنى عيادة حديث بين النخيل فى التجمع', en: 'A modern clinic building among palm trees in New Cairo' } },
+  { key: 'canva-branch-giza-square', target: 'branch:1', src: cv('92a881fc-9d00-418c-80f6-3373efcc22a1.jpg'), alt: { ar: 'مبنى عيادة بطراز قاهرى كلاسيكى فى ميدان الجيزة', en: 'A clinic in a classic Cairo building on Giza Square' } },
 ]

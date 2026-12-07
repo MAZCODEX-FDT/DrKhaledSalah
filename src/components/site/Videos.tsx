@@ -11,9 +11,9 @@ import VideoCard from './VideoCard'
 
 // Fallback shown only until videos are added in Dashboard → Website content → Videos.
 const placeholders: { title: L; views: string; q: string }[] = [
-  { title: { ar: 'هل عملية الفتق الإربي للأطفال خطيرة؟', en: 'Is pediatric inguinal hernia surgery dangerous?' }, views: '54K', q: 'الفتق الاربي عند الاطفال د خالد صلاح' },
-  { title: { ar: 'الخصية المعلقة: كل اللي محتاج تعرفه', en: 'Undescended testis: what you need to know' }, views: '171K', q: 'الخصية المعلقة د خالد صلاح' },
-  { title: { ar: 'ليزر ولا جومكو؟ الفرق في دقيقة', en: 'Laser or Gomco? The difference in a minute' }, views: '—', q: 'طهارة الاطفال د خالد صلاح' },
+  { title: { ar: 'هل عملية الفتق الإربى للأطفال خطيرة؟', en: 'Is pediatric inguinal hernia surgery dangerous?' }, views: '54K', q: 'الفتق الاربى عند الاطفال د خالد صلاح' },
+  { title: { ar: 'الخصية المعلقة: كل اللى محتاج تعرفه', en: 'Undescended testis: what you need to know' }, views: '171K', q: 'الخصية المعلقة د خالد صلاح' },
+  { title: { ar: 'ليزر ولا جومكو؟ الفرق فى دقيقة', en: 'Laser or Gomco? The difference in a minute' }, views: '—', q: 'طهارة الاطفال د خالد صلاح' },
 ]
 
 export default function Videos() {
@@ -32,7 +32,7 @@ export default function Videos() {
       <Reveal className="mx-auto max-w-7xl px-6">
         <p data-reveal className="eyebrow mb-5 text-blue">{lang === 'ar' ? 'الدكتور بيشرح · الأكثر مشاهدة' : 'The doctor explains · most watched'}</p>
         <h2 data-reveal className="mb-14 max-w-3xl font-display text-[clamp(2rem,4.5vw,4rem)] font-light leading-tight">
-          {lang === 'ar' ? 'الإجابات اللي الأهالي بيدوّروا عليها، بصوت الدكتور' : 'The answers parents search for, in the doctor\'s own voice'}
+          {lang === 'ar' ? 'الإجابات اللى الأهالى بيدوّروا عليها، بصوت الدكتور' : 'The answers parents search for, in the doctor\'s own voice'}
         </h2>
         {videos.length > 0 ? (
           <>
@@ -44,7 +44,7 @@ export default function Videos() {
               {top.length > 1 && (
                 <div className="flex gap-2">
                   <button onClick={() => slide(-1)} aria-label={ar ? 'السابق' : 'Previous'} className="flex size-12 items-center justify-center rounded-full bg-white text-navy ring-1 ring-navy/10 transition hover:bg-navy hover:text-cloud">{ar ? <ChevronRight className="size-5" /> : <ChevronLeft className="size-5" />}</button>
-                  <button onClick={() => slide(1)} aria-label={ar ? 'التالي' : 'Next'} className="flex size-12 items-center justify-center rounded-full bg-white text-navy ring-1 ring-navy/10 transition hover:bg-navy hover:text-cloud">{ar ? <ChevronLeft className="size-5" /> : <ChevronRight className="size-5" />}</button>
+                  <button onClick={() => slide(1)} aria-label={ar ? 'التالى' : 'Next'} className="flex size-12 items-center justify-center rounded-full bg-white text-navy ring-1 ring-navy/10 transition hover:bg-navy hover:text-cloud">{ar ? <ChevronLeft className="size-5" /> : <ChevronRight className="size-5" />}</button>
                 </div>
               )}
             </div>

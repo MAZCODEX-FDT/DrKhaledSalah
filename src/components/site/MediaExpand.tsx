@@ -55,11 +55,11 @@ export default function MediaExpand() {
                 </a>
               )}
               <h2 className="font-display text-[clamp(1.7rem,4.5vw,4rem)] font-light leading-tight">
-                {ar ? 'أكتر من 900 فيديو بيشرح لحضرتك قبل ما تيجي' : 'Over 900 videos that explain before you even visit'}
+                {ar ? 'أكتر من 900 فيديو بيشرح لحضرتك قبل ما تيجى' : 'Over 900 videos that explain before you even visit'}
               </h2>
               <p className="mt-5 max-w-lg text-cloud/70">
                 {ar
-                  ? 'الأول على YouTube في شرح الفتق الإربي عند الأطفال، وفيديو الخصية المعلقة وصل 171 ألف مشاهدة.'
+                  ? 'الأول على YouTube فى شرح الفتق الإربى عند الأطفال، وفيديو الخصية المعلقة وصل 171 ألف مشاهدة.'
                   : 'The top YouTube result for pediatric inguinal hernia, and the undescended testis video passed 171K views.'}
               </p>
               <a href={channel} target="_blank" rel="noreferrer" className="btn-ghost mt-8">{ar ? 'افتح القناة' : 'Open the channel'}</a>

@@ -69,7 +69,7 @@ export default function About() {
           <Reveal className="relative mx-auto max-w-7xl px-6">
             <p data-reveal className="mb-5"><span className="pill bg-gold text-navy">{lang === 'ar' ? 'طريقة الشغل' : 'How we work'}</span></p>
             <h2 data-reveal className="max-w-3xl font-display text-[clamp(2rem,4vw,3.5rem)] leading-tight">
-              {lang === 'ar' ? 'الأهل اللي بيفهموا، بيقرروا وهم مطمّنين' : 'Parents who understand decide with peace of mind'}
+              {lang === 'ar' ? 'الأهل اللى بيفهموا، بيقرروا وهم مطمّنين' : 'Parents who understand decide with peace of mind'}
             </h2>
             <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {values.map((v, i) => (

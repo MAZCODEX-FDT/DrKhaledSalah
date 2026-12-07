@@ -19,7 +19,7 @@ export default function Contact() {
       value: `+${contact.whatsapp}`, href: waLink(contact.whatsapp, t(ui.waMsg)), cta: lang === 'ar' ? 'ابعت رسالة' : 'Send a message',
     },
     contact.showEmail && contact.email && {
-      icon: Mail, tone: 'blue' as const, label: lang === 'ar' ? 'البريد الإلكتروني' : 'Email',
+      icon: Mail, tone: 'blue' as const, label: lang === 'ar' ? 'البريد الإلكترونى' : 'Email',
       value: contact.email, href: `mailto:${contact.email}`, cta: lang === 'ar' ? 'ابعت إيميل' : 'Write an email',
     },
     contact.showWebsite && contact.website && {
@@ -30,8 +30,8 @@ export default function Contact() {
 
   return (
     <>
-      <PageHero eyebrow={lang === 'ar' ? 'تواصل معنا' : 'Contact us'} title={lang === 'ar' ? 'إحنا هنا لأي سؤال' : 'We are here for any question'}>
-        {lang === 'ar' ? 'اختار الطريقة اللي تريحك. بنرد خلال 15 دقيقة في مواعيد العمل.' : 'Choose whichever suits you. We reply within 15 minutes during working hours.'}
+      <PageHero eyebrow={lang === 'ar' ? 'تواصل معنا' : 'Contact us'} title={lang === 'ar' ? 'إحنا هنا لأى سؤال' : 'We are here for any question'}>
+        {lang === 'ar' ? 'اختار الطريقة اللى تريحك. بنرد خلال 15 دقيقة فى مواعيد العمل.' : 'Choose whichever suits you. We reply within 15 minutes during working hours.'}
       </PageHero>
 
       <section className="bg-cloud py-20 text-ink sm:py-28">
@@ -54,7 +54,7 @@ export default function Contact() {
             <div data-reveal className="mt-14 flex flex-col items-center gap-6 rounded-[1.75rem] bg-navy px-6 py-10 text-cloud sm:flex-row sm:justify-between sm:px-10">
               <div>
                 <p className="font-display text-2xl">{lang === 'ar' ? 'تابع الدكتور' : 'Follow the doctor'}</p>
-                <p className="mt-1 text-sm text-cloud/65">{lang === 'ar' ? 'شرح بسيط لكل عملية وأسئلة الأهالي كل أسبوع.' : 'Simple explanations of each procedure and parents\' questions every week.'}</p>
+                <p className="mt-1 text-sm text-cloud/65">{lang === 'ar' ? 'شرح بسيط لكل عملية وأسئلة الأهالى كل أسبوع.' : 'Simple explanations of each procedure and parents\' questions every week.'}</p>
               </div>
               <div className="flex flex-wrap justify-center gap-3">
                 {socials.map(s => (

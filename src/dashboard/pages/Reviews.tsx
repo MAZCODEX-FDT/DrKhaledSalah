@@ -21,7 +21,7 @@ export default function Reviews() {
   const total = 11 + done
   const pct = Math.min(100, Math.round((total / goal) * 100))
   const msg = lang === 'ar'
-    ? `أهلًا بحضرتك، نتمنى يكون البيبي بخير. رأي حضرتك في زيارتك لفرع التجمع بيساعد عيلة تانية تلاقينا: ${REVIEW_LINK}`
+    ? `أهلًا بحضرتك، نتمنى يكون البيبى بخير. رأى حضرتك فى زيارتك لفرع التجمع بيساعد عيلة تانية تلاقينا: ${REVIEW_LINK}`
     : `Hello, we hope your little one is doing well. Your feedback on your visit to our Settlement branch helps another family find us: ${REVIEW_LINK}`
 
   return (
@@ -40,7 +40,7 @@ export default function Reviews() {
               <span className="text-xs text-[#5e6a7a]">{t(tr(`من ${goal}`, `of ${goal}`))}</span>
             </div>
           </div>
-          <p className="text-center text-xs text-[#5e6a7a]">{t(tr('البداية: 11 تقييم (نوفمبر 2026) · الهدف في 90 يوم', 'Start: 11 reviews (Nov 2026) · 90-day goal'))}</p>
+          <p className="text-center text-xs text-[#5e6a7a]">{t(tr('البداية: 11 تقييم (نوفمبر 2026) · الهدف فى 90 يوم', 'Start: 11 reviews (Nov 2026) · 90-day goal'))}</p>
           <a href={`https://wa.me/?text=${encodeURIComponent(msg)}`} target="_blank" rel="noreferrer" className="mt-6 block">
             <Btn variant="gold" className="w-full"><Send className="size-4" />{t(tr('نسخ رسالة طلب التقييم', 'Open review request message'))}</Btn>
           </a>
@@ -60,7 +60,7 @@ export default function Reviews() {
                     <Pill className="bg-emerald-50 text-emerald-800"><CheckCircle2 className="size-3.5" />{t(tr('اتكتب', 'Reviewed'))} {r.rating && <span className="flex text-amber-500">{Array.from({ length: r.rating }).map((_, i) => <Star key={i} className="size-3 fill-current" />)}</span>}</Pill>
                   ) : (
                     <>
-                      <Pill className={r.status === 'sent' ? 'bg-sky-50 text-sky-800' : 'bg-sand-100 text-sand-700'}>{t(r.status === 'sent' ? tr('اتبعت', 'Sent') : tr('مستني', 'Pending'))}</Pill>
+                      <Pill className={r.status === 'sent' ? 'bg-sky-50 text-sky-800' : 'bg-sand-100 text-sand-700'}>{t(r.status === 'sent' ? tr('اتبعت', 'Sent') : tr('مستنى', 'Pending'))}</Pill>
                       <Btn variant="ghost" className="!py-1.5 text-xs" onClick={() => actions.updateReview(r.id, { status: 'reviewed', rating: 5 })}>{t(tr('اتكتب', 'Mark reviewed'))}</Btn>
                     </>
                   )}
