@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "build:demo": "VITE_HASH_ROUTER=1 vite build --base ./ --outDir dist-demo",
+    "build:demo": "VITE_HASH_ROUTER=1 vite build --base ./ --outDir dist-demo && node scripts/demo-404.mjs",
     "lint": "oxlint",
     "preview": "vite preview",
     "build:server": "tsc -b && node scripts/build-server.mjs",
