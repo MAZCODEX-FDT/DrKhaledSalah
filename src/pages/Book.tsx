@@ -19,19 +19,23 @@ export default function Book() {
   const pref = usePreferredBranch()
   const [branch, setBranchState] = useState<BranchId>((pref as BranchId) ?? 'tagamoa')
   const setBranch = (id: BranchId) => { setBranchState(id); setPreferredBranch(id) }
-  const [form, setForm] = useState({ name: '', phone: '', procedure: 'consultation' as ProcedureId, message: '' })
+  const [form, setForm] = useState({ name: '', phone: '', childAge: '', procedure: 'consultation' as ProcedureId, preferredDay: '', message: '' })
+  // A day only: on the day, families are seen in order of arrival (no clock times)
+  const days = lang === 'ar'
+    ? ['أقرب يوم متاح', 'السبت', 'الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس']
+    : ['Earliest available day', 'Saturday', 'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday']
 
   const submit = (e: FormEvent) => {
     e.preventDefault()
     // 1) Recorded in the dashboard's inquiry pipeline
     // (not awaited: WhatsApp must open in the same click, or browsers block it; the message carries every detail anyway)
-    submitBooking({ name: form.name, phone: form.phone, branch, procedure: form.procedure, message: form.message }).catch(() => { /* WhatsApp still has it */ })
+    submitBooking({ name: form.name, phone: form.phone, childAge: form.childAge, branch, procedure: form.procedure, preferredDay: form.preferredDay, message: form.message }).catch(() => { /* WhatsApp still has it */ })
     // 2) Sent to the branch WhatsApp with every detail filled in, so the clinic has it even before anyone opens the dashboard
     const target = branches.find(x => x.id === branch) ?? branches[0]
     const proc = form.procedure === 'consultation' ? (lang === 'ar' ? 'استشارة عامة' : 'General consultation') : t(surgeries.find(s => s.slug === form.procedure)?.name ?? { ar: form.procedure, en: form.procedure })
     const text = lang === 'ar'
-      ? `طلب حجز جديد من الموقع\nالاسم: ${form.name}\nالموبايل: ${form.phone}\nالفرع: ${t(target.name)}\nالخدمة: ${proc}${form.message ? `\nرسالة: ${form.message}` : ''}`
-      : `New booking request from the website\nName: ${form.name}\nPhone: ${form.phone}\nBranch: ${t(target.name)}\nService: ${proc}${form.message ? `\nMessage: ${form.message}` : ''}`
+      ? `طلب حجز جديد من الموقع\nالاسم: ${form.name}\nالموبايل: ${form.phone}\nسن الطفل: ${form.childAge}\nالفرع: ${t(target.name)}\nالخدمة: ${proc}${form.preferredDay ? `\nاليوم المناسب: ${form.preferredDay}` : ''}${form.message ? `\nرسالة: ${form.message}` : ''}`
+      : `New booking request from the website\nName: ${form.name}\nPhone: ${form.phone}\nChild's age: ${form.childAge}\nBranch: ${t(target.name)}\nService: ${proc}${form.preferredDay ? `\nPreferred day: ${form.preferredDay}` : ''}${form.message ? `\nMessage: ${form.message}` : ''}`
     const link = waLink(target.whatsapp, text)
     setSent(link)
     window.open(link, '_blank', 'noopener')
@@ -72,6 +76,13 @@ export default function Book() {
               <div className="grid gap-5 sm:grid-cols-2">
                 <input required className={field} placeholder={lang === 'ar' ? 'اسم حضرتك' : 'Your name'} value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} />
                 <input required type="tel" dir="ltr" className={`${field} rtl:text-right`} placeholder="+20 1xx xxx xxxx" value={form.phone} onChange={e => setForm({ ...form, phone: e.target.value })} />
+              </div>
+              <div className="grid gap-5 sm:grid-cols-2">
+                <input required className={field} aria-label={lang === 'ar' ? 'سن الطفل' : 'Child\'s age'} placeholder={lang === 'ar' ? 'سن الطفل (مثلًا: 3 شهور أو 4 سنين)' : 'Child\'s age (e.g. 3 months or 4 years)'} value={form.childAge} onChange={e => setForm({ ...form, childAge: e.target.value })} />
+                <select aria-label={lang === 'ar' ? 'اليوم المناسب' : 'Preferred day'} className={field} value={form.preferredDay} onChange={e => setForm({ ...form, preferredDay: e.target.value })}>
+                  <option value="">{lang === 'ar' ? 'اليوم المناسب لحضرتك' : 'Day that suits you'}</option>
+                  {days.map(d => <option key={d} value={d}>{d}</option>)}
+                </select>
               </div>
               <select aria-label={lang === 'ar' ? 'نوع الخدمة' : 'Service'} className={field} value={form.procedure} onChange={e => setForm({ ...form, procedure: e.target.value as ProcedureId })}>
                 <option value="consultation">{lang === 'ar' ? 'استشارة عامة' : 'General consultation'}</option>

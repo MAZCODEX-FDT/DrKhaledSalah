@@ -15,8 +15,8 @@ export type { SocialPlatform }
 
 /**
  * Website content store (CMS), edited from Dashboard → Website.
- * With the Laravel backend (VITE_BACKEND=1): loaded from /api/content and saved to /api/admin/content,
- * so changes publish for every visitor. Without it (GitHub Pages demo): kept in this browser's localStorage.
+ * With the Laravel backend (VITE_BACKEND=1): loaded from /api/content (MySQL tables), and each edit is sent
+ * to the REST API (/api/admin/procedures/{id}, /api/admin/settings/doctor…), so changes publish for every visitor. Without it (GitHub Pages demo): kept in this browser's localStorage.
  */
 
 export type MediaItem = { id: string; name: string; src: string; alt: L; enabled: boolean; createdAt: string; stock?: boolean; stockKey?: string }
@@ -367,15 +367,67 @@ export function useSaveState() {
 }
 let saveTimer: ReturnType<typeof setTimeout> | undefined
 let saving: Promise<void> | null = null
+/** What the server holds, as far as this browser knows. Each save sends only the difference between it and `db`. */
+let base: ContentDB | null = null
 
-/** Replaces the content with what the server returned (keeps local edits made while a save was in flight). */
+/** Content list → REST type (backend/routes/api.php). Images first, so they exist before a page points at them. */
+const LISTS: [type: string, get: (d: ContentDB) => { id: string }[]][] = [
+  ['media', d => d.media], ['faq-categories', d => d.faqCategories], ['procedures', d => d.surgeries], ['faqs', d => d.faqs],
+  ['branches', d => d.branches], ['stats', d => d.stats], ['socials', d => d.socials], ['videos', d => d.videos],
+  ['surgical-videos', d => d.surgical.videos], ['guide', d => d.guide], ['articles', d => d.articles],
+]
+const SETTINGS: [key: string, get: (d: ContentDB) => object][] = [
+  ['doctor', d => d.doctor], ['contact', d => d.contact], ['tracking', d => d.tracking], ['youtube', d => d.youtube],
+  ['surgical', d => { const { videos: _videos, ...rest } = d.surgical; return rest }], ['google', d => d.google],
+  ['meta', d => ({ stockApplied: d.stockApplied ?? null, stockVersion: d.stockVersion ?? null, contentRev: d.contentRev ?? null })],
+]
+/** JSON with sorted keys, to compare two values whatever their key order. */
+const stable = (v: unknown): string => JSON.stringify(v, (_k, x) => (x && typeof x === 'object' && !Array.isArray(x) ? Object.fromEntries(Object.keys(x).sort().map(k => [k, x[k]])) : x))
+type Op = { method: 'PUT' | 'DELETE'; path: string; json?: unknown; media?: boolean }
+
+/** The REST calls that turn `from` into `to`: images, deletes, other creates/updates, then any new order. */
+function diffOps(from: ContentDB, to: ContentDB): Op[] {
+  const media: Op[] = [], dels: Op[] = [], puts: Op[] = [], orders: Op[] = []
+  for (const [type, get] of LISTS) {
+    const a = get(from), b = get(to)
+    const before = new Map(a.map(x => [x.id, x]))
+    const after = new Set(b.map(x => x.id))
+    for (const x of a) if (!after.has(x.id)) dels.push({ method: 'DELETE', path: `/admin/${type}/${encodeURIComponent(x.id)}` })
+    for (const x of b) {
+      const old = before.get(x.id)
+      if (!old || stable(old) !== stable(x)) (type === 'media' ? media : puts).push({ method: 'PUT', path: `/admin/${type}/${encodeURIComponent(x.id)}`, json: x, media: type === 'media' })
+    }
+    const ids = b.map(x => x.id)
+    if (stable(a.map(x => x.id).filter(id => after.has(id))) !== stable(ids.filter(id => before.has(id))) || ids.some(id => !before.has(id)))
+      orders.push({ method: 'PUT', path: `/admin/${type}/order`, json: { ids } })
+  }
+  for (const [key, get] of SETTINGS) if (stable(get(from)) !== stable(get(to))) puts.push({ method: 'PUT', path: `/admin/settings/${key}`, json: get(to) })
+  return [...media, ...dels, ...puts, ...orders]
+}
+
+/** Replaces the content with what the server returned (first load, or after a YouTube / Google refresh). */
 function fromServer(c: ContentDB | null) {
   const next = upgrade(c)
-  if (!next) return
+  if (!next || !c) return
+  base = c
   db = next
   // Visitors get the last published content instantly on their next visit, before the request returns
   try { if (!getToken()) localStorage.setItem(KEY, JSON.stringify(db)) } catch { /* full or private mode */ }
   emit()
+  // Content saved by an older version of the site: publish the built-in upgrades (new fields, retired wording…)
+  if (getToken() && stable(c) !== stable(next)) schedulePush()
+}
+
+function schedulePush() {
+  clearTimeout(saveTimer)
+  setSave('saving')
+  saveTimer = setTimeout(() => { saveTimer = undefined; pushToServer() }, 700)
+}
+
+/** After an upload the server returns the image's file address: use it instead of the data: URL kept in the browser. */
+function withUploaded(d: ContentDB, uploaded: Map<string, string>): ContentDB {
+  if (!uploaded.size) return d
+  return { ...d, media: d.media.map(m => (m.src.startsWith('data:') && uploaded.get(m.id) && !uploaded.get(m.id)!.startsWith('data:') ? { ...m, src: uploaded.get(m.id)! } : m)) }
 }
 
 async function pushToServer() {
@@ -384,15 +436,21 @@ async function pushToServer() {
   setSave('saving')
   saving = (async () => {
     try {
-      const r = await api<{ content: ContentDB }>('/admin/content', { method: 'PUT', json: { content: sent } })
-      if (db === sent) { db = upgrade(r.content) ?? db; emit() }
-      else {
-        // Edited again meanwhile: only take the image URLs the server created for uploads
-        const srcs = new Map(r.content.media.map(m => [m.id, m.src]))
-        db = { ...db, media: db.media.map(m => (m.src.startsWith('data:') && srcs.get(m.id) && !srcs.get(m.id)!.startsWith('data:') ? { ...m, src: srcs.get(m.id)! } : m)) }
-        emit()
+      const uploaded = new Map<string, string>()
+      const ops = base ? diffOps(base, sent) : []
+      if (!base || ops.length > 60) {
+        // Empty database (first publish) or a bulk change such as "reset": send the whole content at once
+        const r = await api<{ content: ContentDB }>('/admin/content', { method: 'PUT', json: { content: sent } })
+        r.content.media.forEach(m => uploaded.set(m.id, m.src))
+      } else {
+        for (const op of ops) {
+          const r = await api<{ data?: MediaItem } | null>(op.path, { method: op.method, json: op.json })
+          if (op.media && r?.data) uploaded.set(r.data.id, r.data.src)
+        }
       }
-      setSave('saved')
+      base = withUploaded(sent, uploaded)
+      if (uploaded.size) { db = withUploaded(db, uploaded); emit() }
+      setSave(saveTimer ? 'saving' : 'saved')
     } catch (e) {
       setSave('error', (e as Error).message)
     } finally { saving = null }
@@ -413,7 +471,7 @@ export async function loadFromServer() {
   const r = await api<{ content: ContentDB | null; serverKeys?: typeof serverKeys }>(signedIn ? '/admin/content' : '/content')
   if (r.serverKeys) { serverKeys = r.serverKeys; keySubs.forEach(f => f()) }
   if (r.content) fromServer(r.content)
-  else if (signedIn) { await pushToServer() } // first run: publish the built-in content so it becomes editable
+  else if (signedIn) { base = null; await pushToServer() } // empty database: publish the built-in content so it becomes editable
   if (signedIn) setReady(true)
 }
 /** Sends any change still waiting in the save timer, so the server works with what's on screen. */
@@ -435,7 +493,7 @@ function commit(next: ContentDB) {
   if (BACKEND) {
     db = next
     emit()
-    if (getToken()) { clearTimeout(saveTimer); setSave('saving'); saveTimer = setTimeout(() => { saveTimer = undefined; pushToServer() }, 700) }
+    if (getToken()) schedulePush()
     return
   }
   try { localStorage.setItem(KEY, JSON.stringify(next)) } catch (e) {

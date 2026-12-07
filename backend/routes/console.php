@@ -6,11 +6,11 @@ use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Schedule;
 
 Artisan::command('clinic:sync-youtube', function () {
-    $this->info('New videos: '.Sync::youtube());
+    $this->info('New videos: '.Sync::youtube('main'));
 })->purpose('Pull new videos and view counts from the doctor\'s YouTube channel');
 
 Artisan::command('clinic:sync-youtube-surgical', function () {
-    $this->info('New surgical videos: '.Sync::youtubeSurgical());
+    $this->info('New surgical videos: '.Sync::youtube('surgical'));
 })->purpose('Pull new videos from the doctor\'s second (operations) channel');
 
 Artisan::command('clinic:sync-google', function () {

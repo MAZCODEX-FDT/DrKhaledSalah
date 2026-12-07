@@ -1,3 +1,4 @@
+import { BACKEND } from '../../lib/api'
 import { RotateCcw } from 'lucide-react'
 import { useI18n } from '../../lib/i18n'
 import { actions, useDB, type Settings as S } from '../../lib/store'
@@ -33,12 +34,14 @@ export default function Settings() {
           </ul>
           <p className="mt-3 text-xs text-[#5e6a7a]">{t(tr('الأرقام والعناوين بتتعدل من src/content/site.ts لحد ما يتربط نظام إدارة محتوى.', 'Numbers and addresses are edited in src/content/site.ts until a CMS is connected.'))}</p>
         </Card>
+{!BACKEND && (
         <Card title={t(tr('بيانات العرض', 'Demo data'))} className="lg:col-span-2">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <p className="text-sm text-[#5e6a7a]">{t(tr('البيانات دى تجريبية ومتخزنة على المتصفح ده بس. قبل الإطلاق هتتربط بقاعدة بيانات آمنة.', 'This data is demo-only and stored in this browser. Before launch it will connect to a secure database.'))}</p>
             <Btn variant="ghost" onClick={actions.reset}><RotateCcw className="size-4" />{t(tr('رجّع البيانات التجريبية', 'Reset demo data'))}</Btn>
           </div>
         </Card>
+        )}
       </div>
     </>
   )

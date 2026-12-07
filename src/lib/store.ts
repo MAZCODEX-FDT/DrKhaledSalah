@@ -3,7 +3,7 @@ import { api, BACKEND, getToken } from './api'
 
 /**
  * Dashboard data: patients, appointments, inquiries, review requests.
- * With the Laravel backend (VITE_BACKEND=1) it lives on the server, encrypted, and only signed-in staff can read it.
+ * With the Laravel backend (VITE_BACKEND=1) it lives in MySQL (names, phones and notes encrypted), and only signed-in staff can read it.
  * Without it (GitHub Pages demo) it is fictional sample data kept in this browser.
  */
 
@@ -40,6 +40,9 @@ export interface Inquiry {
   id: string
   name: string
   phone: string
+  /** Lead data the clinic collects: the child's age and the preferred day (a day only; entry is by order of arrival). */
+  childAge?: string
+  preferredDay?: string
   branch: BranchId
   procedure: ProcedureId
   source: Source
@@ -117,31 +120,27 @@ const subs = new Set<() => void>()
 const emit = () => subs.forEach(f => f())
 
 // ---- Server mode ----
-let loadedAt = ''
-let timer: ReturnType<typeof setTimeout> | undefined
-let inflight: Promise<void> | null = null
-async function push() {
-  if (inflight) await inflight
-  const sent = db
-  inflight = (async () => {
-    try {
-      const r = await api<{ data: DB }>('/admin/dashboard', { method: 'PUT', json: { data: sent, loadedAt } })
-      loadedAt = new Date().toISOString()
-      // The server may add booking requests that arrived meanwhile
-      if (db === sent) { db = r.data; emit() }
-    } finally { inflight = null }
-  })()
-  return inflight
+// Each change shows at once, then goes to the REST API (backend/routes/api.php) in order.
+let queue: Promise<unknown> = Promise.resolve()
+let pending = 0
+let poll: ReturnType<typeof setInterval> | undefined
+function send(method: 'POST' | 'PUT' | 'DELETE', path: string, json?: unknown) {
+  if (!BACKEND) return
+  pending++
+  queue = queue.then(() => api(path, { method, json }))
+    .catch(() => loadDashboard().catch(() => { /* signed out */ })) // the server's copy wins after a failed save
+    .finally(() => { pending-- })
 }
-/** Loads the dashboard data after sign-in. */
+/** Loads the dashboard data after sign-in, then checks for new website leads every minute. */
 export async function loadDashboard() {
   if (!BACKEND || !getToken()) return
   const r = await api<{ data: DB }>('/admin/dashboard')
-  loadedAt = new Date().toISOString()
+  if (pending) return // a change is still on its way: keep what's on screen
   db = r.data
   emit()
+  if (!poll) poll = setInterval(() => { if (getToken() && !document.hidden) loadDashboard().catch(() => { /* next time */ }) }, 60_000)
 }
-export const clearDashboard = () => { db = empty(); emit() }
+export const clearDashboard = () => { clearInterval(poll); poll = undefined; db = empty(); emit() }
 
 /** The website's booking form. On the server it lands in Dashboard → Inquiries for every staff member. */
 export async function submitBooking(i: Omit<Inquiry, 'id' | 'createdAt' | 'lastContact' | 'stage' | 'source'>) {
@@ -151,8 +150,7 @@ export async function submitBooking(i: Omit<Inquiry, 'id' | 'createdAt' | 'lastC
 
 function commit(next: DB) {
   db = next
-  if (BACKEND) { clearTimeout(timer); timer = setTimeout(() => { push().catch(() => { /* retried on the next change */ }) }, 500) }
-  else try { localStorage.setItem(KEY, JSON.stringify(db)) } catch { /* ignore */ }
+  if (!BACKEND) try { localStorage.setItem(KEY, JSON.stringify(db)) } catch { /* ignore */ }
   emit()
 }
 const subscribe = (f: () => void) => { subs.add(f); return () => subs.delete(f) }
@@ -161,51 +159,62 @@ export function useDB<T>(select: (d: DB) => T): T {
   return useSyncExternalStore(subscribe, () => select(db))
 }
 
+const enc = encodeURIComponent
 export const actions = {
   addPatient(p: Omit<Patient, 'id' | 'createdAt'>) {
     const n: Patient = { ...p, id: uid(), createdAt: iso(new Date()) }
-    commit({ ...db, patients: [n, ...db.patients] }); return n
+    commit({ ...db, patients: [n, ...db.patients] }); send('POST', '/admin/patients', n); return n
   },
   updatePatient(id: string, patch: Partial<Patient>) {
-    commit({ ...db, patients: db.patients.map(p => (p.id === id ? { ...p, ...patch } : p)) })
+    commit({ ...db, patients: db.patients.map(p => (p.id === id ? { ...p, ...patch } : p)) }); send('PUT', `/admin/patients/${enc(id)}`, patch)
   },
   deletePatient(id: string) {
-    commit({ ...db, patients: db.patients.filter(p => p.id !== id), appointments: db.appointments.filter(a => a.patientId !== id) })
+    commit({ ...db, patients: db.patients.filter(p => p.id !== id), appointments: db.appointments.filter(a => a.patientId !== id), reviews: db.reviews.filter(r => r.patientId !== id) })
+    send('DELETE', `/admin/patients/${enc(id)}`)
   },
   addAppointment(a: Omit<Appointment, 'id'>) {
-    commit({ ...db, appointments: [...db.appointments, { ...a, id: uid() }] })
+    const n = { ...a, id: uid() }
+    commit({ ...db, appointments: [...db.appointments, n] }); send('POST', '/admin/appointments', n)
   },
   updateAppointment(id: string, patch: Partial<Appointment>) {
-    commit({ ...db, appointments: db.appointments.map(a => (a.id === id ? { ...a, ...patch } : a)) })
+    commit({ ...db, appointments: db.appointments.map(a => (a.id === id ? { ...a, ...patch } : a)) }); send('PUT', `/admin/appointments/${enc(id)}`, patch)
   },
   deleteAppointment(id: string) {
-    commit({ ...db, appointments: db.appointments.filter(a => a.id !== id) })
+    commit({ ...db, appointments: db.appointments.filter(a => a.id !== id) }); send('DELETE', `/admin/appointments/${enc(id)}`)
   },
   addInquiry(i: Omit<Inquiry, 'id' | 'createdAt' | 'lastContact' | 'stage'>) {
     const today = iso(new Date())
-    commit({ ...db, inquiries: [{ ...i, id: uid(), stage: 'new', createdAt: today, lastContact: today }, ...db.inquiries] })
+    const n: Inquiry = { ...i, id: uid(), stage: 'new', createdAt: today, lastContact: today }
+    commit({ ...db, inquiries: [n, ...db.inquiries] }); send('POST', '/admin/inquiries', n)
   },
   moveInquiry(id: string, stage: InquiryStage) {
-    commit({ ...db, inquiries: db.inquiries.map(q => (q.id === id ? { ...q, stage, lastContact: iso(new Date()) } : q)) })
+    const lastContact = iso(new Date())
+    commit({ ...db, inquiries: db.inquiries.map(q => (q.id === id ? { ...q, stage, lastContact } : q)) }); send('PUT', `/admin/inquiries/${enc(id)}`, { stage, lastContact })
   },
   deleteInquiry(id: string) {
-    commit({ ...db, inquiries: db.inquiries.filter(q => q.id !== id) })
+    commit({ ...db, inquiries: db.inquiries.filter(q => q.id !== id) }); send('DELETE', `/admin/inquiries/${enc(id)}`)
   },
   /** Turns an inquiry into a patient + a consultation appointment. */
   convertInquiry(id: string, date: string, time: string) {
     const q = db.inquiries.find(x => x.id === id); if (!q) return
-    const p: Patient = { id: uid(), childName: '—', guardian: q.name, phone: q.phone, birthDate: '', gender: 'male', branch: q.branch, procedure: q.procedure, notes: q.message, createdAt: iso(new Date()) }
+    const notes = [q.childAge ? `السن: ${q.childAge}` : '', q.message].filter(Boolean).join('\n')
+    const p: Patient = { id: uid(), childName: '—', guardian: q.name, phone: q.phone, birthDate: '', gender: 'male', branch: q.branch, procedure: q.procedure, notes, createdAt: iso(new Date()) }
     const a: Appointment = { id: uid(), patientId: p.id, branch: q.branch, type: q.procedure, kind: 'consultation', date, time, status: 'scheduled', notes: '' }
     commit({ ...db, patients: [p, ...db.patients], appointments: [...db.appointments, a], inquiries: db.inquiries.map(x => (x.id === id ? { ...x, stage: 'booked' } : x)) })
+    send('POST', `/admin/inquiries/${enc(id)}/convert`, { date, time, patientId: p.id, appointmentId: a.id })
   },
   addReviewRequest(patientId: string, branch: BranchId) {
-    commit({ ...db, reviews: [{ id: uid(), patientId, branch, sentAt: iso(new Date()), status: 'sent' }, ...db.reviews] })
+    const n: ReviewRequest = { id: uid(), patientId, branch, sentAt: iso(new Date()), status: 'sent' }
+    commit({ ...db, reviews: [n, ...db.reviews] }); send('POST', '/admin/review-requests', n)
   },
   updateReview(id: string, patch: Partial<ReviewRequest>) {
-    commit({ ...db, reviews: db.reviews.map(r => (r.id === id ? { ...r, ...patch } : r)) })
+    commit({ ...db, reviews: db.reviews.map(r => (r.id === id ? { ...r, ...patch } : r)) }); send('PUT', `/admin/review-requests/${enc(id)}`, patch)
   },
-  updateSettings(patch: Partial<Settings>) { commit({ ...db, settings: { ...db.settings, ...patch } }) },
-  reset() { commit(BACKEND ? empty() : seed()) },
+  updateSettings(patch: Partial<Settings>) {
+    commit({ ...db, settings: { ...db.settings, ...patch } }); send('PUT', '/admin/dashboard/settings', db.settings)
+  },
+  /** Demo only: the live dashboard never wipes real patient records from here. */
+  reset() { if (!BACKEND) commit(seed()) },
 }
 
 export const todayISO = () => iso(new Date())
