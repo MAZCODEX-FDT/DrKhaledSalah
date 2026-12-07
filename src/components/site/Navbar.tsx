@@ -16,15 +16,17 @@ const allLinks = [
   { to: '/surgical-videos', k: 'operatingRoom' },
   { to: '/faq', k: 'faq' },
   { to: '/before-your-visit', k: 'guide' },
+  { to: '/after-circumcision', k: 'aftercare' },
   { to: '/articles', k: 'articles' },
   { to: '/contact', k: 'contact' },
 ] as const
 
-// Shorter labels so nine links fit the desktop bar (the menu sheet and footer keep the full names)
+// Shorter labels so ten links fit the desktop bar (the menu sheet and footer keep the full names)
 const short: Partial<Record<(typeof allLinks)[number]['k'], { ar: string; en: string }>> = {
   faq: { ar: 'الأسئلة', en: 'FAQ' },
   articles: { ar: 'المدونة', en: 'Blog' },
   contact: { ar: 'تواصل', en: 'Contact' },
+  aftercare: { ar: 'بعد الطهارة', en: 'Aftercare' },
 }
 
 export default function Navbar() {

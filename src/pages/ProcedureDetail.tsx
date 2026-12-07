@@ -150,7 +150,7 @@ export default function ProcedureDetail() {
       </section>
 
       {more.length > 0 && (
-        <section className="bg-cloud pb-24 text-ink">
+        <section className="bg-cloud pb-24 pt-20 text-ink sm:pt-28">
           <div className="mx-auto max-w-7xl px-6">
             <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
               <h2 className="font-display text-[clamp(1.8rem,3.4vw,2.6rem)] leading-tight">{lang === 'ar' ? `فيديوهات تانية عن ${t(s.name)}` : `More videos on ${t(s.name)}`}</h2>
