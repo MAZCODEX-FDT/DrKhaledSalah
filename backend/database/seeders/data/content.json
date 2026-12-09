@@ -35,9 +35,9 @@
     "en": "Two branches: New Cairo and Giza"
    }
   ],
-  "portrait": "isdctb3y",
-  "heroImage": "3756l3ua",
-  "aboutImage": "qf2aenr5",
+  "portrait": "hxr38j3t",
+  "heroImage": "lx9yh9eq",
+  "aboutImage": "3k2be5fw",
   "quote": {
    "ar": "بنشرح قبل ما نبدأ، لأن الأهل اللى بيفهموا بيقرروا وهم مطمّنين.",
    "en": "We explain before we begin, because parents who understand decide with peace of mind."
@@ -265,7 +265,7 @@
    ],
    "faqs": [
     {
-     "id": "azunukd2",
+     "id": "u6mzldf8",
      "q": {
       "ar": "إيه السن المناسب للطهارة؟",
       "en": "What is the right age for circumcision?"
@@ -277,7 +277,7 @@
      "enabled": true
     },
     {
-     "id": "738a5bmq",
+     "id": "66uxrd8v",
      "q": {
       "ar": "ليزر ولا جومكو ولا الحلقة؟ إيه الفرق؟",
       "en": "Laser, Gomco or the plastic ring: what is the difference?"
@@ -289,7 +289,7 @@
      "enabled": true
     },
     {
-     "id": "9ssbx9j5",
+     "id": "o5w4lyq0",
      "q": {
       "ar": "هل الطفل هيحتاج بنج كلى؟",
       "en": "Will my child need general anesthesia?"
@@ -301,7 +301,7 @@
      "enabled": true
     },
     {
-     "id": "yz395ros",
+     "id": "hidxnfqx",
      "q": {
       "ar": "الإجراء بياخد وقت قد إيه؟",
       "en": "How long does it take?"
@@ -313,7 +313,7 @@
      "enabled": true
     },
     {
-     "id": "3ygayblv",
+     "id": "wfp1oy7u",
      "q": {
       "ar": "شكل الجرح بيبقى عامل إزاى فى الأيام الأولى؟",
       "en": "What does the wound look like in the first days?"
@@ -325,7 +325,7 @@
      "enabled": true
     },
     {
-     "id": "398bclyj",
+     "id": "qeep2c6u",
      "q": {
       "ar": "إزاى أعتنى بالجرح فى البيت؟",
       "en": "How do I care for the wound at home?"
@@ -337,7 +337,7 @@
      "enabled": true
     },
     {
-     "id": "g94wejzc",
+     "id": "8r1rzsb3",
      "q": {
       "ar": "إمتى أكلم الدكتور فورًا؟",
       "en": "When should I call the doctor straight away?"
@@ -349,7 +349,7 @@
      "enabled": true
     },
     {
-     "id": "ytn6egmn",
+     "id": "zud0nkdw",
      "q": {
       "ar": "هل فى حالات مينفعش فيها الطهارة دلوقتى؟",
       "en": "Are there cases where circumcision should wait?"
@@ -361,7 +361,7 @@
      "enabled": true
     },
     {
-     "id": "prcxl53o",
+     "id": "zbftjno5",
      "q": {
       "ar": "الطهارة بكام؟",
       "en": "How much does it cost?"
@@ -373,9 +373,9 @@
      "enabled": true
     }
    ],
-   "id": "5h7w6ptd",
+   "id": "z9oy279j",
    "enabled": true,
-   "image": "xn56hipp",
+   "image": "s1wq73nw",
    "video": ""
   },
   {
@@ -474,7 +474,7 @@
    ],
    "faqs": [
     {
-     "id": "h94plib1",
+     "id": "i051kio2",
      "q": {
       "ar": "يعنى إيه فتق إربى عند الأطفال؟",
       "en": "What is an inguinal hernia in children?"
@@ -486,7 +486,7 @@
      "enabled": true
     },
     {
-     "id": "tub2ledb",
+     "id": "ea8r57h8",
      "q": {
       "ar": "شكله بيبان إزاى؟",
       "en": "What does it look like?"
@@ -498,7 +498,7 @@
      "enabled": true
     },
     {
-     "id": "j0ssto89",
+     "id": "7frxz9r6",
      "q": {
       "ar": "هل الفتق الإربى ممكن يقفل لوحده؟",
       "en": "Can an inguinal hernia close by itself?"
@@ -510,7 +510,7 @@
      "enabled": true
     },
     {
-     "id": "zg206meh",
+     "id": "3m3n89hm",
      "q": {
       "ar": "يعنى إيه فتق محشور، وإمتى أروح طوارئ؟",
       "en": "What is a trapped hernia and when should I go to emergency?"
@@ -522,7 +522,7 @@
      "enabled": true
     },
     {
-     "id": "2z5siy62",
+     "id": "muovgo5x",
      "q": {
       "ar": "العملية بتتعمل إزاى؟ وهل هى خطيرة؟",
       "en": "How is the operation done, and is it dangerous?"
@@ -534,7 +534,7 @@
      "enabled": true
     },
     {
-     "id": "xncsvlqp",
+     "id": "m1wqie8o",
      "q": {
       "ar": "هل الطفل هيبات فى المستشفى؟",
       "en": "Will my child stay overnight?"
@@ -546,7 +546,7 @@
      "enabled": true
     },
     {
-     "id": "ghc8m3mc",
+     "id": "ztqm75zz",
      "q": {
       "ar": "إزاى التعافى فى البيت؟",
       "en": "What is recovery like at home?"
@@ -558,7 +558,7 @@
      "enabled": true
     },
     {
-     "id": "lnrmlwpb",
+     "id": "f6bpl4r3",
      "q": {
       "ar": "ممكن الفتق يرجع تانى؟",
       "en": "Can the hernia come back?"
@@ -570,7 +570,7 @@
      "enabled": true
     },
     {
-     "id": "27w4du66",
+     "id": "hxci3srw",
      "q": {
       "ar": "هل الفتق بيأثر على الخصية أو الخصوبة؟",
       "en": "Does a hernia affect the testis or fertility?"
@@ -582,9 +582,9 @@
      "enabled": true
     }
    ],
-   "id": "kc8jp0jw",
+   "id": "nnz6alwk",
    "enabled": true,
-   "image": "v5qpcyqh",
+   "image": "l9jthn98",
    "video": ""
   },
   {
@@ -683,7 +683,7 @@
    ],
    "faqs": [
     {
-     "id": "szww3dwe",
+     "id": "7rxcebv1",
      "q": {
       "ar": "هل الفتق الإربى بيحصل للبنات؟",
       "en": "Do girls get inguinal hernias?"
@@ -695,7 +695,7 @@
      "enabled": true
     },
     {
-     "id": "ygy9yg0z",
+     "id": "f7how8vs",
      "q": {
       "ar": "ليه المبيض مهم فى فتق البنات؟",
       "en": "Why does the ovary matter in girls?"
@@ -707,7 +707,7 @@
      "enabled": true
     },
     {
-     "id": "qdss8z9c",
+     "id": "sx53dtil",
      "q": {
       "ar": "هل الفتق ممكن يقفل لوحده؟",
       "en": "Can the hernia close by itself?"
@@ -719,7 +719,7 @@
      "enabled": true
     },
     {
-     "id": "hkux3w98",
+     "id": "7ey3iqzf",
      "q": {
       "ar": "العملية بتتعمل إزاى؟",
       "en": "How is the operation done?"
@@ -731,7 +731,7 @@
      "enabled": true
     },
     {
-     "id": "824v3jrd",
+     "id": "qfmthdbw",
      "q": {
       "ar": "إمتى أروح طوارئ؟",
       "en": "When should I go to the emergency department?"
@@ -743,7 +743,7 @@
      "enabled": true
     },
     {
-     "id": "83b6wypa",
+     "id": "rj4q0vm8",
      "q": {
       "ar": "التعافى فى البيت عامل إزاى؟",
       "en": "What is recovery like at home?"
@@ -755,7 +755,7 @@
      "enabled": true
     },
     {
-     "id": "9lgotsvm",
+     "id": "n81a89u9",
      "q": {
       "ar": "هل الفتق بيأثر على الخصوبة بعدين؟",
       "en": "Does the hernia affect fertility later?"
@@ -767,9 +767,9 @@
      "enabled": true
     }
    ],
-   "id": "4mhxqani",
+   "id": "bug8ltmq",
    "enabled": true,
-   "image": "5i16q6ad",
+   "image": "49syni1f",
    "video": ""
   },
   {
@@ -868,7 +868,7 @@
    ],
    "faqs": [
     {
-     "id": "a7xcihzb",
+     "id": "j4yqzhzd",
      "q": {
       "ar": "يعنى إيه خصية معلقة؟",
       "en": "What is an undescended testis?"
@@ -880,7 +880,7 @@
      "enabled": true
     },
     {
-     "id": "x7vyhzsh",
+     "id": "8s6ollum",
      "q": {
       "ar": "ممكن تنزل لوحدها؟",
       "en": "Can it come down by itself?"
@@ -892,7 +892,7 @@
      "enabled": true
     },
     {
-     "id": "t511h9da",
+     "id": "omo3hmf8",
      "q": {
       "ar": "إيه الفرق بين الخصية المعلقة والخصية النطاطة؟",
       "en": "What is the difference between an undescended and a retractile testis?"
@@ -904,7 +904,7 @@
      "enabled": true
     },
     {
-     "id": "ermwd5kp",
+     "id": "08xfyq8w",
      "q": {
       "ar": "إمتى التوقيت المناسب للعملية؟",
       "en": "When is the right time for surgery?"
@@ -916,7 +916,7 @@
      "enabled": true
     },
     {
-     "id": "t53rl662",
+     "id": "2o71k640",
      "q": {
       "ar": "ليه العملية مهمة؟",
       "en": "Why is the operation important?"
@@ -928,7 +928,7 @@
      "enabled": true
     },
     {
-     "id": "gbrl4a17",
+     "id": "q0hff2aj",
      "q": {
       "ar": "العملية بتتعمل إزاى؟",
       "en": "How is the operation done?"
@@ -940,7 +940,7 @@
      "enabled": true
     },
     {
-     "id": "odt7jet5",
+     "id": "jok55a0b",
      "q": {
       "ar": "التعافى بعد العملية عامل إزاى؟",
       "en": "What is recovery like?"
@@ -952,7 +952,7 @@
      "enabled": true
     },
     {
-     "id": "lze0g7et",
+     "id": "2o16lm8o",
      "q": {
       "ar": "هل الخصية المعلقة بتأثر على الإنجاب؟",
       "en": "Does an undescended testis affect fertility?"
@@ -964,7 +964,7 @@
      "enabled": true
     },
     {
-     "id": "kla0ob08",
+     "id": "kdwylckc",
      "q": {
       "ar": "هل فى متابعة بعد العملية؟",
       "en": "Is there follow-up after surgery?"
@@ -976,9 +976,9 @@
      "enabled": true
     }
    ],
-   "id": "jm8r4lx7",
+   "id": "nzpth9p9",
    "enabled": true,
-   "image": "omdy2jwi",
+   "image": "qhmoi5c1",
    "video": ""
   },
   {
@@ -1077,7 +1077,7 @@
    ],
    "faqs": [
     {
-     "id": "8osm3mla",
+     "id": "p0a29j8c",
      "q": {
       "ar": "يعنى إيه إحليل سفلى؟",
       "en": "What is hypospadias?"
@@ -1089,7 +1089,7 @@
      "enabled": true
     },
     {
-     "id": "j409d8d2",
+     "id": "r15gn9dl",
      "q": {
       "ar": "ليه مينفعش نعمل طهارة قبل ما الدكتور يشوفه؟",
       "en": "Why should circumcision wait until the doctor sees him?"
@@ -1101,7 +1101,7 @@
      "enabled": true
     },
     {
-     "id": "vo4zuebf",
+     "id": "sh80jkc6",
      "q": {
       "ar": "هل كل الحالات محتاجة عملية؟",
       "en": "Does every case need surgery?"
@@ -1113,7 +1113,7 @@
      "enabled": true
     },
     {
-     "id": "280unkuj",
+     "id": "lv18y0j4",
      "q": {
       "ar": "إمتى السن المناسب للعملية؟",
       "en": "What is the right age for surgery?"
@@ -1125,7 +1125,7 @@
      "enabled": true
     },
     {
-     "id": "5b7c8w18",
+     "id": "xgiitir6",
      "q": {
       "ar": "العملية على كام مرحلة؟",
       "en": "Is it done in one or more stages?"
@@ -1137,7 +1137,7 @@
      "enabled": true
     },
     {
-     "id": "upm6hxtq",
+     "id": "obbquyit",
      "q": {
       "ar": "إيه اللى بيحصل بعد العملية؟ والقسطرة؟",
       "en": "What happens after surgery, and what about the catheter?"
@@ -1149,7 +1149,7 @@
      "enabled": true
     },
     {
-     "id": "d6rap02e",
+     "id": "1cbmowmh",
      "q": {
       "ar": "إزاى أعتنى بالطفل فى البيت؟",
       "en": "How do I care for him at home?"
@@ -1161,7 +1161,7 @@
      "enabled": true
     },
     {
-     "id": "ndt5iuv4",
+     "id": "wpxw3a69",
      "q": {
       "ar": "إيه المضاعفات المحتملة؟",
       "en": "What complications are possible?"
@@ -1173,7 +1173,7 @@
      "enabled": true
     },
     {
-     "id": "pu99n5r7",
+     "id": "fi1h7saq",
      "q": {
       "ar": "هل ده هيأثر على حياته لما يكبر؟",
       "en": "Will it affect his life when he grows up?"
@@ -1185,9 +1185,9 @@
      "enabled": true
     }
    ],
-   "id": "sgdt4gpt",
+   "id": "mr5lt78t",
    "enabled": true,
-   "image": "v9nfkwzm",
+   "image": "ossl744k",
    "video": ""
   },
   {
@@ -1228,7 +1228,7 @@
    ],
    "faqs": [
     {
-     "id": "i967p40e",
+     "id": "bb1woxw6",
      "q": {
       "ar": "يعنى إيه التهاب الزايدة؟",
       "en": "What is appendicitis?"
@@ -1240,7 +1240,7 @@
      "enabled": true
     },
     {
-     "id": "f3oxgt9h",
+     "id": "ek45esvl",
      "q": {
       "ar": "إيه العلامات اللى تخلى حضرتك تشك فيها؟",
       "en": "Which signs should raise suspicion?"
@@ -1252,7 +1252,7 @@
      "enabled": true
     },
     {
-     "id": "0fno2i5k",
+     "id": "hcll1ywd",
      "q": {
       "ar": "أعمل إيه لو شاكك إن ابنى عنده زايدة؟",
       "en": "What should I do if I suspect appendicitis?"
@@ -1264,7 +1264,7 @@
      "enabled": true
     },
     {
-     "id": "idhahki0",
+     "id": "1oj63lp8",
      "q": {
       "ar": "التشخيص بيتم إزاى؟",
       "en": "How is it diagnosed?"
@@ -1276,7 +1276,7 @@
      "enabled": true
     },
     {
-     "id": "aucwyi1q",
+     "id": "b22cifbf",
      "q": {
       "ar": "العملية بتتعمل إزاى؟",
       "en": "How is the operation done?"
@@ -1288,7 +1288,7 @@
      "enabled": true
     },
     {
-     "id": "5hbi7k27",
+     "id": "8huxz7w7",
      "q": {
       "ar": "هل الطفل محتاج المضاد الحيوى بس من غير عملية؟",
       "en": "Can antibiotics alone treat it?"
@@ -1300,7 +1300,7 @@
      "enabled": true
     },
     {
-     "id": "vxsx096c",
+     "id": "meq4ll1f",
      "q": {
       "ar": "الطفل بيقعد فى المستشفى قد إيه؟",
       "en": "How long is the hospital stay?"
@@ -1312,7 +1312,7 @@
      "enabled": true
     },
     {
-     "id": "nx30rapz",
+     "id": "zu1krm1a",
      "q": {
       "ar": "الرجوع للمدرسة والرياضة إمتى؟",
       "en": "When can my child return to school and sports?"
@@ -1324,7 +1324,7 @@
      "enabled": true
     },
     {
-     "id": "mc3mquh7",
+     "id": "6emerlul",
      "q": {
       "ar": "إيه اللى يستدعى إنك تكلم الدكتور بعد العملية؟",
       "en": "When should I call the doctor after surgery?"
@@ -1394,9 +1394,9 @@
      }
     }
    ],
-   "id": "9o58reaa",
+   "id": "anhjiizz",
    "enabled": true,
-   "image": "jx9zthxm",
+   "image": "nc7uwoqy",
    "video": ""
   },
   {
@@ -1437,7 +1437,7 @@
    ],
    "faqs": [
     {
-     "id": "7fphveg4",
+     "id": "l5cqrz4m",
      "q": {
       "ar": "يعنى إيه فتق سرة؟",
       "en": "What is an umbilical hernia?"
@@ -1449,7 +1449,7 @@
      "enabled": true
     },
     {
-     "id": "tcem33ca",
+     "id": "w4fhwwfw",
      "q": {
       "ar": "هل بيقفل لوحده؟",
       "en": "Does it close by itself?"
@@ -1461,7 +1461,7 @@
      "enabled": true
     },
     {
-     "id": "0cd4uqp4",
+     "id": "xr1zs66o",
      "q": {
       "ar": "هل العملة المعدنية أو الرباط على السرة بيفيدوا؟",
       "en": "Do a coin or a belly band help?"
@@ -1473,7 +1473,7 @@
      "enabled": true
     },
     {
-     "id": "vmaw4m87",
+     "id": "8mwraq5g",
      "q": {
       "ar": "إمتى الطفل بيحتاج عملية؟",
       "en": "When does a child need surgery?"
@@ -1485,7 +1485,7 @@
      "enabled": true
     },
     {
-     "id": "fnrbkn1p",
+     "id": "71ysa5v7",
      "q": {
       "ar": "إمتى أقلق وأروح طوارئ؟",
       "en": "When should I worry and go to emergency?"
@@ -1497,7 +1497,7 @@
      "enabled": true
     },
     {
-     "id": "p60s075f",
+     "id": "drm5a6bk",
      "q": {
       "ar": "العملية بتتعمل إزاى والتعافى عامل إزاى؟",
       "en": "How is surgery done and what is recovery like?"
@@ -1509,7 +1509,7 @@
      "enabled": true
     },
     {
-     "id": "desjtbs9",
+     "id": "rva8g2bl",
      "q": {
       "ar": "هل فى فرق بين فتق السرة وفتق فوق السرة؟",
       "en": "Is a hernia above the belly button different?"
@@ -1579,9 +1579,9 @@
      }
     }
    ],
-   "id": "fcgn0pt8",
+   "id": "t9ddcfqs",
    "enabled": true,
-   "image": "rikdq7y9",
+   "image": "84ibtwd0",
    "video": ""
   },
   {
@@ -1622,7 +1622,7 @@
    ],
    "faqs": [
     {
-     "id": "oc0rpnqm",
+     "id": "rtob6rhd",
      "q": {
       "ar": "يعنى إيه قيلة مائية؟",
       "en": "What is a hydrocele?"
@@ -1634,7 +1634,7 @@
      "enabled": true
     },
     {
-     "id": "zsb5391g",
+     "id": "bbr052rr",
      "q": {
       "ar": "إيه الفرق بينها وبين الفتق؟",
       "en": "How is it different from a hernia?"
@@ -1646,7 +1646,7 @@
      "enabled": true
     },
     {
-     "id": "kj0fdx2h",
+     "id": "ygfa1ec0",
      "q": {
       "ar": "هل بتختفى لوحدها؟",
       "en": "Does it go away by itself?"
@@ -1658,7 +1658,7 @@
      "enabled": true
     },
     {
-     "id": "5nkkmeef",
+     "id": "bh51aej3",
      "q": {
       "ar": "إمتى بتحتاج عملية؟",
       "en": "When is surgery needed?"
@@ -1670,7 +1670,7 @@
      "enabled": true
     },
     {
-     "id": "2a7d3d5r",
+     "id": "e1d72beo",
      "q": {
       "ar": "هل نسحب المية بإبرة؟",
       "en": "Can the fluid be drained with a needle?"
@@ -1682,7 +1682,7 @@
      "enabled": true
     },
     {
-     "id": "hc2c9kxc",
+     "id": "xkec4ez2",
      "q": {
       "ar": "العملية والتعافى عاملين إزاى؟",
       "en": "What are surgery and recovery like?"
@@ -1694,7 +1694,7 @@
      "enabled": true
     },
     {
-     "id": "svtanl07",
+     "id": "spszld72",
      "q": {
       "ar": "إمتى أكلم الدكتور؟",
       "en": "When should I call the doctor?"
@@ -1764,9 +1764,9 @@
      }
     }
    ],
-   "id": "zevoqv19",
+   "id": "20h6oagi",
    "enabled": true,
-   "image": "84h1jmaw",
+   "image": "08tasfn9",
    "video": ""
   },
   {
@@ -1807,7 +1807,7 @@
    ],
    "faqs": [
     {
-     "id": "uf7523es",
+     "id": "4vzzaxha",
      "q": {
       "ar": "يعنى إيه لجام اللسان؟",
       "en": "What is tongue-tie?"
@@ -1819,7 +1819,7 @@
      "enabled": true
     },
     {
-     "id": "4u7z9z5p",
+     "id": "4gotuz6j",
      "q": {
       "ar": "هل كل لجام قصير محتاج قص؟",
       "en": "Does every short frenulum need cutting?"
@@ -1831,7 +1831,7 @@
      "enabled": true
     },
     {
-     "id": "7lvwb17o",
+     "id": "l4r9r615",
      "q": {
       "ar": "إزاى بيأثر على الرضاعة؟",
       "en": "How can it affect breastfeeding?"
@@ -1843,7 +1843,7 @@
      "enabled": true
     },
     {
-     "id": "pgv2qbi6",
+     "id": "58hxo1wz",
      "q": {
       "ar": "وهل بيأثر على الكلام؟",
       "en": "Does it affect speech?"
@@ -1855,7 +1855,7 @@
      "enabled": true
     },
     {
-     "id": "n12e3ftz",
+     "id": "nfm4yb2f",
      "q": {
       "ar": "الإجراء بيتعمل إزاى؟",
       "en": "How is it done?"
@@ -1867,7 +1867,7 @@
      "enabled": true
     },
     {
-     "id": "80owmjve",
+     "id": "40aoui0z",
      "q": {
       "ar": "إيه اللى بيحصل بعد الإجراء؟",
       "en": "What happens afterwards?"
@@ -1937,9 +1937,9 @@
      }
     }
    ],
-   "id": "ykx8lc4n",
+   "id": "v5ecdnez",
    "enabled": true,
-   "image": "xcksc3ud",
+   "image": "2wrl6api",
    "video": ""
   },
   {
@@ -1980,7 +1980,7 @@
    ],
    "faqs": [
     {
-     "id": "vk4avp7j",
+     "id": "kxup4ihj",
      "q": {
       "ar": "يعنى إيه ضيق فتحة المعدة (ضيق البواب)؟",
       "en": "What is pyloric stenosis?"
@@ -1992,7 +1992,7 @@
      "enabled": true
     },
     {
-     "id": "ne2g6yvy",
+     "id": "po3v9fcy",
      "q": {
       "ar": "إيه شكل الترجيع اللى يخلينى أشك فيه؟",
       "en": "What kind of vomiting should make me suspect it?"
@@ -2004,7 +2004,7 @@
      "enabled": true
     },
     {
-     "id": "tf6veqhy",
+     "id": "46g1cyz3",
      "q": {
       "ar": "إزاى بيتأكد التشخيص؟",
       "en": "How is it confirmed?"
@@ -2016,7 +2016,7 @@
      "enabled": true
     },
     {
-     "id": "ze7z2q96",
+     "id": "dsrdaa90",
      "q": {
       "ar": "هل العملية مستعجلة؟",
       "en": "Is the operation urgent?"
@@ -2028,7 +2028,7 @@
      "enabled": true
     },
     {
-     "id": "sswjg9kn",
+     "id": "7e5ahr7k",
      "q": {
       "ar": "العملية بتتعمل إزاى؟",
       "en": "How is the operation done?"
@@ -2040,7 +2040,7 @@
      "enabled": true
     },
     {
-     "id": "k48gdmuz",
+     "id": "nsaph28s",
      "q": {
       "ar": "إمتى الطفل يرضع تانى ويروّح؟",
       "en": "When will my baby feed again and go home?"
@@ -2052,7 +2052,7 @@
      "enabled": true
     },
     {
-     "id": "9fjsbvni",
+     "id": "bhy6uayo",
      "q": {
       "ar": "هل المشكلة ممكن ترجع؟",
       "en": "Can it come back?"
@@ -2122,9 +2122,9 @@
      }
     }
    ],
-   "id": "6rdihcup",
+   "id": "gfg7au6h",
    "enabled": true,
-   "image": "n7gzisf5",
+   "image": "48jqzref",
    "video": ""
   },
   {
@@ -2165,7 +2165,7 @@
    ],
    "faqs": [
     {
-     "id": "820idnq4",
+     "id": "x9esnyr3",
      "q": {
       "ar": "يعنى إيه انسداد معوى بالانغلاف؟",
       "en": "What is intussusception?"
@@ -2177,7 +2177,7 @@
      "enabled": true
     },
     {
-     "id": "ixwy3194",
+     "id": "1wanz8rm",
      "q": {
       "ar": "إيه العلامات المعتادة؟",
       "en": "What are the usual signs?"
@@ -2189,7 +2189,7 @@
      "enabled": true
     },
     {
-     "id": "4iffr2ak",
+     "id": "kfm6rc37",
      "q": {
       "ar": "أعمل إيه لو شكيت؟",
       "en": "What should I do if I suspect it?"
@@ -2201,7 +2201,7 @@
      "enabled": true
     },
     {
-     "id": "cpu4fhvz",
+     "id": "3t3i3rkq",
      "q": {
       "ar": "التشخيص بيتم إزاى؟",
       "en": "How is it diagnosed?"
@@ -2213,7 +2213,7 @@
      "enabled": true
     },
     {
-     "id": "qbnfk4rh",
+     "id": "wbumx649",
      "q": {
       "ar": "هل لازم عملية؟",
       "en": "Is surgery always needed?"
@@ -2225,7 +2225,7 @@
      "enabled": true
     },
     {
-     "id": "ujeyovs2",
+     "id": "zwzm00cd",
      "q": {
       "ar": "هل ممكن يرجع تانى؟",
       "en": "Can it come back?"
@@ -2237,7 +2237,7 @@
      "enabled": true
     },
     {
-     "id": "27vk8s44",
+     "id": "upto5yb1",
      "q": {
       "ar": "الطفل بياكل إمتى بعد العلاج؟",
       "en": "When can my child eat after treatment?"
@@ -2307,9 +2307,9 @@
      }
     }
    ],
-   "id": "7abuuqxu",
+   "id": "cy33f49p",
    "enabled": true,
-   "image": "vt85d94d",
+   "image": "knsdncoj",
    "video": ""
   },
   {
@@ -2350,7 +2350,7 @@
    ],
    "faqs": [
     {
-     "id": "hqc7o9wx",
+     "id": "l0m2cnf7",
      "q": {
       "ar": "إيه أشهر أسباب الكتل فى رقبة الأطفال؟",
       "en": "What are the common causes of neck lumps in children?"
@@ -2362,7 +2362,7 @@
      "enabled": true
     },
     {
-     "id": "f9nm60zr",
+     "id": "0pvqo2j1",
      "q": {
       "ar": "إمتى الكتلة محتاجة كشف جراح؟",
       "en": "When does a lump need a surgeon's review?"
@@ -2374,7 +2374,7 @@
      "enabled": true
     },
     {
-     "id": "llb1bidd",
+     "id": "iosiuszr",
      "q": {
       "ar": "الكيس الدرقى اللسانى إيه؟",
       "en": "What is a thyroglossal cyst?"
@@ -2386,7 +2386,7 @@
      "enabled": true
     },
     {
-     "id": "clfuxwgf",
+     "id": "miab1mcv",
      "q": {
       "ar": "الفتحة الصغيرة فى جنب الرقبة إيه؟",
       "en": "What is a small opening on the side of the neck?"
@@ -2398,7 +2398,7 @@
      "enabled": true
     },
     {
-     "id": "b5q7q9bm",
+     "id": "uycp2psi",
      "q": {
       "ar": "التشوه الليمفاوى (الكيس الليمفاوى) إيه؟",
       "en": "What is a lymphatic malformation?"
@@ -2410,7 +2410,7 @@
      "enabled": true
     },
     {
-     "id": "5t3eae9s",
+     "id": "29klx5vy",
      "q": {
       "ar": "إيه الفحوصات اللى ممكن تتطلب؟",
       "en": "Which tests may be requested?"
@@ -2422,7 +2422,7 @@
      "enabled": true
     },
     {
-     "id": "7ew9e6yn",
+     "id": "oilbdx9o",
      "q": {
       "ar": "العملية بتتعمل إزاى؟",
       "en": "How is surgery done?"
@@ -2434,7 +2434,7 @@
      "enabled": true
     },
     {
-     "id": "h9a2f7yi",
+     "id": "eexqpqaf",
      "q": {
       "ar": "الرعاية بعد العملية؟",
       "en": "What about care after surgery?"
@@ -2504,9 +2504,9 @@
      }
     }
    ],
-   "id": "jn5w5jqp",
+   "id": "qtia155o",
    "enabled": true,
-   "image": "3oymq8l4",
+   "image": "v6v3zht3",
    "video": ""
   },
   {
@@ -2547,7 +2547,7 @@
    ],
    "faqs": [
     {
-     "id": "7bupgfjj",
+     "id": "f2502vud",
      "q": {
       "ar": "إيه الحالات اللى بتحتاج جراحة لحديثى الولادة؟",
       "en": "Which conditions need newborn surgery?"
@@ -2559,7 +2559,7 @@
      "enabled": true
     },
     {
-     "id": "sqq7yjp1",
+     "id": "iin38v0b",
      "q": {
       "ar": "إيه العلامات اللى محتاجة تتكشف فورًا عند المولود؟",
       "en": "Which signs in a newborn need urgent review?"
@@ -2571,7 +2571,7 @@
      "enabled": true
     },
     {
-     "id": "4170ewne",
+     "id": "tvvda1ad",
      "q": {
       "ar": "هل ممكن الحالة تتعرف قبل الولادة؟",
       "en": "Can the condition be known before birth?"
@@ -2583,7 +2583,7 @@
      "enabled": true
     },
     {
-     "id": "5h0wsfjc",
+     "id": "kpnc36tq",
      "q": {
       "ar": "المولود بيكون فين قبل وبعد العملية؟",
       "en": "Where does the baby stay before and after surgery?"
@@ -2595,7 +2595,7 @@
      "enabled": true
     },
     {
-     "id": "82rd7qir",
+     "id": "xnja9n5k",
      "q": {
       "ar": "هل التخدير آمن على المولود؟",
       "en": "Is anaesthesia safe for a newborn?"
@@ -2607,7 +2607,7 @@
      "enabled": true
     },
     {
-     "id": "2wriy28s",
+     "id": "oc91ek4i",
      "q": {
       "ar": "هل الأم تقدر ترضع بعد العملية؟",
       "en": "Can the mother breastfeed after surgery?"
@@ -2619,7 +2619,7 @@
      "enabled": true
     },
     {
-     "id": "5iuk2kc7",
+     "id": "2qqu03mv",
      "q": {
       "ar": "المتابعة بعد الخروج بتكون إزاى؟",
       "en": "What does follow-up after discharge look like?"
@@ -2689,9 +2689,9 @@
      }
     }
    ],
-   "id": "okhe1s8k",
+   "id": "2vj23r3j",
    "enabled": true,
-   "image": "hpsg1of1",
+   "image": "tkdyv8mt",
    "video": ""
   },
   {
@@ -2732,7 +2732,7 @@
    ],
    "faqs": [
     {
-     "id": "9bw1lqcs",
+     "id": "pm3141ky",
      "q": {
       "ar": "يعنى إيه عيوب فتحة الشرج الخلقية؟",
       "en": "What are anorectal malformations?"
@@ -2744,7 +2744,7 @@
      "enabled": true
     },
     {
-     "id": "rpr2ftfe",
+     "id": "pnmn1qwl",
      "q": {
       "ar": "بيتعرف إزاى؟",
       "en": "How is it found?"
@@ -2756,7 +2756,7 @@
      "enabled": true
     },
     {
-     "id": "5mrfipqf",
+     "id": "4lg7o3d3",
      "q": {
       "ar": "العلاج بيتم إزاى؟",
       "en": "How is it treated?"
@@ -2768,7 +2768,7 @@
      "enabled": true
     },
     {
-     "id": "azx1g9hc",
+     "id": "g0txjurd",
      "q": {
       "ar": "هل الكولوستومى دايمة؟",
       "en": "Is the colostomy permanent?"
@@ -2780,7 +2780,7 @@
      "enabled": true
     },
     {
-     "id": "m6jducbn",
+     "id": "1ch14gj1",
      "q": {
       "ar": "إيه هى التوسيعات بعد العملية؟",
       "en": "What are dilatations after surgery?"
@@ -2792,7 +2792,7 @@
      "enabled": true
     },
     {
-     "id": "ezwhc2c9",
+     "id": "u1g2beav",
      "q": {
       "ar": "هل الطفل هيتحكم فى البراز لما يكبر؟",
       "en": "Will my child have bowel control later?"
@@ -2804,7 +2804,7 @@
      "enabled": true
     },
     {
-     "id": "x8koos59",
+     "id": "qe0rr5if",
      "q": {
       "ar": "هل محتاج فحوصات تانية؟",
       "en": "Are other tests needed?"
@@ -2874,9 +2874,9 @@
      }
     }
    ],
-   "id": "hapui20p",
+   "id": "rqm9elm8",
    "enabled": true,
-   "image": "3wzrbnwy",
+   "image": "cryc1pco",
    "video": ""
   },
   {
@@ -2917,7 +2917,7 @@
    ],
    "faqs": [
     {
-     "id": "znv6i5mv",
+     "id": "sxy0xy45",
      "q": {
       "ar": "يعنى إيه مرض هيرشسبرونج؟",
       "en": "What is Hirschsprung disease?"
@@ -2929,7 +2929,7 @@
      "enabled": true
     },
     {
-     "id": "ps3uxe0p",
+     "id": "qq8c85yl",
      "q": {
       "ar": "إيه العلامات؟",
       "en": "What are the signs?"
@@ -2941,7 +2941,7 @@
      "enabled": true
     },
     {
-     "id": "v360u54o",
+     "id": "sjkqs5j1",
      "q": {
       "ar": "التشخيص بيتم إزاى؟",
       "en": "How is it diagnosed?"
@@ -2953,7 +2953,7 @@
      "enabled": true
     },
     {
-     "id": "2v4hu7g4",
+     "id": "cdkkjf5f",
      "q": {
       "ar": "هل الملينات بتعالجه؟",
       "en": "Do laxatives treat it?"
@@ -2965,7 +2965,7 @@
      "enabled": true
     },
     {
-     "id": "v7dthxq1",
+     "id": "wdmia1cc",
      "q": {
       "ar": "العملية بتتعمل إزاى؟",
       "en": "How is the operation done?"
@@ -2977,7 +2977,7 @@
      "enabled": true
     },
     {
-     "id": "278gkp05",
+     "id": "oplevwju",
      "q": {
       "ar": "إيه اللى محتاج تاخد بالك منه بعد العملية؟",
       "en": "What should I watch for after surgery?"
@@ -2989,7 +2989,7 @@
      "enabled": true
     },
     {
-     "id": "tsbwno5x",
+     "id": "o8vwwhs1",
      "q": {
       "ar": "المتابعة طويلة؟",
       "en": "Is follow-up long-term?"
@@ -3059,9 +3059,9 @@
      }
     }
    ],
-   "id": "5bxk2vsb",
+   "id": "yf6poay0",
    "enabled": true,
-   "image": "nqwj63bc",
+   "image": "1yd0k36h",
    "video": ""
   },
   {
@@ -3102,7 +3102,7 @@
    ],
    "faqs": [
     {
-     "id": "il7pbt8y",
+     "id": "jrccwocw",
      "q": {
       "ar": "يعنى إيه جراحة بالمنظار؟",
       "en": "What is laparoscopic surgery?"
@@ -3114,7 +3114,7 @@
      "enabled": true
     },
     {
-     "id": "m9oilun8",
+     "id": "p8lcfa71",
      "q": {
       "ar": "إيه العمليات اللى ممكن تتعمل بالمنظار للأطفال؟",
       "en": "Which operations can be done laparoscopically in children?"
@@ -3126,7 +3126,7 @@
      "enabled": true
     },
     {
-     "id": "xnzbdmit",
+     "id": "d7cxitf0",
      "q": {
       "ar": "إيه مميزات المنظار؟",
       "en": "What are the advantages?"
@@ -3138,7 +3138,7 @@
      "enabled": true
     },
     {
-     "id": "b8vyhggf",
+     "id": "d9xq5h4l",
      "q": {
       "ar": "هل ممكن العملية تتحول لجراحة مفتوحة؟",
       "en": "Can it be converted to open surgery?"
@@ -3150,7 +3150,7 @@
      "enabled": true
     },
     {
-     "id": "a1s37eiw",
+     "id": "znt2ryl1",
      "q": {
       "ar": "وجع الكتف بعد المنظار ده طبيعى؟",
       "en": "Is shoulder pain after laparoscopy normal?"
@@ -3162,7 +3162,7 @@
      "enabled": true
     },
     {
-     "id": "h6lzqb2k",
+     "id": "rf9rsqtt",
      "q": {
       "ar": "العناية بالفتحات الصغيرة إزاى؟",
       "en": "How do I care for the small wounds?"
@@ -3174,7 +3174,7 @@
      "enabled": true
     },
     {
-     "id": "57mshjz5",
+     "id": "fqrtxjrx",
      "q": {
       "ar": "هل المنظار مناسب لحديثى الولادة؟",
       "en": "Is laparoscopy suitable for newborns?"
@@ -3244,9 +3244,9 @@
      }
     }
    ],
-   "id": "t7ny9iu8",
+   "id": "ph93imes",
    "enabled": true,
-   "image": "25h0e2lf",
+   "image": "rmmnlchf",
    "video": ""
   }
  ],
@@ -3294,7 +3294,7 @@
  ],
  "faqs": [
   {
-   "id": "a3ypmwib",
+   "id": "ff9g6zgh",
    "q": {
     "ar": "إزاى أحجز كشف؟",
     "en": "How do I book a consultation?"
@@ -3307,7 +3307,7 @@
    "category": "booking"
   },
   {
-   "id": "f9pmjgnv",
+   "id": "6o9ctvpc",
    "q": {
     "ar": "ليه الأسعار مش مكتوبة على الموقع؟",
     "en": "Why aren't prices listed on the site?"
@@ -3320,7 +3320,7 @@
    "category": "cost"
   },
   {
-   "id": "c3wa9dw9",
+   "id": "5zlzn96g",
    "q": {
     "ar": "إيه الفرق بين فرع التجمع وفرع الجيزة؟",
     "en": "What is the difference between the branches?"
@@ -3333,7 +3333,7 @@
    "category": "visit"
   },
   {
-   "id": "a4aztaey",
+   "id": "u3ad19kk",
    "q": {
     "ar": "بتستقبلوا حالات من محافظات تانية أو من بره مصر؟",
     "en": "Do you see families from other governorates or abroad?"
@@ -3346,7 +3346,7 @@
    "category": "travel"
   },
   {
-   "id": "28cnobup",
+   "id": "a9acxwnm",
    "q": {
     "ar": "هل الدكتور بنفسه اللى بيعمل الكشف والعملية؟",
     "en": "Does the doctor personally do the consultation and surgery?"
@@ -3359,7 +3359,7 @@
    "category": "doctor"
   },
   {
-   "id": "pnifblg1",
+   "id": "3vpbihfn",
    "q": {
     "ar": "ممكن أغيّر أو ألغى الميعاد؟",
     "en": "Can I change or cancel my appointment?"
@@ -3372,7 +3372,7 @@
    "category": "booking"
   },
   {
-   "id": "mho6r0ft",
+   "id": "zc67whim",
    "q": {
     "ar": "هل الكشف بميعاد محدد بالساعة؟",
     "en": "Is the consultation at a set time?"
@@ -3385,7 +3385,7 @@
    "category": "booking"
   },
   {
-   "id": "vwc3iihj",
+   "id": "y4wdxjqc",
    "q": {
     "ar": "فيه كشف أونلاين؟",
     "en": "Is there an online consultation?"
@@ -3398,7 +3398,7 @@
    "category": "booking"
   },
   {
-   "id": "wubbje9c",
+   "id": "uz5503lh",
    "q": {
     "ar": "أجهّز إيه قبل الكشف؟",
     "en": "What should I bring to the consultation?"
@@ -3411,7 +3411,7 @@
    "category": "visit"
   },
   {
-   "id": "irvvm6rh",
+   "id": "2h6wmgew",
    "q": {
     "ar": "الدكتور بيرد على الأسئلة بعد العملية؟",
     "en": "Does the doctor answer questions after surgery?"
@@ -3437,42 +3437,42 @@
    "platform": "youtube",
    "label": "YouTube",
    "url": "https://www.youtube.com/channel/UCmHqUf0vI7lohE_7NbLd3DA",
-   "id": "60sih4cy",
+   "id": "dhpphv7p",
    "enabled": true
   },
   {
    "platform": "facebook",
    "label": "Facebook",
    "url": "https://www.facebook.com/share/1JH4BYJ7x3/",
-   "id": "7jhqyx9x",
+   "id": "rt8bfqay",
    "enabled": true
   },
   {
    "platform": "instagram",
    "label": "Instagram",
    "url": "https://www.instagram.com/dr_khaled_salah_kids_surgeon/",
-   "id": "mub9cfzc",
+   "id": "xexugr0v",
    "enabled": true
   },
   {
    "platform": "tiktok",
    "label": "TikTok",
    "url": "https://www.tiktok.com/@khaledsalahahmad",
-   "id": "qcqk8ckl",
+   "id": "y0g0diqt",
    "enabled": true
   },
   {
    "platform": "linkedin",
    "label": "LinkedIn",
    "url": "https://www.linkedin.com/in/dr-khaled-salah",
-   "id": "vyfg7krv",
+   "id": "st170uwi",
    "enabled": true
   },
   {
    "platform": "google",
    "label": "Google",
    "url": "https://share.google/2dPxibzUqo9AB4F7u",
-   "id": "vykoz2et",
+   "id": "7zxgvnz3",
    "enabled": true
   }
  ],
@@ -4466,7 +4466,7 @@
     "ar": "أى تحاليل أو أشعة أو تقارير قديمة\nشهادة الميلاد أو أى إثبات لسن الطفل\nقائمة بالأدوية اللى الطفل بياخدها لو فيه\nأسئلتك مكتوبة عشان منسيبش حاجة\nلعبة أو حاجة بيحبها تطمّنه وقت الانتظار",
     "en": "Any previous tests, scans or reports\nThe birth certificate or proof of the child's age\nA list of any medicines the child takes\nYour questions written down, so nothing is missed\nA favourite toy to keep them calm while waiting"
    },
-   "id": "p8xh5de9",
+   "id": "3rq16dgb",
    "enabled": true
   },
   {
@@ -4478,7 +4478,7 @@
     "ar": "الدكتور هيكتبلك مواعيد الصيام بالظبط فى ورقة الكشف، والمواعيد دى هى اللى تمشى عليها\nبشكل عام: الأكل والألبان الصناعية بتقف قبل العملية بكام ساعة\nالرضاعة الطبيعية ليها وقت أقصر من الأكل\nالمية والسوايل الشفافة بتقف قبل العملية بوقت قصير\nلو الطفل أكل أو شرب بالغلط، قول للفريق على طول، ده عشان سلامته",
     "en": "The doctor writes the exact fasting times on your consultation sheet; follow those times\nIn general, food and formula stop a few hours before surgery\nBreast milk has a shorter cut-off than food\nWater and clear fluids stop a short time before surgery\nIf the child eats or drinks by mistake, tell the team straight away, for their safety"
    },
-   "id": "be2n7tsv",
+   "id": "h8rbnetw",
    "enabled": true
   },
   {
@@ -4490,7 +4490,7 @@
     "ar": "تعالى قبل الميعاد بنص ساعة\nلبس الطفل هدوم واسعة ومريحة\nواحد من الأهل بيفضل مع الطفل لحد ما ينام بالبنج لو ده متاح\nالدكتور بيطمّنك بنفسه بعد ما العملية تخلص\nبتروّح بورقة مكتوبة فيها الرعاية فى البيت والأدوية وميعاد المتابعة",
     "en": "Arrive half an hour before your time\nDress the child in loose, comfortable clothes\nOne parent can stay with the child until they fall asleep, where possible\nThe doctor updates you personally once the operation is over\nYou go home with a written sheet: home care, medicines and the follow-up date"
    },
-   "id": "eeoj2ph2",
+   "id": "8p2z44v8",
    "enabled": true
   },
   {
@@ -4502,7 +4502,7 @@
     "ar": "اتبع ورقة الرعاية والأدوية زى ما هى مكتوبة\nرسالة متابعة من العيادة تانى يوم\nالخط مفتوح لأى سؤال، ابعت على واتساب الفرع",
     "en": "Follow the care sheet and medicines as written\nA follow-up message from the clinic the next day\nThe line is open for any question: message the branch on WhatsApp"
    },
-   "id": "zmcu7qsd",
+   "id": "k824s4xx",
    "enabled": true
   },
   {
@@ -4514,7 +4514,7 @@
     "ar": "فيه سخونية عالية مش بتنزل\nفيه نزيف أو تورم بيزيد\nالطفل مش قادر يشرب أو بيرجّع كتير\nأى حاجة مقلقاك، حتى لو صغيرة",
     "en": "There is a high fever that does not come down\nThere is bleeding or swelling that keeps increasing\nThe child cannot drink or keeps vomiting\nAnything worries you, however small"
    },
-   "id": "nvhhrw6m",
+   "id": "rbg8tqxg",
    "enabled": true
   }
  ],
@@ -4528,7 +4528,7 @@
     "ar": "تورم بسيط ونقط دم خفيفة على الحفاضة حاجة طبيعية\nالطفل ممكن يكون متضايق شوية أول يوم\nالمسكن فى مواعيده بيفرق معاه",
     "en": "Mild swelling and a few light spots of blood on the nappy are normal\nThe child may be a little unsettled on the first day\nGiving the pain relief on time makes a real difference"
    },
-   "id": "4z1wiydh",
+   "id": "z5zived0",
    "enabled": true
   },
   {
@@ -4540,7 +4540,7 @@
     "ar": "الحفاضة بتتلبس عادى\nالكريم أو المرهم اللى فى الروشتة بيتحط حوالين الجرح مع كل تغيير، عشان الجرح ما يلزقش\nغيّروا الحفاضة كتير",
     "en": "The nappy goes on as usual\nPut the cream or ointment from the prescription around the wound at every change, so it does not stick\nChange the nappy often"
    },
-   "id": "0d9ryq9e",
+   "id": "fylc5lqc",
    "enabled": true
   },
   {
@@ -4552,7 +4552,7 @@
     "ar": "الشاور مسموح من أول يوم\nمية دافية من غير صابون على مكان الجرح\nبعدها نشّفوا بالراحة بفوطة نضيفة",
     "en": "A shower is allowed from the first day\nWarm water, with no soap on the wound\nThen pat dry gently with a clean towel"
    },
-   "id": "a2y60gv6",
+   "id": "i1vey22q",
    "enabled": true
   },
   {
@@ -4564,7 +4564,7 @@
     "ar": "المسكن بياخده فى مواعيده زى ما هو مكتوب\nمضاد التورم والالتهاب بالجرعات اللى فى الروشتة بالظبط",
     "en": "Give the pain relief on time, exactly as written\nGive the anti-swelling medicine in the exact doses on the prescription"
    },
-   "id": "0o8y3gqf",
+   "id": "z19l8gr0",
    "enabled": true
   },
   {
@@ -4576,7 +4576,7 @@
     "ar": "من تانى يوم بتظهر طبقة صفرا أو بيضا رطبة حوالين رأس العضو\nدى جزء طبيعى من الالتئام، مش صديد\nما تحاولوش تشيلوها",
     "en": "From the second day a moist yellow or white layer appears around the tip\nThis is a normal part of healing, not pus\nDo not try to remove it"
    },
-   "id": "e4u70jsm",
+   "id": "d6e1np6m",
    "enabled": true
   },
   {
@@ -4588,7 +4588,7 @@
     "ar": "الجرح بيلم فى حوالى أسبوع\nالرجوع للحضانة أو المدرسة واللعب العادى بعد أسبوعين",
     "en": "The wound heals in about a week\nBack to nursery or school, and normal play, after two weeks"
    },
-   "id": "ugeadn1o",
+   "id": "unsn5c9j",
    "enabled": true
   },
   {
@@ -4600,7 +4600,7 @@
     "ar": "نزيف بيملا الحفاضة، أو مش بيقف بضغط خفيف 10 دقايق\nالطفل ما عملش حمام (بيبى) خلال 8 ساعات\nعياط كتير جدًا عن الطبيعى ومش بيرتاح بالمسكن\nتورم شديد بيمنع الكريم يوصل للجرح، أو لونه غامق\nسخونية عالية\nوفى أى حالة طوارئ برّه مواعيد العيادة، روحوا أقرب طوارئ على طول",
     "en": "Bleeding that soaks the nappy, or does not stop with 10 minutes of gentle pressure\nThe child has not passed urine within 8 hours\nCrying far more than usual that pain relief does not settle\nSevere swelling that stops the cream reaching the wound, or a dark colour\nA high fever\nIn any emergency outside clinic hours, go to the nearest emergency department straight away"
    },
-   "id": "yjqknxuj",
+   "id": "py5wjkat",
    "enabled": true
   }
  ],
@@ -4620,7 +4620,7 @@
     "ar": "## المطبخ\nأيادى الحلل لجوه، والشاى والقهوة بعيد عن الحافة.\nالمنظفات والكلور فى دولاب مقفول، وفى عبواتها الأصلية.\n\n## الأدوية\nفى مكان عالى ومقفول، ومتقولش للطفل إن الدوا بونبون.\n\n## البطاريات والمغناطيس\nغطا البطاريات مقفول بمسمار، والمغناطيس الصغير بعيد.\n\n## الشبابيك والبلكونات\nحماية للشبابيك، ومفيش كراسى جنب البلكونة.\n\n## الكهربا\nأغطية للفيش، وأسلاك الشواحن بعيد.\n\n## المية\nمتسيبش الطفل لوحده فى البانيو أبدًا، ولا جنب جردل مية.\n\n## الأكل\nالمكسرات والعنب الكامل والفشار خطر تحت 4 سنين.\n\nكل سنة وأطفالكم بخير وأمان، من دكتور خالد صلاح وفريق العيادة.",
     "en": "## The kitchen\nPan handles turned in, and tea and coffee away from the edge.\nCleaning products and bleach in a locked cupboard, in their original containers.\n\n## Medicines\nHigh up and locked, and never call medicine sweets.\n\n## Batteries and magnets\nBattery covers screwed shut, and small magnets out of reach.\n\n## Windows and balconies\nWindow guards, and no chairs next to the balcony.\n\n## Electricity\nSocket covers, and charger cables out of reach.\n\n## Water\nNever leave a child alone in the bath or near a bucket of water.\n\n## Food\nNuts, whole grapes and popcorn are dangerous under 4.\n\nWishing your children a safe and healthy new year, from Dr. Khaled Salah and the clinic team."
    },
-   "id": "7fn2w6hd",
+   "id": "bksmh9ce",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -4640,7 +4640,7 @@
     "ar": "## الأسباب\nقص الضافر مدور أو قصير جدًا.\nجزمة ضيقة.\nعرق كتير فى الرجل، خصوصًا مع الرياضة.\n\n## العلاج فى البيت\nنقع الرجل فى مية دافية مع ملح مرتين فى اليوم.\nجزمة واسعة أو صندل.\nمتقصش جنب الضافر.\n\n## محتاج كشف\nصديد أو احمرار بيزيد.\nلحمية زايدة جنب الضافر.\nبيرجع تانى بعد ما يخف.\n\n## العلاج فى العيادة\nأحيانًا إزالة جزء صغير من جنب الضافر تحت بنج موضعى، وفى الحالات المتكررة بنمنع الجزء ده يطلع تانى.\n\n## الوقاية\nقص الضافر مستقيم ومش قصير قوى، وجزمة مقاسها صح.",
     "en": "## Causes\nCutting the nail rounded or too short.\nTight shoes.\nSweaty feet, especially with sport.\n\n## Home care\nSoak the foot in warm salty water twice a day.\nWide shoes or sandals.\nDo not cut down the side of the nail.\n\n## Needs a check\nPus or spreading redness.\nExtra tissue growing beside the nail.\nIt keeps coming back.\n\n## Treatment in the clinic\nSometimes removing a narrow strip of the nail edge under local anesthetic, and in recurring cases stopping that strip from growing back.\n\n## Prevention\nCut nails straight across and not too short, and wear shoes of the right size."
    },
-   "id": "t7nip241",
+   "id": "193wwvu6",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -4660,7 +4660,7 @@
     "ar": "## إيه هو؟\nالشفرتين الصغيرتين بيلزقوا فى بعض بغشاء رقيق، غالبًا بين 3 شهور و6 سنين، بسبب قلة الهرمونات فى السن ده.\n\n## هل خطير؟\nغالبًا لأ، ومبيأثرش على المستقبل.\n\n## إمتى يحتاج علاج؟\nلو مفيش أعراض، ممكن نتابع بس، وكتير بيتفك لوحده.\nلو فيه صعوبة فى التبول أو التهابات، ممكن كريم لفترة قصيرة.\nنادرًا بنحتاج فك بسيط.\n\n## متعمليش\nمتحاوليش تفكيه بالعافية.\n\n## النظافة\nمية فاترة، وتنشيف لطيف من قدام لورا، وهدوم داخلية قطن.\n\nالكشف بيطمنك وبيحدد إذا كانت محتاجة علاج ولا متابعة.",
     "en": "## What is it?\nThe inner lips stick together with a thin membrane, usually between 3 months and 6 years, because hormone levels are low at that age.\n\n## Is it serious?\nUsually not, and it does not affect the future.\n\n## When does it need treatment?\nWithout symptoms, we can simply watch, and it often resolves.\nWith difficulty passing urine or infections, a cream for a short period may help.\nRarely, a simple separation is needed.\n\n## Do not\nDo not try to separate it by force.\n\n## Hygiene\nLukewarm water, gentle drying front to back, and cotton underwear.\n\nThe check reassures you and decides whether treatment or follow-up is needed."
    },
-   "id": "31y2wcss",
+   "id": "9z7avnaq",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -4680,7 +4680,7 @@
     "ar": "## لو بيكح بقوة\nسيبه يكح ومتدخلش صباعك فى بقه.\n\n## لو مش قادر يكح ولا يعيط ولا يتنفس\nاطلب الإسعاف، وابدأ فورًا:\n\n## الرضيع (أقل من سنة)\n5 خبطات بين لوحى الكتف ووشه لتحت على دراعك.\nبعدها 5 ضغطات على الصدر بصباعين فى نص الصدر.\nكرر لحد ما الجسم يطلع أو الإسعاف يوصل.\n\n## الطفل الأكبر\n5 خبطات على الضهر.\nبعدها 5 ضغطات على البطن من ورا (مناورة هيمليك).\n\n## الوقاية\nالفول السودانى والمكسرات والعنب الكامل والفشار خطر تحت 4 سنين.\nقطّع الأكل صغير، والطفل ياكل وهو قاعد.\nبعّد اللعب الصغيرة.\n\nلو فضل يكح أو صوته اتغير بعد الشردقة، اعمل كشف حتى لو بقى كويس.",
     "en": "## If coughing hard\nLet them cough, and do not put your finger in their mouth.\n\n## If unable to cough, cry or breathe\nCall an ambulance and start at once:\n\n## Babies (under one)\n5 back blows between the shoulder blades, face down along your arm.\nThen 5 chest thrusts with two fingers in the centre of the chest.\nRepeat until the object comes out or help arrives.\n\n## Older children\n5 back blows.\nThen 5 abdominal thrusts from behind (the Heimlich manoeuvre).\n\n## Prevention\nPeanuts, nuts, whole grapes and popcorn are dangerous under 4.\nCut food small, and let children eat sitting down.\nKeep small toys away.\n\nIf coughing continues or the voice changes after choking, get a check even if they seem fine."
    },
-   "id": "kojjkr9n",
+   "id": "buezbp89",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -4701,7 +4701,7 @@
     "ar": "## الخصيتين\nهل الخصيتين فى مكانهم؟ الخصية المعلقة محتاجة متابعة، ولو منزلتش بتتعالج قبل سنة ونص غالبًا.\n\n## فتحة البول\nمكانها طبيعى؟ ولو فيه إحليل تحتى متعملش طهارة قبل الكشف.\n\n## فتحة الشرج\nمكانها وحجمها طبيعى؟ والمولود نزل براز فى أول 48 ساعة؟\n\n## الفتق\nانتفاخ فى السرة أو أعلى الفخذ.\n\n## اللسان\nلجام اللسان لو بيأثر على الرضاعة.\n\n## العمود الفقرى\nأى كلكيعة أو نُقرة أو شعر فى أسفل الضهر.\n\nلو حد من الأطباء لاحظ حاجة من دول، احجز كشف جراحة أطفال من غير قلق. أغلبها بسيط والمهم التوقيت الصح.",
     "en": "## The testicles\nAre both in place? An undescended testis needs follow-up, and if it does not come down it is usually treated before 18 months.\n\n## The urine opening\nIs it in the normal place? If there is hypospadias, do not circumcise before the check.\n\n## The anus\nIs it in the normal place and of normal size? Did the baby pass stool in the first 48 hours?\n\n## Hernias\nA swelling at the belly button or the top of the thigh.\n\n## The tongue\nA tongue-tie if it affects feeding.\n\n## The spine\nAny lump, dimple or tuft of hair low on the back.\n\nIf a doctor notices any of these, book a pediatric surgery consultation calmly. Most are simple, and what matters is the right timing."
    },
-   "id": "gsbbqdsg",
+   "id": "y4ww42we",
    "image": null,
    "enabled": true
   },
@@ -4720,7 +4720,7 @@
     "ar": "## إيه هو الشرخ؟\nجرح صغير فى فتحة الشرج بسبب براز ناشف وكبير.\n\n## العلامات\nخط دم أحمر فاتح على البراز أو المناديل.\nوجع وعياط وقت الحمام.\nالطفل بيمسك نفسه عشان خايف، فالإمساك بيزيد.\n\n## العلاج\nعلاج الإمساك أهم حاجة: مية وخضار وفاكهة، وملين يصفه الدكتور.\nقعدة فى مية دافية.\nكريم موضعى أحيانًا.\nأغلب الحالات بتتحسن فى أسابيع.\n\n## محتاج كشف سريع\nدم كتير أو غامق، أو دم مع مخاط وسخونية.\nدم من غير إمساك.\nدم مع ألم بطن شديد أو ترجيع.\nالرضيع الصغير جدًا.",
     "en": "## What is a fissure?\nA small tear at the anus caused by a large, hard stool.\n\n## Signs\nA bright red streak on the stool or tissue.\nPain and crying on the toilet.\nThe child holds back out of fear, so constipation gets worse.\n\n## Treatment\nTreating constipation is the key: water, vegetables, fruit, and a laxative prescribed by the doctor.\nWarm water baths.\nSometimes a cream.\nMost cases improve within weeks.\n\n## Needs a prompt check\nA lot of blood, or dark blood, or blood with mucus and fever.\nBlood without constipation.\nBlood with severe tummy pain or vomiting.\nA very young baby."
    },
-   "id": "2ogxlu83",
+   "id": "ugjcjdu6",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -4741,7 +4741,7 @@
     "ar": "## ليه أكتر؟\nالقناة اللى بتنزل منها الخصية أو اللى بتقفل قبل الولادة بتكون لسه مفتوحة عند المولود قبل ميعاده.\n\n## الخطر\nالأمعاء ممكن تتحشر فى الفتق، والخطر ده أعلى عند الرضع الصغيرين.\n\n## التوقيت\nكتير من الحالات بتتعمل قبل الخروج من الحضانة أو بعده بفترة قصيرة، حسب وزن الطفل وتنفسه. القرار مع طبيب الحضانة والتخدير.\n\n## بعد العملية\nالمبتسرين أحيانًا بيحتاجوا ملاحظة ليلة لمتابعة التنفس بعد التخدير.\n\n## اعرفى العلامات\nانتفاخ صلب مش بيرجع، عياط مستمر، ترجيع، أو رفض الرضاعة: طوارئ.",
     "en": "## Why more often?\nThe channel the testicle descends through, which normally closes before birth, is often still open in a baby born early.\n\n## The risk\nBowel can get stuck in the hernia, and this risk is higher in young babies.\n\n## Timing\nMany are repaired before leaving the neonatal unit or soon after, depending on weight and breathing. The decision is made with the neonatologist and anesthetist.\n\n## After the operation\nPremature babies sometimes need an overnight stay to watch their breathing after anesthesia.\n\n## Know the signs\nA hard swelling that does not go back, constant crying, vomiting or refusing feeds: an emergency."
    },
-   "id": "5y0taxwa",
+   "id": "y7w0ggqh",
    "image": null,
    "enabled": true
   },
@@ -4760,7 +4760,7 @@
     "ar": "## الكيس الجلدانى\nكلكيعة صغيرة ناعمة غالبًا جنب طرف الحاجب أو على الراس، موجودة من الولادة أو بتظهر بدرى. بتكبر ببطء.\n\n## ليه بنشيله؟\nممكن يكبر أو يلتهب أو يفتح. وإزالته وهو صغير أسهل.\n\n## أنواع تانية\nالغدد الليمفاوية.\nالأكياس الدهنية.\nالأوعية الدموية الحميدة (الوحمات الحمرا)، وأغلبها بيصغر لوحده.\n\n## محتاج كشف\nأى كلكيعة فى نص الوش أو على العمود الفقرى أو فوق الأنف، لأنها أحيانًا بتكون متوصلة بحاجة جوه وتحتاج أشعة قبل أى تدخل.\nكلكيعة بتكبر بسرعة أو صلبة.\n\nالكشف غالبًا بالعين وأشعة تلفزيونية بسيطة.",
     "en": "## Dermoid cyst\nA small, smooth lump, often at the outer end of the eyebrow or on the scalp, present from birth or appearing early. It grows slowly.\n\n## Why remove it?\nIt can grow, get infected or open. Removing it while small is easier.\n\n## Other types\nLymph nodes.\nSebaceous cysts.\nBenign blood-vessel marks (strawberry marks), most of which shrink on their own.\n\n## Needs a check\nAny lump in the midline of the face, on the spine or over the nose, because these sometimes connect to something deeper and need imaging before any procedure.\nA lump that grows fast or is hard.\n\nThe check is usually a look and a simple ultrasound."
    },
-   "id": "lslr7fdq",
+   "id": "xd8xgboq",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -4780,7 +4780,7 @@
     "ar": "## العمليات البسيطة\nالطفل السليم فى عملية بسيطة كتير مش بيحتاج غير تحاليل قليلة أو مفيش خالص، حسب تقييم الدكتور والتخدير.\n\n## تحاليل ممكن تتطلب\nصورة دم: للأنيميا.\nسيولة الدم: لو فيه تاريخ نزيف فى العيلة أو عملية معينة.\nوظايف كلى أو أملاح: فى بعض الحالات.\n\n## مهم تقول للدكتور\nلو حد فى العيلة عنده سيولة أو نزيف كتير بعد خلع سنة أو عمليات.\nأى مشاكل مع البنج قبل كده عند الطفل أو العيلة.\nأى أمراض مزمنة أو أدوية.\n\n## نصيحة\nهات التحاليل القديمة معاك، وممكن تغنى عن تكرارها. ولو الطفل خايف من السن، قوله الحقيقة ببساطة وطمنه.",
     "en": "## Simple operations\nA healthy child having a simple operation often needs few or no tests, depending on the doctor's and anesthetist's assessment.\n\n## Tests that may be requested\nBlood count: for anaemia.\nClotting: if there is a family history of bleeding or for certain operations.\nKidney function or salts: in some cases.\n\n## Important to tell the doctor\nIf anyone in the family bleeds easily or a lot after tooth extraction or surgery.\nAny previous problems with anesthesia in the child or family.\nAny chronic illness or medicines.\n\n## A tip\nBring previous results with you; they may make repeating tests unnecessary. If your child fears the needle, tell them the truth simply and reassure them."
    },
-   "id": "o3mfg8hg",
+   "id": "rkepsw1h",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -4801,7 +4801,7 @@
     "ar": "## إزاى بيبان؟\nانتفاخ فى منطقة أعلى الفخذ أو الشفرة، بيظهر مع العياط أو الكحة ويختفى وقت الراحة.\n\n## ليه مهم؟\nعند البنات أحيانًا المبيض بيكون جوه الفتق، ولو اتحشر ممكن يتأثر الدم الواصل له.\n\n## علامات طوارئ\nالانتفاخ بقى صلب ومش بيرجع.\nوجع أو عياط مستمر.\nترجيع.\nاحمرار.\n\n## العلاج\nعملية بسيطة غالبًا فى نفس اليوم، بفتحة صغيرة أو بالمنظار حسب الحالة.\n\nلو لاحظتى انتفاخ، صوّريه وهو ظاهر وتعالى بالصورة، لأنه ممكن يختفى وقت الكشف.",
     "en": "## How does it show?\nA swelling at the top of the thigh or the labia that appears with crying or coughing and goes at rest.\n\n## Why does it matter?\nIn girls the ovary is sometimes inside the hernia, and if it gets stuck its blood supply can be affected.\n\n## Emergency signs\nThe swelling is hard and does not go back.\nConstant pain or crying.\nVomiting.\nRedness.\n\n## Treatment\nA simple operation, usually a day case, through a small cut or by laparoscopy depending on the case.\n\nIf you see a swelling, photograph it while it shows and bring the photo, because it may disappear during the examination."
    },
-   "id": "m4k333vh",
+   "id": "umrnj9zl",
    "image": null,
    "enabled": true
   },
@@ -4820,7 +4820,7 @@
     "ar": "## أمثلة\nالفتق الإربى والسرى، الطهارة، الخصية المعلقة فى حالات كتير، والقيلة المائية.\n\n## اليوم بيمشى إزاى؟\nالوصول قبل الميعاد بنص ساعة.\nكشف التخدير والتأكد من الصيام.\nالعملية.\nفترة إفاقة وملاحظة لحد ما الطفل يفوق ويشرب ويبقى مستقر.\nالخروج بورقة الرعاية والأدوية.\n\n## شروط الخروج\nالطفل فايق، شرب من غير ترجيع، الوجع متحكم فيه، والأهل فاهمين التعليمات.\n\n## فى البيت\nراحة يومين تلاتة، ومسكن فى مواعيده. ابعت على واتساب الفرع لو عندك أى سؤال.\n\n## إمتى يفضل فى المستشفى؟\nالرضع الصغيرين جدًا أو المبتسرين، أو لو فيه سبب صحى تانى، الدكتور بيقرر ده قبلها.",
     "en": "## Examples\nInguinal and umbilical hernia, circumcision, many undescended testis operations, and hydrocele.\n\n## How the day goes\nArrive half an hour early.\nThe anesthesia check and confirming fasting.\nThe operation.\nRecovery and observation until the child is awake, drinking and stable.\nGoing home with the care sheet and medicines.\n\n## Before going home\nThe child is awake, has drunk without vomiting, pain is controlled, and the parents understand the instructions.\n\n## At home\nTwo or three days of rest, and painkillers on time. Message the branch on WhatsApp with any question.\n\n## When does the child stay in?\nVery young or premature babies, or another health reason; the doctor decides this beforehand."
    },
-   "id": "74ns66hp",
+   "id": "q6nmu7aw",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -4841,7 +4841,7 @@
     "ar": "## الطبيعى\nترجيع كميات صغيرة بعد الرضعة، والطفل مبسوط وبيزيد فى الوزن. ده بيتحسن غالبًا قبل سنة.\n\n## نصايح\nتكريع الطفل فى نص الرضعة وآخرها.\nخليه قاعد شوية بعد الرضعة.\nمتزوديش كمية الرضعة.\n\n## محتاج كشف سريع\nترجيع جامد بيطلع لبعيد بعد كل رضعة، خصوصًا من أسبوعين لشهرين، والطفل جعان على طول. ده ممكن يكون ضيق فى فتحة المعدة.\nترجيع أخضر: طوارئ فورًا.\nترجيع مع دم.\nقلة البول، أو نقص الوزن، أو خمول.\n\n## التشخيص\nكشف وأشعة تلفزيونية، وبتحدد إذا كان فيه سبب جراحى.",
     "en": "## What is normal\nSmall amounts after feeds in a happy baby who is gaining weight. It usually settles before one year.\n\n## Tips\nWind the baby halfway through and at the end of the feed.\nKeep them upright for a while after feeding.\nDo not increase the feed volume.\n\n## Needs a prompt check\nForceful vomiting that shoots out after every feed, especially from two weeks to two months, in a baby who is always hungry. This can be a narrowed stomach outlet.\nGreen vomit: an emergency, go at once.\nVomit with blood.\nFewer wet nappies, weight loss or listlessness.\n\n## Diagnosis\nAn examination and an ultrasound show whether there is a surgical cause."
    },
-   "id": "80arqe57",
+   "id": "260wc3k4",
    "image": null,
    "enabled": true
   },
@@ -4861,7 +4861,7 @@
     "ar": "## يعنى إيه؟\nحوض الكلية فى الجنين واسع شوية، والبول متجمع فيه أكتر من العادى.\n\n## أغلب الحالات بسيطة\nكتير منها بيتحسن فى الشهور الأولى من غير أى تدخل.\n\n## بعد الولادة\nأشعة تلفزيونية على الكلى بعد أول أسبوع من الولادة عادة، مش فى أول يوم.\nحسب النتيجة، أحيانًا نحتاج أشعة تانية أو مسح ذرى على الكلى.\nأحيانًا مضاد حيوى وقائى.\n\n## إمتى بنحتاج جراحة؟\nلو فيه ضيق واضح بيأثر على وظيفة الكلية أو بيزيد مع الوقت، أو التهابات متكررة.\n\n## هاتى معاكى\nكل أشعة الحمل وتقاريرها، دى بتساعد جدًا فى المقارنة.",
     "en": "## What does it mean?\nThe baby's kidney pelvis is a little wide, with more urine collecting than usual.\n\n## Most cases are mild\nMany improve in the first months without any intervention.\n\n## After birth\nA kidney ultrasound, usually after the first week rather than on day one.\nDepending on the result, sometimes a further scan or a kidney function scan.\nSometimes a preventive antibiotic.\n\n## When is surgery needed?\nIf there is a clear narrowing affecting kidney function or getting worse, or repeated infections.\n\n## Bring with you\nAll pregnancy scans and reports; they help a great deal with comparison."
    },
-   "id": "7dul1rdp",
+   "id": "jpleh97r",
    "image": null,
    "enabled": true
   },
@@ -4880,7 +4880,7 @@
     "ar": "## ليه مهم؟\nالتهاب البول مع سخونية عند الأطفال الصغيرين ممكن يوصل للكلى. ولو اتكرر، ممكن يأثر عليها.\n\n## الارتجاع البولى\nالبول بيرجع من المثانة للحالب والكلى بدل ما ينزل. ساعات بيكون خلقى وبيتحسن مع السن.\n\n## إمتى نفحص؟\nأول التهاب بول بسخونية عند طفل صغير.\nالتهابات متكررة.\nأشعة الحمل كانت بتقول إن فيه تضخم فى الكلى.\n\n## الفحوصات\nأشعة تلفزيونية على الكلى والمثانة، وأحيانًا أشعة بالصبغة على المثانة.\n\n## العلاج\nكتير من الحالات بتتابع بالمضاد الحيوى الوقائى. وفى حالات معينة بنحتاج تدخل بالمنظار أو جراحة.\n\n## فى البيت\nمية كفاية، علاج الإمساك، ومتأخرش دخول الحمام.",
     "en": "## Why does it matter?\nA urine infection with fever in young children can reach the kidneys, and if it repeats it can affect them.\n\n## Vesicoureteral reflux\nUrine flows back from the bladder up towards the kidneys. It is sometimes congenital and often improves with age.\n\n## When to investigate\nThe first urine infection with fever in a young child.\nRepeated infections.\nPregnancy scans showed a swollen kidney.\n\n## Tests\nAn ultrasound of the kidneys and bladder, and sometimes a contrast study of the bladder.\n\n## Treatment\nMany cases are followed with a preventive antibiotic. Some need an endoscopic procedure or surgery.\n\n## At home\nEnough water, treating constipation, and not holding urine for long."
    },
-   "id": "t0x8585h",
+   "id": "1cwm71t2",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -4900,7 +4900,7 @@
     "ar": "## السفر\nأغلب الأطفال يقدروا يسافروا بالعربية بعد أيام من العمليات البسيطة، لكن اسأل الدكتور حسب العملية والمسافة، وخلى رقم العيادة معاك.\n\n## البحر والبيسين\nغالبًا بعد ما الجرح يقفل تمامًا والغرز تختفى، وده بيكون من أسبوعين لـ 3 أسابيع فى أغلب العمليات البسيطة. الدكتور بيحدد الميعاد فى المتابعة.\n\n## الرمل والشمس\nالرمل بيلوث الجرح، فاحميه. والندبة الجديدة بتغمق مع الشمس، فغطيها أو حط واقى شمس بعد ما تقفل.\n\n## نصيحة\nلو العملية مخططة، اعملها بدرى فى الإجازة مش قبل السفر بيومين، عشان يبقى فيه وقت للمتابعة.",
     "en": "## Travel\nMost children can travel by car a few days after simple operations, but ask the doctor based on the operation and the distance, and keep the clinic's number with you.\n\n## Sea and pool\nUsually once the wound has fully closed and the stitches are gone, which is two to three weeks after most simple operations. The doctor sets the date at follow-up.\n\n## Sand and sun\nSand can contaminate the wound, so protect it. A new scar darkens in the sun, so cover it or use sunscreen once it has closed.\n\n## A tip\nIf the operation is planned, do it early in the holiday, not two days before you travel, so there is time for follow-up."
    },
-   "id": "3x7bz6h8",
+   "id": "a53ku4id",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -4921,7 +4921,7 @@
     "ar": "## طبيعى فى الأول\nعند أغلب الولاد الصغيرين الجلدة مش بترجع لورا بالكامل، وده طبيعى وبيتحسن مع الوقت.\n\n## متعملش\nمتحاولش ترجّع الجلدة بالعافية، ده ممكن يعمل جروح وتليف.\n\n## إمتى نكشف؟\nالتهابات متكررة واحمرار وصديد.\nانتفاخ الجلدة وقت التبول أو صعوبة فى التبول.\nالجلدة رجعت لورا واتحشرت ومش راجعة، ودى طوارئ.\nضيق بعد سن المدرسة مع أعراض.\n\n## العلاج\nأحيانًا كريم بيتحط لفترة بيحل المشكلة. وفى حالات معينة الطهارة أو عملية توسيع بتبقى الحل. القرار بعد الكشف.\n\n## النظافة\nمية فاترة وقت الحمام كفاية، ومن غير صابون قوى.",
     "en": "## Normal at first\nIn most young boys the foreskin does not pull back fully, which is normal and improves with time.\n\n## Do not\nDo not force the foreskin back; this can cause tears and scarring.\n\n## When to get it checked\nRepeated infections, redness and pus.\nBallooning of the foreskin when passing urine, or difficulty passing urine.\nThe foreskin pulled back and stuck, which is an emergency.\nTightness with symptoms after school age.\n\n## Treatment\nSometimes a cream used for a period solves it. In some cases circumcision or a widening procedure is the answer. The decision follows the examination.\n\n## Hygiene\nLukewarm water at bath time is enough, without harsh soap."
    },
-   "id": "iku94k8v",
+   "id": "fvmp090v",
    "image": null,
    "enabled": true
   },
@@ -4940,7 +4940,7 @@
     "ar": "## إيه هو؟\nالخصية بتلف حوالين الحبل اللى بيغذيها فالدم بيقف. أكتر سن عند المراهقين، لكن ممكن يحصل فى أى سن حتى المولود.\n\n## العلامات\nوجع شديد ومفاجئ فى الخصية أو أسفل البطن.\nتورم واحمرار.\nترجيع أحيانًا.\nالخصية أعلى من مكانها.\n\n## ليه السرعة؟\nكل ما الجراحة تبقى أسرع، فرصة إنقاذ الخصية أعلى، وأحسن فرصة فى أول 6 ساعات.\n\n## اعمل إيه؟\nروح الطوارئ فورًا، ومتستناش الصبح ولا تدى مسكن وتستنى.\n\n## كلم ابنك\nالولاد الكبار ممكن يتكسفوا يقولوا. قوله إن أى وجع هناك لازم يقوله على طول، وده مش حاجة تكسف.",
     "en": "## What is it?\nThe testicle twists around the cord that supplies it, so the blood flow stops. It is most common in teenagers but can happen at any age, even in newborns.\n\n## Signs\nSudden severe pain in the testicle or lower tummy.\nSwelling and redness.\nSometimes vomiting.\nThe testicle sits higher than usual.\n\n## Why the rush?\nThe sooner the operation, the better the chance of saving the testicle, with the best chance in the first 6 hours.\n\n## What to do\nGo to the emergency room straight away. Do not wait until morning or give a painkiller and wait.\n\n## Talk to your son\nOlder boys may be too embarrassed to say. Tell him that any pain there must be reported at once, and that it is nothing to be embarrassed about."
    },
-   "id": "czwj3mnp",
+   "id": "f73dyw8p",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -4961,7 +4961,7 @@
     "ar": "## إيه هو؟\nجزء من الأمعاء بيدخل جوه الجزء اللى بعده زى التلسكوب، فبيقفل الأمعاء. أكتر سن من 6 شهور لـ 3 سنين.\n\n## العلامات\nنوبات صريخ ووجع كل 15 لـ 20 دقيقة، الطفل بيشد رجليه على بطنه، وبين النوبات بيبقى عادى أو نعسان.\nترجيع، وممكن يبقى أخضر.\nبراز فيه دم ومخاط زى الجيلى، وده علامة متأخرة.\n\n## اعمل إيه؟\nروح الطوارئ فورًا. التشخيص بالأشعة التلفزيونية.\n\n## العلاج\nكتير من الحالات بتتفك بحقنة شرجية بالهوا أو المية تحت الأشعة. لو مفكتش أو الطفل تعبان، بتحتاج جراحة.\n\nكل ما التشخيص يبقى بدرى، العلاج بيبقى أبسط.",
     "en": "## What is it?\nPart of the bowel slides into the next part like a telescope and blocks it. It is most common between 6 months and 3 years.\n\n## Signs\nBouts of screaming and pain every 15 to 20 minutes, with the legs drawn up, and the child quiet or sleepy in between.\nVomiting, which may be green.\nStool with blood and mucus like jelly, which is a late sign.\n\n## What to do\nGo to the emergency room at once. It is diagnosed by ultrasound.\n\n## Treatment\nMany cases are undone with an air or fluid enema under imaging. If not, or if the child is unwell, surgery is needed.\n\nThe earlier the diagnosis, the simpler the treatment."
    },
-   "id": "v5rv4t2p",
+   "id": "2p3hxwx9",
    "image": null,
    "enabled": true
   },
@@ -4981,7 +4981,7 @@
     "ar": "## الأكتر انتشارًا\nالغدد الليمفاوية بتكبر مع البرد والتهاب الزور والأسنان، وبتصغر فى أسابيع.\n\n## أنواع خلقية\nكيس فى نص الرقبة بيتحرك مع البلع أو إخراج اللسان.\nفتحة صغيرة أو كيس على جنب الرقبة بيطلع منها إفرازات.\nهذه محتاجة تقييم جراح أطفال، وغالبًا علاجها جراحى عشان متلتهبش.\n\n## علامات محتاجة كشف قريب\nكلكيعة بتكبر بسرعة أو أكبر من 2 سم وبتفضل أكتر من 4 إلى 6 أسابيع.\nصلبة ومش بتتحرك.\nمعاها سخونية مستمرة، عرق بالليل، أو نقص وزن.\n\n## الكشف\nكشف وأشعة تلفزيونية غالبًا، وأحيانًا تحاليل.\n\nأغلب الحالات بسيطة، لكن الكشف بيطمنك ويحدد الخطوة الصح.",
     "en": "## The most common\nLymph nodes swell with colds, sore throats and teeth, and shrink over weeks.\n\n## Congenital types\nA cyst in the middle of the neck that moves when swallowing or sticking out the tongue.\nA small opening or cyst on the side of the neck that leaks fluid.\nThese need a pediatric surgeon's assessment, and are usually treated surgically so they do not get infected.\n\n## Signs that need a prompt check\nA lump growing fast, or larger than 2 cm and lasting more than 4 to 6 weeks.\nHard and fixed.\nWith persistent fever, night sweats or weight loss.\n\n## The check\nAn examination and usually an ultrasound, sometimes blood tests.\n\nMost cases are simple, but the check reassures you and decides the right next step."
    },
-   "id": "z38blf4p",
+   "id": "ji03q9az",
    "image": null,
    "enabled": true
   },
@@ -5000,7 +5000,7 @@
     "ar": "## أول حاجة\nبرّد الحرق بمية جارية عادية (مش تلج) لمدة 20 دقيقة.\nشيل الهدوم والحاجات الضيقة حوالين الحرق لو مش لازقة فى الجلد.\nغطى الحرق بقماشة نضيفة أو بلاستيك الطعام.\n\n## متعملش\nمتحطش معجون أسنان، زبدة، بن، أو تلج.\nمتفقعش الفقاقيع.\n\n## روح الطوارئ لو\nالحرق أكبر من كف إيد الطفل.\nفى الوش، الإيدين، الرجلين، أو المنطقة الحساسة.\nالجلد أبيض أو غامق أو مش بيحس.\nحرق كهربا أو كيماويات.\nالطفل صغير جدًا أو تعبان.\n\n## الوقاية\nخلى أيادى الحلل لجوه، والشاى والقهوة بعيد عن حافة الترابيزة، وجرب مية البانيو قبل الطفل. المطبخ فى مواسم العزومات بيبقى أخطر مكان.",
     "en": "## First\nCool the burn under ordinary running water (not ice) for 20 minutes.\nRemove clothing and anything tight around the burn unless it is stuck to the skin.\nCover the burn with a clean cloth or cling film.\n\n## Do not\nDo not apply toothpaste, butter, coffee grounds or ice.\nDo not pop blisters.\n\n## Go to the emergency room if\nThe burn is bigger than the child's palm.\nIt is on the face, hands, feet or genitals.\nThe skin is white, dark or numb.\nIt is an electrical or chemical burn.\nThe child is very young or unwell.\n\n## Prevention\nTurn pan handles inwards, keep tea and coffee away from table edges, and test bath water before the child gets in. The kitchen is the most dangerous place during family gatherings."
    },
-   "id": "oj7jbj4d",
+   "id": "cq0b1c61",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -5021,7 +5021,7 @@
     "ar": "## 1. هل ابنى محتاج كشف الأول؟\nأيوه. الكشف بيتأكد إن مفيش حاجة زى الإحليل التحتى أو فتق أو خصية معلقة تغير الخطة.\n\n## 2. إيه السن المناسب؟\nبيتحدد فى الكشف حسب وزن الطفل وصحته.\n\n## 3. نوع التخدير إيه؟\nبيختلف حسب السن والطريقة، وطبيب التخدير بيشرح ده.\n\n## 4. مين هيعملها وفين؟\nفى مكان مجهز وتحت إشراف جراح أطفال وطبيب تخدير.\n\n## 5. إيه الرعاية فى البيت؟\nهتاخد ورقة مكتوبة فيها الغيار والأدوية والعلامات اللى تكلمنا عندها، وميعاد المتابعة.\n\nموسم الأعياد بيبقى زحمة، فاحجز الكشف بدرى. ومتقبلش وعود بنتيجة مضمونة من أى حد، أى عملية ليها احتمالات والدكتور بيشرحها بصراحة.",
     "en": "## 1. Does my son need an examination first?\nYes. It checks that nothing such as hypospadias, a hernia or an undescended testis changes the plan.\n\n## 2. What is the right age?\nIt is decided at the consultation based on the child's weight and health.\n\n## 3. What type of anesthesia?\nIt depends on the age and the method, and the anesthetist explains it.\n\n## 4. Who will do it, and where?\nIn an equipped setting, under a pediatric surgeon and an anesthetist.\n\n## 5. What is the home care?\nYou get a written sheet with dressing, medicines, the signs to call us about, and the follow-up date.\n\nThe holiday season is busy, so book the consultation early. Do not accept promises of guaranteed results from anyone; every operation has risks, and the doctor explains them honestly."
    },
-   "id": "73q7hffp",
+   "id": "vkhg9q1y",
    "image": null,
    "enabled": true
   },
@@ -5040,7 +5040,7 @@
     "ar": "## العمليات المخططة\nزى الطهارة، الفتق غير المحشور، الخصية المعلقة. كتير من الأسر بتحب تخلّصها قبل رمضان أو بعد العيد. ده ممكن غالبًا، والدكتور بيقولك هل التأجيل كام أسبوع مناسب لحالة الطفل.\n\n## العمليات اللى مبتستناش\nالفتق المحشور، الزايدة، الالتواء، أى وجع شديد أو ترجيع مستمر. دى طوارئ فى أى وقت.\n\n## لو العملية فى رمضان\nالطفل نفسه مش صايم، ومواعيد الصيام قبل التخدير بتتكتب بالظبط.\nحد من الأهل يكون فاضى يومين بعد العملية للمتابعة فى البيت.\nاسأل عن مواعيد العيادة المختلفة فى رمضان.\n\n## نصيحة\nاحجز الكشف بدرى عشان يبقى فيه وقت للتحاليل واختيار الميعاد المناسب.",
     "en": "## Planned operations\nSuch as circumcision, a hernia that is not stuck, or an undescended testis. Many families like to finish before Ramadan or after Eid. This is often possible, and the doctor tells you whether a delay of a few weeks suits the child's condition.\n\n## Operations that cannot wait\nA stuck hernia, appendicitis, torsion, any severe pain or persistent vomiting. These are emergencies at any time.\n\n## If the operation falls in Ramadan\nThe child is not fasting, and the fasting times before anesthesia are written exactly.\nOne parent should be free for two days afterwards to look after the child at home.\nAsk about the clinic's Ramadan hours.\n\n## A tip\nBook the consultation early so there is time for tests and choosing a suitable date."
    },
-   "id": "uj7asgfo",
+   "id": "9ao8zui5",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -5061,7 +5061,7 @@
     "ar": "## الإمساك العادى\nمنتشر جدًا، خصوصًا وقت الفطام أو دخول الحمام لوحده أو المدرسة. بيتحسن بالمية والخضار والفاكهة ومواعيد ثابتة للحمام.\n\n## علامات تخلينا نفحص أكتر\nالمولود منزلش البراز فى أول 48 ساعة من الولادة.\nبطن منفوخة جامد مع ترجيع.\nإمساك من أول أيام العمر ومش بيتحسن بالعلاج.\nضعف فى الوزن والنمو.\n\n## ليه؟\nالعلامات دى ممكن تكون بسبب مرض هيرشسبرونج، وهو غياب خلايا عصبية فى جزء من الأمعاء، أو مشاكل خلقية فى فتحة الشرج.\n\n## التشخيص\nكشف، أشعة بالصبغة، وأحيانًا عينة من الأمعاء.\n\nمتديش ملينات أو حقن شرجية كتير من غير استشارة. الكشف بدرى بيوفر على الطفل كتير.",
     "en": "## Ordinary constipation\nVery common, especially during weaning, toilet training or starting school. It improves with water, vegetables, fruit and regular toilet times.\n\n## Signs that need more checks\nThe newborn did not pass stool in the first 48 hours after birth.\nA very swollen tummy with vomiting.\nConstipation from the first days of life that does not improve with treatment.\nPoor weight gain and growth.\n\n## Why?\nThese signs can come from Hirschsprung disease, where part of the bowel lacks nerve cells, or from congenital problems of the anus.\n\n## Diagnosis\nAn examination, a contrast X-ray, and sometimes a small bowel sample.\n\nDo not give laxatives or enemas often without advice. An early check spares the child a lot."
    },
-   "id": "0owl6wd2",
+   "id": "tpfhi6hf",
    "image": null,
    "enabled": true
   },
@@ -5081,7 +5081,7 @@
     "ar": "## يعنى إيه إحليل تحتى؟\nفتحة مجرى البول بتكون على الجزء التحتانى من العضو بدل طرفه. وأحيانًا بيكون فيه انحناء أو جلدة غير مكتملة.\n\n## أهم نصيحة\nمتعملش طهارة قبل ما الطفل يتكشف عليه، لأن الجلدة دى ممكن نحتاجها فى التصليح.\n\n## إمتى القرار؟\nالكشف بيحدد مكان الفتحة ودرجة الانحناء. السن المناسب للتصليح بيتحدد فى الكشف حسب حالة الطفل ووزنه.\n\n## العملية\nبتتعمل تحت تخدير كلى، والدكتور بيشرحلك الخطوات ومدة القسطرة البولية بعدها والرعاية فى البيت.\n\n## المتابعة\nمهمة بعد العملية، عشان نطمن على مجرى البول والشكل مع نمو الطفل.\n\nكل حالة ليها تفاصيلها، والكلام ده عام. اسأل الدكتور عن حالة ابنك.",
     "en": "## What is hypospadias?\nThe urine opening is on the underside of the penis instead of at the tip. Sometimes there is a bend or an incomplete foreskin.\n\n## The most important advice\nDo not circumcise before the child is examined, because the foreskin may be needed for the repair.\n\n## When to decide\nThe examination shows where the opening is and how much bend there is. The right age for repair is decided at the consultation, based on the child's condition and weight.\n\n## The operation\nIt is done under general anesthesia, and the doctor explains the steps, how long the urinary catheter stays afterwards and home care.\n\n## Follow-up\nIt matters after the operation, to check the urine stream and appearance as the child grows.\n\nEvery case has its own details, and this is general information. Ask the doctor about your son."
    },
-   "id": "w0d0adb3",
+   "id": "05jd09oe",
    "image": null,
    "enabled": true
   },
@@ -5100,7 +5100,7 @@
     "ar": "## ليه البطارية مختلفة؟\nبطارية الريموت أو الساعة الصغيرة لو وقفت فى المريء ممكن تعمل حرق فى ساعتين. وأحيانًا الطفل ميبانش عليه حاجة فى الأول.\n\n## والمغناطيس؟\nقطعتين مغناطيس أو أكتر ممكن يشدوا بعض من خلال جدار الأمعاء ويعملوا ثقب.\n\n## اعمل إيه؟\nروح الطوارئ فورًا لو شكيت إن الطفل بلع بطارية أو أكتر من مغناطيس، حتى لو كويس.\nمتحاولش ترجّعه.\nخد معاك نفس نوع البطارية لو موجود.\n\n## علامات تقلق\nكحة أو ريالة كتير، صعوبة بلع، ترجيع، وجع فى الصدر أو البطن، رفض الأكل.\n\n## الوقاية\nاقفل غطا البطاريات فى اللعب والريموت بمسمار، وشيل ألعاب المغناطيس الصغيرة بعيد عن الأطفال الصغيرين.",
     "en": "## Why are batteries different?\nA small remote or watch battery stuck in the gullet can cause a burn within two hours. Sometimes the child seems fine at first.\n\n## And magnets?\nTwo or more magnets can attract each other through the bowel wall and cause a hole.\n\n## What to do\nGo to the emergency room at once if you suspect your child swallowed a battery or more than one magnet, even if they seem well.\nDo not try to make them vomit.\nTake the same type of battery with you if you have one.\n\n## Worrying signs\nCoughing or drooling, difficulty swallowing, vomiting, chest or tummy pain, refusing food.\n\n## Prevention\nScrew the battery covers on toys and remotes, and keep small magnetic toys away from young children."
    },
-   "id": "5gev1x90",
+   "id": "ft14an6g",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -5120,7 +5120,7 @@
     "ar": "## ليه البرد مهم قبل التخدير؟\nالبرد بيخلى مجرى الهوا أكثر حساسية، وده ممكن يزود الكحة أو ضيق النفس وقت التخدير وبعده.\n\n## غالبًا ممكن نكمل\nرشح خفيف من غير سخونية، والطفل نشيط وبياكل كويس.\n\n## غالبًا بنأجل\nسخونية، كحة بلغم، صفير فى الصدر، أو الطفل تعبان ومش بياكل. التأجيل غالبًا من أسبوعين لأربعة.\n\n## إيه المطلوب منك؟\nكلم العيادة قبل الميعاد بيوم أو اتنين لو الطفل تعب، ومتستناش لحد يوم العملية. فريق التخدير هو اللى بياخد القرار بعد ما يكشف على الطفل.\n\nالعمليات العاجلة زى الزايدة أو الفتق المحشور مبتتأجلش، والفريق بيتعامل معاها بالاحتياطات المناسبة.",
     "en": "## Why does a cold matter before anesthesia?\nA cold makes the airway more sensitive, which can increase coughing or breathing difficulty during and after anesthesia.\n\n## Usually we can go ahead\nA mild runny nose without fever, and a child who is active and eating well.\n\n## Usually we postpone\nFever, a chesty cough, wheezing, or a child who is unwell and not eating. The delay is usually two to four weeks.\n\n## What we need from you\nCall the clinic a day or two before the date if your child gets ill; do not wait until the day of surgery. The anesthesia team makes the decision after examining the child.\n\nUrgent operations such as appendicitis or a stuck hernia are not postponed, and the team takes the right precautions."
    },
-   "id": "o4u9p1z5",
+   "id": "72b4qg89",
    "image": null,
    "procedure": "",
    "enabled": true
@@ -5139,8 +5139,8 @@
     "ar": "## مين بيختار نوع البنج؟\nطبيب التخدير بيقرر مع الدكتور حسب سن الطفل ونوع العملية وحالته الصحية، وبيشرحلك القرار قبل اليوم.\n\n## ليه الصيام مهم؟\nالصيام بيقلل احتمال إن الأكل يرجع وقت البنج. مواعيده بتتكتب فى ورقة الكشف، والمواعيد دى هى اللى تمشى عليها.\n\n## الطفل هيحس بحاجة؟\nالفريق بيستخدم طرق تقلل الخوف والألم، والدكتور بيشرحلك إيه اللى هيحصل خطوة بخطوة.\n\n## ممكن أفضل معاه؟\nفى أغلب الحالات واحد من الأهل بيقدر يفضل مع الطفل لحد ما ينام.\n\n## إمتى يفوق؟\nبيختلف حسب العملية، والفريق بيطمّنك أول ما يبدأ يفوق.",
     "en": "## Who chooses the type of anesthesia?\nThe anesthetist decides with the doctor based on the child's age, the operation and their health, and explains the decision before the day.\n\n## Why does fasting matter?\nFasting lowers the chance of food coming back up under anesthesia. The times are written on your consultation sheet; follow those.\n\n## Will the child feel anything?\nThe team uses methods that reduce fear and pain, and the doctor explains what will happen step by step.\n\n## Can I stay with them?\nIn most cases one parent can stay until the child falls asleep.\n\n## When will they wake up?\nIt depends on the operation, and the team updates you as soon as they start to wake."
    },
-   "id": "k29fjxye",
-   "image": "3nerzjrz",
+   "id": "23smqsu3",
+   "image": "d54s4ejr",
    "procedure": "",
    "date": "2026-11-20",
    "enabled": true
@@ -5160,8 +5160,8 @@
     "ar": "## السن\nالسن المناسب بيتحدد فى الكشف حسب وزن الطفل وصحته العامة.\n\n## الطرق\nفيه أكتر من طريقة، والدكتور بيشرح الفرق بينها ومين تناسبه، وانت اللى بتختار وانت فاهم.\n\n## اسأل فى الكشف\nنوع التخدير، ومدة العملية، والرعاية فى البيت، وميعاد المتابعة.",
     "en": "## Age\nThe right age is decided at the consultation, based on the child's weight and general health.\n\n## Methods\nThere is more than one method; the doctor explains the differences and who each suits, so you choose with understanding.\n\n## Ask at the consultation\nThe type of anesthesia, how long it takes, home care and the follow-up date."
    },
-   "id": "4wyrvrd1",
-   "image": "s08pqcsf",
+   "id": "rqwwc32o",
+   "image": "zamafkir",
    "date": "2026-11-19",
    "enabled": true
   },
@@ -5180,8 +5180,8 @@
     "ar": "## التوقيت\nالدكتور بيحدد التوقيت بعد الكشف، وبيشرحلك ليه.\n\n## علامات تستدعى الطوارئ\nلو الانتفاخ بقى جامد ومؤلم ومش بيرجع، أو الطفل بيرجّع ومش مرتاح، روح الطوارئ على طول.\n\n## قبل القرار\nاسأل عن نوع العملية، والتخدير، والرجوع للحياة العادية.",
     "en": "## Timing\nThe doctor sets the timing after the examination and explains why.\n\n## Signs that need emergency care\nIf the swelling becomes hard and painful and does not go back, or the child is vomiting and unsettled, go to emergency straight away.\n\n## Before you decide\nAsk about the type of operation, the anesthesia and getting back to normal life."
    },
-   "id": "9lvcy8di",
-   "image": "3y9zbmg1",
+   "id": "aa5vs3ie",
+   "image": "47ugl8fh",
    "date": "2026-11-18",
    "enabled": true
   },
@@ -5200,8 +5200,8 @@
     "ar": "## إمتى تكشف؟\nلو لاحظت حاجة فى الكشف الدورى للطفل، الدكتور بيفحص ويشرحلك اللى لقاه.\n\n## ليه التوقيت مهم؟\nالدكتور بيوضح التوقيت المناسب لحالة طفلك وأسبابه.\n\n## اسأل عن\nالفحوصات المطلوبة، ونوع العملية لو محتاجة، والمتابعة بعدها.",
     "en": "## When to get it checked\nIf something is noticed at a routine check, the doctor examines and explains what they find.\n\n## Why timing matters\nThe doctor explains the right timing for your child and the reasons.\n\n## Ask about\nThe tests needed, the type of operation if one is needed, and follow-up afterwards."
    },
-   "id": "zn9rprwr",
-   "image": "vr7nify6",
+   "id": "yche3h4m",
+   "image": "6gkyr45f",
    "date": "2026-11-17",
    "enabled": true
   },
@@ -5219,8 +5219,8 @@
     "ar": "## ليه الصيام مهم؟\nأثناء التخدير، ردود الفعل اللى بتحمى الرئة بتقل. لو المعدة فيها أكل، ممكن يرجع ويدخل مجرى التنفس. الصيام بيخلى المعدة فاضية، وده جزء أساسى من سلامة الطفل.\n\n## المواعيد بتتحدد إزاى؟\nالدكتور وطبيب التخدير بيكتبوا لحضرتك مواعيد الصيام بالظبط فى ورقة الكشف، والمواعيد دى هى المرجع. بشكل عام، الأكل الصلب والألبان الصناعية بتقف قبل العملية بوقت أطول، والرضاعة الطبيعية وقتها أقصر، والمية والسوايل الشفافة بتقف قبل العملية بوقت قصير.\n\n## إزاى تسهّل الصيام على الطفل؟\nلو العملية الصبح بدرى، خلى آخر وجبة مسموحة متأخرة شوية بالليل فى حدود المواعيد. شيل الأكل والحلويات من قدام الطفل، وشغله بلعبة أو حدوتة. الأطفال الكبار بيتفهموا أكتر لما حد يشرحلهم السبب ببساطة.\n\n## لو الطفل أكل أو شرب بالغلط؟\nقول للفريق الطبى على طول حتى لو كانت حاجة صغيرة. ممكن الميعاد يتأخر شوية، وده عشان سلامته، مش عقاب.\n\n## السوايل الشفافة يعنى إيه؟\nيعنى مية، أو عصير من غير لب، أو محلول. اللبن والعصير اللى فيه لب مش من السوايل الشفافة.",
     "en": "## Why does fasting matter?\nDuring anaesthesia the reflexes that protect the lungs weaken. If the stomach has food in it, it can come back up into the airway. Fasting keeps the stomach empty and is a key part of your child's safety.\n\n## How are the times set?\nThe doctor and anaesthetist write the exact fasting times on your consultation sheet, and those are what you follow. In general, solid food and formula stop earlier, breast milk has a shorter cut-off, and water and clear fluids stop a short time before surgery.\n\n## How can you make fasting easier?\nIf surgery is early, make the last allowed meal a little later the night before, within the limits. Keep food and sweets out of sight and keep your child busy with a toy or a story. Older children cope better when the reason is explained simply.\n\n## If your child eats or drinks by mistake\nTell the team straight away, even if it was a small amount. The time may move a little later. This is for their safety, not a punishment.\n\n## What counts as a clear fluid?\nWater, juice without pulp, or an oral rehydration drink. Milk and juice with pulp are not clear fluids."
    },
-   "id": "0ul8nw2m",
-   "image": "5faiq9zy",
+   "id": "za88dvik",
+   "image": "32a0ll3o",
    "procedure": "",
    "date": "2026-11-16",
    "enabled": true
@@ -5239,8 +5239,8 @@
     "ar": "## الصراحة البسيطة أحسن\nالأطفال بيحسوا بقلق الأهل. كلام صادق وبسيط عن اللى هيحصل بيطمنهم أكتر من المفاجأة. متوعدش بحاجات مش أكيدة زى \"مش هتحس بأى حاجة خالص\".\n\n## حسب السن\nللطفل الصغير قبل سن 3: كفاية تكلمه قبلها بيوم بجمل قصيرة، وتجيب لعبته المفضلة. من 3 لـ 6 سنين: احكيله حدوتة عن دبدوب راح المستشفى ورجع. للأكبر: اشرحله إن الدكتور هيصلح حاجة جوه، وإنه هينام نوم مخصوص ومش هيحس وقت العملية.\n\n## جاوب على أسئلته\nلو سأل هيوجعنى؟ قول إن ممكن يحس بوجع بعدها، وإن فيه دوا بيساعده. لو مش عارف الإجابة، قوله هنسأل الدكتور سوا.\n\n## حاجات بتساعد يوم العملية\nلعبة أو بطانية بيحبها، وهدوم مريحة، وواحد من الأهل جنبه لحد ما ينام لو ده متاح. خليك جنبه وانت مرتاح على قد ما تقدر، لأنه بيقرا ملامحك.\n\n## بعد العملية\nامدح شجاعته، وسيبه يحكى اللى حصل بطريقته. بعض الأطفال بيحتاجوا كام يوم عشان يرجعوا لروتينهم العادى، وده طبيعى.",
     "en": "## Simple honesty works best\nChildren pick up on their parents' worry. Honest, simple words about what will happen reassure them more than surprises. Avoid promises you cannot keep, such as \"you won't feel anything at all\".\n\n## By age\nUnder 3: a few short sentences the day before and their favourite toy are enough. Ages 3 to 6: tell a story about a teddy who went to hospital and came home. Older children: explain that the doctor will fix something inside and that they will have a special sleep and feel nothing during the operation.\n\n## Answer their questions\nIf they ask \"will it hurt?\", say they may feel sore afterwards and there is medicine to help. If you do not know the answer, say you will ask the doctor together.\n\n## Things that help on the day\nA favourite toy or blanket, comfortable clothes, and a parent beside them until they fall asleep where possible. Stay as relaxed as you can, because they read your face.\n\n## After surgery\nPraise their courage and let them tell the story their way. Some children need a few days to get back to their usual routine, and that is normal."
    },
-   "id": "ufwsy9q7",
-   "image": "v3b287tn",
+   "id": "xxz9egtv",
+   "image": "64cuab4x",
    "procedure": "",
    "date": "2026-11-15",
    "enabled": true
@@ -5259,8 +5259,8 @@
     "ar": "## الورق\nالبطاقة الشخصية لولى الأمر، وشهادة الميلاد أو إثبات سن الطفل، وأى تحاليل أو أشعة أو تقارير قديمة، وورقة الكشف اللى فيها تعليمات الدكتور.\n\n## للطفل\nهدوم واسعة وسهلة اللبس والقلع، ويُفضل اللى بتتفتح من قدام. شراب، وحفاضات ومناديل مبللة للصغيرين، ورضّاعته أو كوبايته اللى متعود عليها.\n\n## للراحة\nلعبة بيحبها أو بطانية صغيرة، وكتاب أو تابلت بسماعات، وشاحن.\n\n## للأهل\nهدوم غيار، وأدوية حضرتك الشخصية، وحاجة خفيفة تاكلها بعيد عن الطفل وهو صايم، وقلم وورقة تكتب فيها الأسئلة والتعليمات.\n\n## متجيبش\nمجوهرات أو حاجات غالية للطفل، وأكل قدامه وهو صايم.",
     "en": "## Papers\nThe parent's ID, the birth certificate or proof of the child's age, any earlier tests, scans or reports, and the consultation sheet with the doctor's instructions.\n\n## For your child\nLoose clothes that are easy to put on and take off, ideally opening at the front. Socks, nappies and wipes for little ones, and their usual bottle or cup.\n\n## For comfort\nA favourite toy or small blanket, a book or a tablet with headphones, and a charger.\n\n## For you\nA change of clothes, your own medicines, a light snack to eat away from your fasting child, and a pen and paper for questions and instructions.\n\n## Leave at home\nJewellery or valuables for the child, and food eaten in front of them while they are fasting."
    },
-   "id": "mf3rth9i",
-   "image": "2y57xx7c",
+   "id": "5kfztv4c",
+   "image": "kvofhdwc",
    "procedure": "",
    "date": "2026-11-14",
    "enabled": true
@@ -5279,8 +5279,8 @@
     "ar": "## إزاى تعرف إنه موجوع؟\nالطفل الكبير بيقول. الصغير بيبان عليه: عياط مختلف، أو قلة نوم، أو رفض الأكل، أو إنه مش عايز يتحرك أو يلمس مكان العملية.\n\n## المسكن فى مواعيده\nفى أول يومين، الأفضل تدى المسكن فى المواعيد اللى الدكتور كتبها، من غير ما تستنى الوجع يزيد. ده بيخلى الطفل مرتاح وبينام وبياكل أحسن.\n\n## الجرعة صح\nالجرعة بتتحسب على وزن الطفل. استخدم السرنجة أو المكيال اللى مع الدوا، ومتديش نوعين فيهم نفس المادة الفعالة مع بعض. لو مش متأكد، اسأل الصيدلى أو الدكتور.\n\n## حاجات بتساعد غير الدوا\nحضن، ولعبة، وفيلم كرتون، ووضع مريح للنوم. الحركة الخفيفة بعد أول يوم بتساعد فى عمليات البطن.\n\n## إمتى تكلم الدكتور؟\nلو الوجع بيزيد بدل ما يقل، أو المسكن مش بيأثر، أو معاه سخونية عالية أو ترجيع مستمر أو تورم واحمرار فى الجرح.",
     "en": "## How can you tell they are in pain?\nOlder children will tell you. Younger ones show it: a different cry, poor sleep, refusing food, or not wanting to move or touch the operated area.\n\n## Pain relief on time\nFor the first two days it is best to give pain relief at the times the doctor wrote, rather than waiting for the pain to build. Your child stays comfortable and sleeps and eats better.\n\n## The right dose\nThe dose is based on your child's weight. Use the syringe or cup that comes with the medicine, and do not give two products with the same active ingredient together. If unsure, ask the pharmacist or the doctor.\n\n## Comfort beyond medicine\nCuddles, a toy, a cartoon and a comfortable sleeping position. Gentle movement after the first day helps after belly operations.\n\n## When to call the doctor\nIf pain increases instead of easing, pain relief does not help, or there is high fever, ongoing vomiting, or swelling and redness at the wound."
    },
-   "id": "r9tk275c",
-   "image": "qgpcab9b",
+   "id": "59eng9lq",
+   "image": "sw726930",
    "procedure": "",
    "date": "2026-11-13",
    "enabled": true
@@ -5299,8 +5299,8 @@
     "ar": "## خليه نضيف وناشف\nأغلب الجروح بتكون مقفولة بغرز بتدوب لوحدها أو بلاصق جراحى. الدكتور بيقولك إمتى تقدر تشيل الغيار وإمتى يبدأ الاستحمام، وغالبًا الاستحمام السريع بيكون مسموح بعد يومين.\n\n## متحطش حاجة من غير ما تسأل\nمتحطش كريمات أو بودرة أو وصفات بيتى على الجرح إلا اللى الدكتور كتبه.\n\n## إيه الطبيعى؟\nاحمرار خفيف على الحواف، وتورم بسيط، وكدمة صغيرة، وحكة وهو بيلم. كل ده بيتحسن تدريجيًا خلال أيام.\n\n## إيه اللى محتاج كشف؟\nاحمرار بيزيد وبينتشر، أو سخونية فى الجرح، أو صديد أو إفرازات ريحتها وحشة، أو الجرح فتح، أو سخونية عالية عند الطفل.\n\n## الحفاضة والجرح\nفى عمليات منطقة الحفاضة، غير الحفاضة كتير ونضف بمية دافية، وخلى المنطقة تتهوى شوية.\n\n## الندبة\nالندبة بتبان حمرا فى الأول وبتفتح مع الشهور. احميها من الشمس المباشرة فى أول سنة.",
     "en": "## Keep it clean and dry\nMost wounds are closed with dissolving stitches or surgical glue. The doctor tells you when to remove the dressing and when bathing can start; a quick shower or bath is often allowed after about two days.\n\n## Do not apply anything without asking\nNo creams, powders or home remedies on the wound unless the doctor prescribed them.\n\n## What is normal?\nSlight redness at the edges, mild swelling, a small bruise, and itching as it heals. All of these improve over the days.\n\n## What needs a check?\nRedness that grows and spreads, warmth at the wound, pus or bad-smelling discharge, a wound that opens, or a high fever.\n\n## Nappies and wounds\nFor operations in the nappy area, change nappies often, clean with warm water, and let the area air for a while.\n\n## The scar\nThe scar looks red at first and fades over months. Protect it from direct sun during the first year."
    },
-   "id": "hr8nmdk6",
-   "image": "atqn9ta5",
+   "id": "uylcltxp",
+   "image": "8oqq0tue",
    "procedure": "",
    "date": "2026-11-12",
    "enabled": true
@@ -5319,8 +5319,8 @@
     "ar": "## كلم الدكتور أو روح طوارئ فورًا لو\nسخونية 38.5 أو أكتر ومش بتنزل، أو ترجيع متكرر ومش قادر يشرب، أو وجع شديد بيزيد ومش بيستجيب للمسكن، أو نزيف من الجرح مش بيقف بالضغط، أو صعوبة فى التنفس، أو الطفل نعسان بشكل غريب وصعب يصحى.\n\n## علامات الجفاف\nقلة البول جدًا، أو حفاضة ناشفة أكتر من 6 لـ 8 ساعات عند الرضيع، أو بق ناشف، أو عياط من غير دموع.\n\n## علامات التهاب الجرح\nاحمرار بيزيد وبينتشر، أو تورم وسخونية، أو صديد.\n\n## حاجات بتتحسن لوحدها غالبًا\nسخونية خفيفة أول يوم، وتورم بسيط وكدمة، ونعاس فى أول يوم بعد البنج، وقلة أكل يوم أو اتنين.\n\n## نصيحة عملية\nاكتب رقم العيادة وأقرب طوارئ فى مكان واضح، وخلى ورقة التعليمات قريبة منك.",
     "en": "## Call the doctor or go to the emergency department straight away if\nFever of 38.5 °C or more that does not come down, repeated vomiting with inability to drink, severe pain that increases and does not respond to pain relief, bleeding from the wound that does not stop with pressure, difficulty breathing, or unusual drowsiness and difficulty waking.\n\n## Signs of dehydration\nVery little urine, a dry nappy for more than 6 to 8 hours in a baby, a dry mouth, or crying without tears.\n\n## Signs of wound infection\nSpreading redness, swelling and warmth, or pus.\n\n## Things that usually settle by themselves\nA mild fever on the first day, slight swelling and bruising, sleepiness on the first day after anaesthesia, and eating less for a day or two.\n\n## A practical tip\nKeep the clinic number and the nearest emergency department somewhere visible, and keep the instruction sheet close by."
    },
-   "id": "grvt2jok",
-   "image": "rsoek731",
+   "id": "5je7fmvx",
+   "image": "w6trpf59",
    "procedure": "",
    "date": "2026-11-11",
    "enabled": true
@@ -5340,8 +5340,8 @@
     "ar": "## أول 24 ساعة\nممكن يكون فيه نقط دم بسيطة على الحفاضة، وتورم خفيف. الطفل ممكن يكون متضايق شوية، والمسكن فى مواعيده بيفرق.\n\n## من اليوم التانى للخامس\nبتظهر طبقة صفرا أو بيضا رطبة حوالين رأس العضو. دى جزء طبيعى من الالتئام، مش صديد، ومتحاولش تشيلها.\n\n## التنضيف\nبمية دافية بس عند تغيير الحفاضة، وحط المرهم أو الفازلين اللى الدكتور كتبه عشان الجرح ما يلزقش فى الحفاضة.\n\n## الحفاضة\nخليها مقفولة بشكل مريح مش ضيق، وغيرها كتير.\n\n## إمتى تكلم الدكتور؟\nنزيف بيملا الحفاضة أو مش بيقف بالضغط الخفيف 10 دقايق، أو الطفل ما عملش بيبى خلال 8 ساعات، أو تورم شديد ولونه غامق، أو سخونية عالية.\n\n## بعد أسبوع لأسبوعين\nأغلب الأطفال بيكونوا رجعوا لطبيعتهم، والدكتور بيشوف الطفل فى زيارة المتابعة.",
     "en": "## The first 24 hours\nThere may be small spots of blood on the nappy and mild swelling. Your baby may be a little unsettled, and pain relief on time makes a difference.\n\n## Days 2 to 5\nA moist yellow or white layer appears around the head of the penis. This is a normal part of healing, not pus, so do not try to remove it.\n\n## Cleaning\nWarm water only at nappy changes, then apply the ointment or petroleum jelly the doctor prescribed so the wound does not stick to the nappy.\n\n## Nappies\nFasten them comfortably, not tightly, and change them often.\n\n## When to call the doctor\nBleeding that soaks the nappy or does not stop with gentle pressure for 10 minutes, no urine within 8 hours, severe dark swelling, or high fever.\n\n## After one to two weeks\nMost babies are back to normal, and the doctor sees them at the follow-up visit."
    },
-   "id": "yb2zyabe",
-   "image": "69ceislk",
+   "id": "t9z4nrt2",
+   "image": "1hl93lio",
    "date": "2026-11-10",
    "enabled": true
   },
@@ -5360,8 +5360,8 @@
     "ar": "## المية على الخصية\nسائل حوالين الخصية، شائع جدًا عند المولودين. غالبًا الحجم ثابت أو بيتغير ببطء، ومش بيوجع. كتير منها بيختفى لوحده فى أول سنة أو سنتين.\n\n## الفتق الإربى\nجزء من الأمعاء أو الدهون بيدخل فى قناة مفتوحة فى الأربية. بيظهر ويختفى، وبيكبر مع العياط والزق ويصغر مع النوم. الفتق ما بيقفلش لوحده وبيحتاج عملية فى وقت مناسب.\n\n## المية المتصلة\nأحيانًا المية بتكون متصلة بالبطن من قناة صغيرة، فحجمها بيكبر آخر اليوم ويصغر الصبح. دى ممكن تتعامل زى الفتق.\n\n## إزاى الدكتور بيفرق؟\nبالكشف أساسًا، وأحيانًا بالسونار.\n\n## علامات مستعجلة\nانتفاخ ناشف ومؤلم ومش بيرجع، مع عياط مستمر أو ترجيع. ده محتاج طوارئ فورًا.",
     "en": "## Hydrocele\nFluid around the testis, very common in newborns. The size is usually steady or changes slowly, and it does not hurt. Many disappear on their own within the first year or two.\n\n## Inguinal hernia\nA piece of bowel or fat slips into an open channel in the groin. It comes and goes, grows with crying and straining, and shrinks during sleep. A hernia does not close by itself and needs surgery at a suitable time.\n\n## Communicating hydrocele\nSometimes the fluid is connected to the abdomen through a small channel, so it gets bigger by evening and smaller by morning. This may be treated like a hernia.\n\n## How does the doctor tell?\nMainly by examination, sometimes with an ultrasound.\n\n## Urgent signs\nA hard, painful swelling that does not go back, with constant crying or vomiting, needs emergency care right away."
    },
-   "id": "q4kgwjdj",
-   "image": "hazaxxr6",
+   "id": "wdbq0427",
+   "image": "tqis9cou",
    "date": "2026-11-09",
    "enabled": true
   },
@@ -5380,8 +5380,8 @@
     "ar": "## العملة المعدنية بتقفله\nغلط. العملة أو الزرار أو البلاستر مش بيقفلوا الفتحة، وممكن يعملوا التهاب فى الجلد.\n\n## العياط هو السبب\nغلط. الفتحة موجودة من الولادة، والعياط بس بيخليها تبان أكتر.\n\n## لازم عملية على طول\nغلط. أغلب فتق السرة عند الأطفال بيقفل لوحده خلال أول 3 لـ 4 سنين، والدكتور بيتابع حجم الفتحة.\n\n## كل فتق سرة خطير\nمش دقيق. الانحشار فى فتق السرة نادر، لكن لو السرة بقت ناشفة ومؤلمة ولونها اتغير مع ترجيع، ده محتاج طوارئ.\n\n## العملية كبيرة\nعملية فتق السرة عند الأطفال غالبًا بفتحة صغيرة فى ثنية السرة، والطفل بيروح فى نفس اليوم فى أغلب الحالات.",
     "en": "## A coin will close it\nFalse. Coins, buttons or tape do not close the gap and can irritate the skin.\n\n## Crying causes it\nFalse. The gap is there from birth, and crying only makes it more visible.\n\n## It always needs surgery right away\nFalse. Most umbilical hernias in children close on their own within the first 3 to 4 years, and the doctor follows the size of the gap.\n\n## Every umbilical hernia is dangerous\nNot accurate. Trapping is rare in umbilical hernias, but a hard, painful, discoloured belly button with vomiting needs emergency care.\n\n## It is a big operation\nUmbilical hernia repair in children is usually done through a small cut in the fold of the belly button, and most children go home the same day."
    },
-   "id": "sq6meftg",
-   "image": "74dgfej1",
+   "id": "s0fbfknd",
+   "image": "f8ug7e5x",
    "date": "2026-11-08",
    "enabled": true
   },
@@ -5400,8 +5400,8 @@
     "ar": "## الخصية المتحركة\nالخصية موجودة فى الكيس، لكن عضلة صغيرة بتشدها لفوق مع البرد أو اللمس أو الخوف. فى الحمام الدافى أو والطفل مرتاح بتنزل مكانها. دى غالبًا مش محتاجة عملية، لكن محتاجة متابعة دورية.\n\n## الخصية المعلقة\nالخصية مش نازلة فى الكيس من الأساس، ممكن تكون فى الأربية أو جوه البطن. لو ما نزلتش لوحدها فى أول 6 شهور، غالبًا مش هتنزل.\n\n## ليه التوقيت مهم؟\nالخصية بتشتغل أحسن فى درجة حرارة الكيس. عشان كده العملية بتتنصح غالبًا بين 6 و18 شهر.\n\n## تلاحظ إيه فى البيت؟\nبص على الكيس والطفل فى البانيو الدافى. لو شايف الخصيتين فى مكانهم ساعتها، ده مؤشر مطمئن، لكن الكشف هو اللى بيأكد.\n\n## الكشف\nالدكتور بيكشف والطفل مرتاح ودافى، وأحيانًا بيحتاج يشوفه أكتر من مرة. السونار مش دايمًا مطلوب.",
     "en": "## Retractile testis\nThe testis is in the scrotum, but a small muscle pulls it up with cold, touch or fear. In a warm bath or when relaxed it comes back down. This usually does not need surgery but does need regular follow-up.\n\n## Undescended testis\nThe testis has not come down into the scrotum at all; it may be in the groin or inside the abdomen. If it has not come down by 6 months, it usually will not.\n\n## Why does timing matter?\nThe testis works best at scrotal temperature, so surgery is usually advised between 6 and 18 months.\n\n## What can you notice at home?\nLook at the scrotum while your child is in a warm bath. Seeing both testes in place then is reassuring, but an examination confirms it.\n\n## The exam\nThe doctor examines your child warm and relaxed, sometimes more than once. An ultrasound is not always needed."
    },
-   "id": "vl0hx6rh",
-   "image": "ba0balmo",
+   "id": "j8ab2f2c",
+   "image": "oqq4m1nq",
    "date": "2026-11-07",
    "enabled": true
   },
@@ -5420,8 +5420,8 @@
     "ar": "## يعنى إيه لجام اللسان؟\nالجلدة الرفيعة اللى تحت اللسان بتكون قصيرة أو مشدودة، فبتحد حركة اللسان.\n\n## علامات ممكن تلاحظها\nالرضيع مش قادر يمسك الثدى كويس أو بيسيبه كتير، أو بيعمل صوت طقطقة وهو بيرضع، أو وزنه مش بيزيد كويس. الأم ممكن تحس بوجع أو تشققات.\n\n## مش كل صعوبة سببها اللجام\nفيه أسباب تانية كتير لصعوبة الرضاعة، زى وضع الرضاعة أو كمية اللبن. عشان كده التقييم بيشمل شكل اللسان وحركته وطريقة الرضاعة مع بعض.\n\n## لو محتاج قص\nعند الرضع الصغيرين، القص بيكون إجراء سريع جدًا فى العيادة غالبًا، والرضيع يقدر يرضع بعدها على طول. الأطفال الأكبر ممكن يحتاجوا تخدير.\n\n## الكلام\nأغلب الأطفال اللى عندهم لجام بيتكلموا طبيعى. لو فيه مشكلة فى نطق حروف معينة، التقييم بيكون مع أخصائى تخاطب كمان.",
     "en": "## What is tongue-tie?\nThe thin band under the tongue is short or tight and limits how the tongue moves.\n\n## Signs you may notice\nThe baby struggles to latch or keeps coming off the breast, makes a clicking sound while feeding, or gains weight slowly. The mother may feel pain or have cracked nipples.\n\n## Not every difficulty is the tie\nThere are many other reasons for feeding trouble, such as positioning or milk supply. That is why the assessment looks at the tongue's shape and movement and at feeding together.\n\n## If release is needed\nIn young babies the release is usually a very quick procedure in clinic, and the baby can feed straight after. Older children may need anaesthesia.\n\n## Speech\nMost children with a tongue-tie speak normally. If certain sounds are difficult, a speech therapist joins the assessment."
    },
-   "id": "8egr525o",
-   "image": "gcmou2p7",
+   "id": "cpj6ltaa",
+   "image": "98ckpf79",
    "date": "2026-11-06",
    "enabled": true
   },
@@ -5440,8 +5440,8 @@
     "ar": "## أغلب وجع البطن بسيط\nالإمساك والبرد ونزلات المعدة أسباب منتشرة جدًا لوجع البطن عند الأطفال، وبتتحسن خلال يوم أو اتنين.\n\n## علامات تخليك تفكر فى الزايدة\nوجع بيبدأ حوالين السرة وينزل للجنب اليمين تحت، ويزيد مع المشى أو الكحة أو النط. فقدان شهية، وترجيع بعد ما الوجع يبدأ، وسخونية خفيفة.\n\n## عند الأطفال الصغيرين\nالأعراض بتكون أقل وضوحًا. ممكن تلاحظ إن الطفل مش عايز يتحرك، أو بيمشى محنى، أو بيعيط لما تشيله.\n\n## اعمل إيه؟\nلو الوجع مستمر أكتر من كام ساعة أو بيزيد، روح للكشف فى نفس اليوم. متديش ملينات، ومتأكلوش لحد ما الدكتور يشوفه.\n\n## إمتى طوارئ فورًا؟\nوجع شديد جدًا، أو بطن ناشفة، أو سخونية عالية مع الطفل تعبان جدًا، أو ترجيع أخضر.",
     "en": "## Most tummy aches are minor\nConstipation, colds and stomach bugs are very common causes of tummy pain in children and improve within a day or two.\n\n## Signs that suggest appendicitis\nPain that starts around the belly button and moves to the lower right side, getting worse with walking, coughing or jumping. Loss of appetite, vomiting after the pain starts, and a mild fever.\n\n## In young children\nSymptoms are less clear. You may notice your child does not want to move, walks bent over, or cries when picked up.\n\n## What to do\nIf the pain lasts more than a few hours or gets worse, get a same-day check. Do not give laxatives, and do not give food until the doctor has seen them.\n\n## When to go to the emergency department straight away\nVery severe pain, a hard belly, high fever with a very unwell child, or green vomiting."
    },
-   "id": "ht41ntaz",
-   "image": "minxvimg",
+   "id": "xnr1ardw",
+   "image": "s7cylzpm",
    "date": "2026-11-05",
    "enabled": true
   },
@@ -5460,8 +5460,8 @@
     "ar": "## الترجيع العادى\nكتير من الرضع بيرجعوا شوية لبن بعد الرضعة، والطفل مبسوط ووزنه بيزيد. ده غالبًا طبيعى وبيقل مع الشهور.\n\n## الترجيع القوى بعد كل رضعة\nلو الرضيع بين أسبوعين وشهرين، وبيرجع بقوة كأنه بيترمى لبعيد بعد كل رضعة، وبعدها جعان على طول، ممكن يكون ضيق فى فتحة المعدة البوابية. ده محتاج كشف وسونار.\n\n## الترجيع الأخضر\nأى ترجيع لونه أخضر عند الرضيع محتاج طوارئ فورًا، لأنه ممكن يكون علامة انسداد فى الأمعاء.\n\n## علامات الجفاف\nحفاضات ناشفة، وبق ناشف، ويافوخ غاطس، ونعاس زيادة.\n\n## العلاج\nالضيق البوابى علاجه عملية بسيطة نسبيًا بعد ما الأملاح تتظبط، وأغلب الرضع بيرجعوا يرضعوا خلال ساعات بعدها.",
     "en": "## Normal spit-up\nMany babies bring up a little milk after feeds while staying content and gaining weight. This is usually normal and lessens over the months.\n\n## Forceful vomiting after every feed\nIf a baby aged 2 weeks to 2 months vomits forcefully, as if shooting it out, after every feed and is hungry straight after, it may be pyloric stenosis. This needs an exam and an ultrasound.\n\n## Green vomiting\nAny green vomit in a baby needs emergency care straight away, because it can be a sign of bowel blockage.\n\n## Signs of dehydration\nDry nappies, a dry mouth, a sunken soft spot, and unusual sleepiness.\n\n## Treatment\nPyloric stenosis is treated with a relatively simple operation once the body salts are corrected, and most babies feed again within hours."
    },
-   "id": "nqjnweqr",
-   "image": "whcipi2h",
+   "id": "tl1yi1ao",
+   "image": "l8npqw5z",
    "date": "2026-11-04",
    "enabled": true
   },
@@ -5480,8 +5480,8 @@
     "ar": "## يعنى إيه منظار؟\nالعملية بتتعمل من فتحات صغيرة جدًا، بكاميرا رفيعة وأدوات دقيقة، والجراح بيشوف على شاشة مكبرة.\n\n## المميزات\nغالبًا وجع أقل، وندبات أصغر، ورجوع أسرع للأكل والحركة والمدرسة.\n\n## هل ينفع لكل الحالات؟\nلا. فيه حالات الجراحة المفتوحة فيها أنسب أو أأمن. الدكتور بيشرح لحضرتك الاختيار المناسب لحالة طفلك وأسبابه.\n\n## وجع الكتف\nأحيانًا الطفل بيشتكى من وجع فى الكتف يوم أو اتنين بسبب الغاز المستخدم أثناء العملية، وده بيروح لوحده.\n\n## التعافى\nأغلب الأطفال بيمشوا فى نفس اليوم أو اليوم اللى بعده، وبيرجعوا للمدرسة خلال أيام حسب العملية.",
     "en": "## What is laparoscopy?\nThe operation is done through very small openings with a thin camera and fine instruments, and the surgeon works from a magnified screen.\n\n## Advantages\nUsually less pain, smaller scars, and a quicker return to eating, moving and school.\n\n## Does it suit every case?\nNo. In some cases open surgery is more suitable or safer. The doctor explains the right option for your child and why.\n\n## Shoulder pain\nA child sometimes complains of shoulder pain for a day or two because of the gas used during surgery, and it passes on its own.\n\n## Recovery\nMost children walk the same or next day and return to school within days, depending on the operation."
    },
-   "id": "yfi98zvg",
-   "image": "4ztbpw7j",
+   "id": "llxpgkdd",
+   "image": "ex4drn6y",
    "date": "2026-11-03",
    "enabled": true
   },
@@ -5499,8 +5499,8 @@
     "ar": "## القاعدة العامة\nالطفل بيرجع للمدرسة لما يكون مرتاح من غير مسكنات قوية، وبياكل وبينام كويس. الدكتور بيأكد الميعاد فى زيارة المتابعة.\n\n## العمليات البسيطة\nزى الطهارة وفتق السرة والفتق الإربى: المدرسة غالبًا بعد كام يوم لأسبوع، والرياضة العنيفة بعد حوالى أسبوعين لـ 3.\n\n## عمليات البطن\nزى الزايدة: المدرسة بعد حوالى أسبوع، والرياضة العنيفة بعد 3 لـ 4 أسابيع.\n\n## الأنشطة اللى تستنى\nركوب العجلة، والسباحة لحد ما الجرح يلم، والكورة والرياضات اللى فيها التحام.\n\n## كلم المدرسة\nبلّغ المدرسة إن الطفل عامل عملية، عشان يعفوه من الألعاب لفترة ويسمحوله يروح الحمام براحته.",
     "en": "## The general rule\nYour child returns to school once comfortable without strong pain relief and eating and sleeping well. The doctor confirms the timing at follow-up.\n\n## Minor operations\nSuch as circumcision, umbilical hernia and inguinal hernia: school usually after a few days to a week, and rough sports after about 2 to 3 weeks.\n\n## Belly operations\nSuch as appendicitis: school after about a week, and rough sports after 3 to 4 weeks.\n\n## Activities to delay\nCycling, swimming until the wound has healed, football and contact sports.\n\n## Tell the school\nLet the school know about the operation so your child can skip PE for a while and use the toilet freely."
    },
-   "id": "vdvj9via",
-   "image": "i94rehp4",
+   "id": "wgahgjra",
+   "image": "yf83m91o",
    "procedure": "",
    "date": "2026-11-02",
    "enabled": true
@@ -5519,8 +5519,8 @@
     "ar": "## عن الحالة\nإيه التشخيص بالظبط؟ هل فيه اختيارات غير العملية؟ إيه اللى ممكن يحصل لو استنينا؟\n\n## عن العملية\nالعملية هتتعمل إزاى، بالمنظار ولا مفتوحة؟ هتاخد قد إيه؟ نوع التخدير إيه؟\n\n## عن اليوم نفسه\nمواعيد الصيام إيه؟ نيجى إمتى؟ هل حد من الأهل يقدر يفضل مع الطفل لحد ما ينام؟ هنروح فى نفس اليوم؟\n\n## عن البيت\nالمسكن إيه وجرعته؟ العناية بالجرح إزاى؟ الاستحمام إمتى؟ إيه العلامات اللى محتاجة نكلمك فورًا؟\n\n## عن المتابعة\nميعاد المتابعة إمتى؟ الرجوع للمدرسة والرياضة إمتى؟\n\n## نصيحة\nاكتب الأسئلة قبل الكشف، واكتب الإجابات وانت هناك. مفيش سؤال صغير، وكل حاجة بتتشرح لحضرتك بالتفصيل.",
     "en": "## About the condition\nWhat exactly is the diagnosis? Are there options other than surgery? What could happen if we wait?\n\n## About the operation\nHow will it be done, laparoscopic or open? How long will it take? What type of anaesthesia?\n\n## About the day\nWhat are the fasting times? When should we arrive? Can a parent stay until our child falls asleep? Will we go home the same day?\n\n## About home\nWhich pain relief and what dose? How do we care for the wound? When can our child bathe? Which signs mean we should call you straight away?\n\n## About follow-up\nWhen is the follow-up visit? When can our child return to school and sports?\n\n## A tip\nWrite your questions before the visit and note the answers while you are there. No question is too small, and everything is explained to you in detail."
    },
-   "id": "lclx1lhk",
-   "image": "3kqqqecg",
+   "id": "lqrdk9g1",
+   "image": "23x2hgjw",
    "procedure": "",
    "date": "2026-11-01",
    "enabled": true
@@ -5556,7 +5556,7 @@
     "en": "Settlement · Rehab · Madinaty · Shorouk"
    },
    "enabled": true,
-   "image": "r2e5cglb"
+   "image": "7jf2qtdz"
   },
   {
    "id": "giza",
@@ -5587,7 +5587,7 @@
     "en": "Giza · Dokki · Haram · Faisal"
    },
    "enabled": true,
-   "image": "gai2dcjm"
+   "image": "7dqz35os"
   }
  ],
  "stats": [
@@ -5598,7 +5598,7 @@
     "ar": "سنة فى جراحة الأطفال وحديثى الولادة",
     "en": "years in pediatric & neonatal surgery"
    },
-   "id": "mz6rb2zo",
+   "id": "5tf0rzr5",
    "enabled": true
   },
   {
@@ -5609,7 +5609,7 @@
     "ar": "تقييم على Google",
     "en": "Google reviews"
    },
-   "id": "jow7k0cq",
+   "id": "5v2bftji",
    "enabled": true
   },
   {
@@ -5619,7 +5619,7 @@
     "ar": "من الأهالى بيرشّحوا على Facebook",
     "en": "of parents recommend on Facebook"
    },
-   "id": "08wmgdjj",
+   "id": "7ye42knx",
    "enabled": true
   },
   {
@@ -5629,52 +5629,78 @@
     "ar": "متابع بيتعلّموا من شرح الدكتور",
     "en": "followers learning from his explanations"
    },
-   "id": "79ztwx3o",
+   "id": "gvrl9rzl",
    "enabled": true
   }
  ],
  "media": [
   {
-   "id": "isdctb3y",
-   "name": "doctor-scrubs",
-   "src": "/brand/doctor-scrubs.webp",
-   "alt": {
-    "ar": "د. خالد صلاح بلبس العمليات",
-    "en": "Dr. Khaled Salah in surgical scrubs"
-   },
-   "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
-   "stock": true,
-   "stockKey": "doctor-scrubs"
-  },
-  {
-   "id": "qf2aenr5",
-   "name": "doctor-seated",
-   "src": "/brand/doctor-seated.webp",
+   "id": "lx9yh9eq",
+   "name": "doctor-suit-cutout",
+   "src": "/brand/doctor-suit-cutout.webp",
    "alt": {
     "ar": "د. خالد صلاح",
     "en": "Dr. Khaled Salah"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
-   "stockKey": "doctor-seated"
+   "stockKey": "doctor-suit-cutout"
   },
   {
-   "id": "3756l3ua",
-   "name": "doctor-cutout",
-   "src": "/brand/doctor-cutout.webp",
+   "id": "hxr38j3t",
+   "name": "doctor-suit-portrait",
+   "src": "/brand/doctor-suit-portrait.webp",
    "alt": {
     "ar": "د. خالد صلاح",
     "en": "Dr. Khaled Salah"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
-   "stockKey": "doctor-cutout"
+   "stockKey": "doctor-suit-portrait"
   },
   {
-   "id": "omdy2jwi",
+   "id": "3k2be5fw",
+   "name": "doctor-desk-cutout",
+   "src": "/brand/doctor-desk-cutout.webp",
+   "alt": {
+    "ar": "د. خالد صلاح على مكتبه",
+    "en": "Dr. Khaled Salah at his desk"
+   },
+   "enabled": true,
+   "createdAt": "2026-12-09T15:22:38.727Z",
+   "stock": true,
+   "stockKey": "doctor-desk-cutout"
+  },
+  {
+   "id": "0234j3n7",
+   "name": "doctor-arms-crossed-cutout",
+   "src": "/brand/doctor-arms-crossed-cutout.webp",
+   "alt": {
+    "ar": "د. خالد صلاح",
+    "en": "Dr. Khaled Salah"
+   },
+   "enabled": true,
+   "createdAt": "2026-12-09T15:22:38.727Z",
+   "stock": true,
+   "stockKey": "doctor-arms-crossed-cutout"
+  },
+  {
+   "id": "hdhlrsq1",
+   "name": "doctor-standing-cutout",
+   "src": "/brand/doctor-standing-cutout.webp",
+   "alt": {
+    "ar": "د. خالد صلاح",
+    "en": "Dr. Khaled Salah"
+   },
+   "enabled": true,
+   "createdAt": "2026-12-09T15:22:38.727Z",
+   "stock": true,
+   "stockKey": "doctor-standing-cutout"
+  },
+  {
+   "id": "qhmoi5c1",
    "name": "proc-steth",
    "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/hf_20261122_212732_948eb1c1-9903-4b62-ba60-f072eeb7eaac.png",
    "alt": {
@@ -5682,12 +5708,12 @@
     "en": "A stethoscope and a magnifying glass"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "proc-steth"
   },
   {
-   "id": "v5qpcyqh",
+   "id": "l9jthn98",
    "name": "proc-teddy-bed",
    "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/hf_20261122_212732_9e17fe91-3078-4090-b62e-90784ff3df17.png",
    "alt": {
@@ -5695,12 +5721,12 @@
     "en": "A teddy bear resting on a little bed"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "proc-teddy-bed"
   },
   {
-   "id": "xn56hipp",
+   "id": "s1wq73nw",
    "name": "canva-circumcision",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/e80de22f-ff09-400c-b694-3fd8a03d5613.png",
    "alt": {
@@ -5708,12 +5734,12 @@
     "en": "A calm illustration about circumcision"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-circumcision"
   },
   {
-   "id": "v9nfkwzm",
+   "id": "ossl744k",
    "name": "canva-hypospadias",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/c5d75537-a454-402e-a047-9ab6f8ab738c.jpg",
    "alt": {
@@ -5721,12 +5747,12 @@
     "en": "A calm illustration about hypospadias"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-hypospadias"
   },
   {
-   "id": "rikdq7y9",
+   "id": "84ibtwd0",
    "name": "canva-umbilical-hernia",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/d2c1c433-8c64-47be-bdb6-29411610db8b.jpg",
    "alt": {
@@ -5734,12 +5760,12 @@
     "en": "A calm illustration about umbilical hernia"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-umbilical-hernia"
   },
   {
-   "id": "84h1jmaw",
+   "id": "08tasfn9",
    "name": "canva-hydrocele",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/7cd314cc-615e-4490-afe7-9318a7b31a73.jpg",
    "alt": {
@@ -5747,12 +5773,12 @@
     "en": "A calm illustration about hydrocele"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-hydrocele"
   },
   {
-   "id": "xcksc3ud",
+   "id": "2wrl6api",
    "name": "canva-tongue-tie",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/018ea8ea-c4f8-4087-95ce-660a6680ea29.jpg",
    "alt": {
@@ -5760,12 +5786,12 @@
     "en": "A calm illustration about tongue-tie"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-tongue-tie"
   },
   {
-   "id": "n7gzisf5",
+   "id": "48jqzref",
    "name": "canva-pyloric-stenosis",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/5cdaf0ee-134b-40ac-807b-0deb53688e64.jpg",
    "alt": {
@@ -5773,12 +5799,12 @@
     "en": "A calm illustration about pyloric stenosis"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-pyloric-stenosis"
   },
   {
-   "id": "jx9zthxm",
+   "id": "nc7uwoqy",
    "name": "canva-appendicitis",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/86686717-8c68-4ac5-ae8e-0fdc5a1fcab8.jpg",
    "alt": {
@@ -5786,12 +5812,12 @@
     "en": "A calm illustration about appendicitis"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-appendicitis"
   },
   {
-   "id": "vt85d94d",
+   "id": "knsdncoj",
    "name": "canva-intussusception",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/e48e1817-2900-4556-b43a-37852860ef88.jpg",
    "alt": {
@@ -5799,12 +5825,12 @@
     "en": "A calm illustration about intussusception"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-intussusception"
   },
   {
-   "id": "5i16q6ad",
+   "id": "49syni1f",
    "name": "proc-girls-toy",
    "src": "https://images.unsplash.com/photo-1618842676088-c4d48a6a7c9d?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -5812,12 +5838,12 @@
     "en": "A colourful stacking toy"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "proc-girls-toy"
   },
   {
-   "id": "3oymq8l4",
+   "id": "v6v3zht3",
    "name": "canva-neck-swellings",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/5c35546b-a11f-4a50-b37e-7832e1a2a2a0.jpg",
    "alt": {
@@ -5825,12 +5851,12 @@
     "en": "A calm illustration about neck cysts and swellings"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-neck-swellings"
   },
   {
-   "id": "3wzrbnwy",
+   "id": "cryc1pco",
    "name": "canva-anorectal-malformations",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/35514eb1-ab44-4baf-9a0e-f82b94b85bd2.jpg",
    "alt": {
@@ -5838,12 +5864,12 @@
     "en": "A calm illustration about anorectal malformations"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-anorectal-malformations"
   },
   {
-   "id": "nqwj63bc",
+   "id": "1yd0k36h",
    "name": "canva-hirschsprung",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/9f7cfd2a-19c4-432c-983e-fa4bab5e9439.jpg",
    "alt": {
@@ -5851,12 +5877,12 @@
     "en": "A calm illustration about Hirschsprung disease"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-hirschsprung"
   },
   {
-   "id": "25h0e2lf",
+   "id": "rmmnlchf",
    "name": "canva-laparoscopic-surgery",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/0b96fe14-c72c-415a-b17e-fe8cef17c572.jpg",
    "alt": {
@@ -5864,12 +5890,12 @@
     "en": "A calm illustration about pediatric laparoscopic surgery"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-laparoscopic-surgery"
   },
   {
-   "id": "hpsg1of1",
+   "id": "tkdyv8mt",
    "name": "proc-bottle",
    "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/hf_20261122_212733_6161e277-8a7d-46b5-b293-3d0999dfaf4e.png",
    "alt": {
@@ -5877,12 +5903,12 @@
     "en": "A baby bottle and pacifier"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "proc-bottle"
   },
   {
-   "id": "5faiq9zy",
+   "id": "32a0ll3o",
    "name": "article-fasting-before-surgery",
    "src": "https://images.unsplash.com/photo-1623707430616-d9f956bcac2b?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -5890,12 +5916,12 @@
     "en": "A baby feeding bottle"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-fasting-before-surgery"
   },
   {
-   "id": "v3b287tn",
+   "id": "64cuab4x",
    "name": "article-preparing-child-for-surgery",
    "src": "https://images.unsplash.com/photo-1602734846297-9299fc2d4703?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -5903,12 +5929,12 @@
     "en": "A teddy bear"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-preparing-child-for-surgery"
   },
   {
-   "id": "2y57xx7c",
+   "id": "kvofhdwc",
    "name": "article-hospital-bag",
    "src": "https://images.unsplash.com/photo-1726726192148-af52008ff663?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -5916,12 +5942,12 @@
     "en": "A yellow backpack"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-hospital-bag"
   },
   {
-   "id": "qgpcab9b",
+   "id": "sw726930",
    "name": "article-pain-at-home",
    "src": "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -5929,12 +5955,12 @@
     "en": "Medicines"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-pain-at-home"
   },
   {
-   "id": "atqn9ta5",
+   "id": "8oqq0tue",
    "name": "article-wound-care",
    "src": "https://images.unsplash.com/photo-1782835430497-19223e7432cc?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -5942,12 +5968,12 @@
     "en": "A first aid kit"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-wound-care"
   },
   {
-   "id": "rsoek731",
+   "id": "w6trpf59",
    "name": "article-warning-signs-after-surgery",
    "src": "https://images.unsplash.com/photo-1740560516658-5a94b0b715ed?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -5955,12 +5981,12 @@
     "en": "A thermometer"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-warning-signs-after-surgery"
   },
   {
-   "id": "69ceislk",
+   "id": "1hl93lio",
    "name": "article-circumcision-aftercare",
    "src": "https://images.unsplash.com/photo-1766465182486-1d558f382494?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -5968,12 +5994,12 @@
     "en": "A teddy bear on a bed"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-circumcision-aftercare"
   },
   {
-   "id": "hazaxxr6",
+   "id": "tqis9cou",
    "name": "article-hydrocele-vs-hernia",
    "src": "https://images.unsplash.com/photo-1655313719493-16ebe4906441?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -5981,12 +6007,12 @@
     "en": "A stethoscope"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-hydrocele-vs-hernia"
   },
   {
-   "id": "74dgfej1",
+   "id": "f8ug7e5x",
    "name": "article-umbilical-hernia-myths",
    "src": "https://images.unsplash.com/photo-1594150878496-a921e5af8907?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -5994,12 +6020,12 @@
     "en": "Little baby shoes"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-umbilical-hernia-myths"
   },
   {
-   "id": "ba0balmo",
+   "id": "oqq4m1nq",
    "name": "article-retractile-vs-undescended",
    "src": "https://images.unsplash.com/photo-1655913197692-012897652d13?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -6007,12 +6033,12 @@
     "en": "A stethoscope"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-retractile-vs-undescended"
   },
   {
-   "id": "gcmou2p7",
+   "id": "98ckpf79",
    "name": "article-tongue-tie-feeding",
    "src": "https://images.unsplash.com/photo-1543346242-2b8e41fb91ca?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -6020,12 +6046,12 @@
     "en": "A baby mobile"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-tongue-tie-feeding"
   },
   {
-   "id": "minxvimg",
+   "id": "s7cylzpm",
    "name": "article-appendicitis-signs",
    "src": "https://images.unsplash.com/photo-1778151270902-cb0ca572f2ee?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -6033,12 +6059,12 @@
     "en": "A hospital room"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-appendicitis-signs"
   },
   {
-   "id": "whcipi2h",
+   "id": "l8npqw5z",
    "name": "article-newborn-vomiting-pyloric",
    "src": "https://images.unsplash.com/photo-1648311203209-da34f7d0d800?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -6046,12 +6072,12 @@
     "en": "A teddy bear"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-newborn-vomiting-pyloric"
   },
   {
-   "id": "4ztbpw7j",
+   "id": "ex4drn6y",
    "name": "article-laparoscopy-children",
    "src": "https://images.unsplash.com/photo-1727830968495-ea2798aaee35?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -6059,12 +6085,12 @@
     "en": "A hospital bed and equipment"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-laparoscopy-children"
   },
   {
-   "id": "i94rehp4",
+   "id": "yf83m91o",
    "name": "article-back-to-school-sports",
    "src": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -6072,12 +6098,12 @@
     "en": "A football"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-back-to-school-sports"
   },
   {
-   "id": "3kqqqecg",
+   "id": "23x2hgjw",
    "name": "article-questions-to-ask",
    "src": "https://images.unsplash.com/photo-1612367980327-7454a7276aa7?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -6085,12 +6111,12 @@
     "en": "A notebook"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-questions-to-ask"
   },
   {
-   "id": "3nerzjrz",
+   "id": "d54s4ejr",
    "name": "article-anesthesia-questions",
    "src": "https://images.unsplash.com/photo-1628372095387-017d1099fc19?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -6098,12 +6124,12 @@
     "en": "A hospital corridor"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-anesthesia-questions"
   },
   {
-   "id": "s08pqcsf",
+   "id": "zamafkir",
    "name": "article-circumcision-timing",
    "src": "https://images.unsplash.com/photo-1639751907353-3629fc00d2b2?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -6111,12 +6137,12 @@
     "en": "A nursery with a white crib"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-circumcision-timing"
   },
   {
-   "id": "3y9zbmg1",
+   "id": "47ugl8fh",
    "name": "article-inguinal-hernia-wait",
    "src": "https://images.unsplash.com/photo-1618842676088-c4d48a6a7c9d?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -6124,12 +6150,12 @@
     "en": "A colourful stacking toy"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-inguinal-hernia-wait"
   },
   {
-   "id": "vr7nify6",
+   "id": "6gkyr45f",
    "name": "article-undescended-testis-questions",
    "src": "https://images.unsplash.com/photo-1687708522434-6197bb47c933?auto=format&fit=crop&w=1200&q=70",
    "alt": {
@@ -6137,12 +6163,12 @@
     "en": "Soft toys"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "article-undescended-testis-questions"
   },
   {
-   "id": "r2e5cglb",
+   "id": "7jf2qtdz",
    "name": "canva-branch-settlement",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/0dcc9aed-e233-4a90-baa5-14c0a90c5493.jpg",
    "alt": {
@@ -6150,12 +6176,12 @@
     "en": "A modern clinic building among palm trees in New Cairo"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-branch-settlement"
   },
   {
-   "id": "gai2dcjm",
+   "id": "7dqz35os",
    "name": "canva-branch-giza-square",
    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KeFpLBceWPNV4EuryTfU1bfeBn/92a881fc-9d00-418c-80f6-3373efcc22a1.jpg",
    "alt": {
@@ -6163,12 +6189,12 @@
     "en": "A clinic in a classic Cairo building on Giza Square"
    },
    "enabled": true,
-   "createdAt": "2026-12-07T11:32:38.746Z",
+   "createdAt": "2026-12-09T15:22:38.727Z",
    "stock": true,
    "stockKey": "canva-branch-giza-square"
   }
  ],
  "contentRev": 3,
  "stockApplied": true,
- "stockVersion": 14
+ "stockVersion": 15
 }
