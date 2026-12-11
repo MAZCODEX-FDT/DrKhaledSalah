@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { useI18n } from '../../lib/i18n'
 
 /**
- * Official logo files (Dec 2026 logo: KS mark + name + «أستاذ جراحة الأطفال وحديثى الولادة بجامعة القاهرة»).
+ * Official logo files (Dec 2026 logo: KS mark + name + «أستاذ جراحة الأطفال وحديثى الولادة · جامعة القاهرة»), final version (option 3, Amiri + Playfair Display + Source Serif 4).
  * 'white' is for dark backgrounds, 'navy' is the black version for light backgrounds. Never redraw, recolour or re-space them.
  */
 export const brandAsset = (name: string) => `${import.meta.env.BASE_URL}brand/${name}`
