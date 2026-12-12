@@ -55,7 +55,7 @@ export default function Navbar() {
           scrolled ? 'bg-navy/95 backdrop-blur-xl border border-white/10 shadow-[0_20px_60px_-30px_rgba(0,0,0,.7)]' : 'bg-transparent'
         }`}
       >
-        <Logo className={`transition-all duration-700 ease-lux ${scrolled ? 'h-14' : 'h-[4.75rem]'}`} />
+        <Logo className={`transition-all duration-700 ease-lux ${scrolled ? 'h-12 sm:h-14' : 'h-16 sm:h-[4.75rem]'}`} />
         <ul className="hidden items-center xl:flex">
           {links.filter(l => l.k !== 'home').map(l => (
             <li key={l.to}>
