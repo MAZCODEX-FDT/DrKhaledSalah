@@ -84,7 +84,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-7xl flex-wrap justify-between gap-4 border-t hairline px-6 py-6 text-xs text-cloud/40">
         <span>© {new Date().getFullYear()} {t(doctor.name)}</span>
         <span>{lang === 'ar' ? 'المحتوى للتوعية ولا يغنى عن الكشف الطبى' : 'Content is for awareness and does not replace a medical consultation'}</span>
-        <span>{lang === 'ar' ? 'تصميم وتطوير' : 'Designed & developed by'} <span dir="ltr" className="font-latin font-semibold tracking-wide text-cloud/70">MAZCODEX</span></span>
+        <span>{lang === 'ar' ? 'تصميم وتطوير' : 'Designed & developed by'} <a href="https://mazcodex.com" target="_blank" rel="noopener" dir="ltr" className="font-latin font-semibold tracking-wide text-cloud/70 underline-offset-4 transition-colors hover:text-cloud hover:underline">MAZCODEX</a></span>
       </div>
     </footer>
   )
