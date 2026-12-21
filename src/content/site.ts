@@ -31,7 +31,7 @@ export const branches = [
     name: { ar: 'فرع التجمع الخامس', en: 'Fifth Settlement Branch' } as L,
     area: { ar: 'التجمع الخامس · القاهرة الجديدة', en: 'Fifth Settlement · New Cairo' } as L,
     address: { ar: 'أسبكتس كلينيكا، التجمع الخامس', en: 'Aspects Clinica, Fifth Settlement' } as L,
-    hours: { ar: 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 5–8 م', en: 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 5–8 pm' } as L,
+    hours: { ar: 'أسبكتس كلينيكا: الأحد 7–10 م، الاثنين 9–12 ظهرًا، الخميس 8–11 م', en: 'Aspects Clinica: Sun 7–10 pm, Mon 9 am–12 pm, Thu 8–11 pm' } as L,
     whatsapp: '201500380387',
     phone: '+20 150 038 0387',
     map: 'https://www.google.com/maps/search/?api=1&query=Aspects+Clinica+Fifth+Settlement',

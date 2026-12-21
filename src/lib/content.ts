@@ -223,6 +223,9 @@ const RETIRED_WORDING: [string, string][] = [
   ['احجز كشف جراحة أطفال بهدوء.', 'احجز كشف جراحة أطفال من غير قلق.'],
   ['وبعض حالات الفتق، والدوالى، والمرارة', 'وبعض حالات الفتق، والمرارة'],
   ['some hernias, varicocele, gallbladder', 'some hernias, gallbladder'],
+  // Settlement hours confirmed by Hagar, 18 Dec 2026: Thursday is now 8–11 pm (last, so it also updates the lines above)
+  ['الخميس 5–8 م', 'الخميس 8–11 م'],
+  ['Thu 5–8 pm', 'Thu 8–11 pm'],
 ]
 function retireWording<T>(v: T): T {
   // final «ى» first, so the retired phrases (written with «ى» too) match content saved with either spelling
