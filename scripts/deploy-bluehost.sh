@@ -22,10 +22,10 @@ main() {
 
   echo "== Build"
   cd "$work/src"
-  # Shared hosting allows few open files at once
-  ulimit -n "$(ulimit -Hn)" 2>/dev/null || true
+  # Bluehost allows 100 open files and 25 processes + threads per account, on a 20-core server: keep every tool small
+  export UV_THREADPOOL_SIZE=2 RAYON_NUM_THREADS=2 TOKIO_WORKER_THREADS=2 NODE_OPTIONS=--v8-pool-size=1
   npm ci --no-audit --no-fund --loglevel=error --maxsockets=3
-  SITE_URL="$host" npm run build:server --silent
+  SITE_URL="$host" node scripts/build-server.mjs
   cd backend
   php "$work/composer.phar" install --no-dev --prefer-dist --optimize-autoloader --no-interaction -q
   rm -rf tests .env
