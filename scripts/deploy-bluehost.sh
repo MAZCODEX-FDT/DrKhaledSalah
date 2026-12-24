@@ -22,7 +22,9 @@ main() {
 
   echo "== Build"
   cd "$work/src"
-  npm ci --no-audit --no-fund --loglevel=error
+  # Shared hosting allows few open files at once
+  ulimit -n "$(ulimit -Hn)" 2>/dev/null || true
+  npm ci --no-audit --no-fund --loglevel=error --maxsockets=3
   SITE_URL="$host" npm run build:server --silent
   cd backend
   php "$work/composer.phar" install --no-dev --prefer-dist --optimize-autoloader --no-interaction -q
