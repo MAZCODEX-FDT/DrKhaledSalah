@@ -5,6 +5,18 @@ Bluehost shared hosting has no Node server, and none is needed: the React site i
 
 **Needs:** PHP 8.3 or newer (cPanel → MultiPHP Manager) and MySQL 5.7+ or MariaDB 10.3+ (every current Bluehost plan has both).
 
+## The live site
+
+- Address: https://drkhaledsalahclinic.com, on the Bluehost plan whose main site is mazmed.net. Other clients' sites are on the same plan: do not touch their folders or databases.
+- App folder: `~/drkhaledsalah/`, document root `~/drkhaledsalah/public`.
+- **To update it** after merging to `main`: cPanel → Terminal, then
+  ```
+  curl -fsSL https://raw.githubusercontent.com/MAZCODEX-FDT/DrKhaledSalah/main/scripts/deploy-bluehost.sh | bash
+  ```
+  It builds on the server and keeps `.env`, uploaded images and all dashboard content. The first run also created the database and `.env`.
+
+The rest of this guide is the manual way (it uses the folder name `clinic/`).
+
 ## What you upload
 
 `clinic-server.zip`: the Laravel backend with the built website inside, `vendor/` included.
