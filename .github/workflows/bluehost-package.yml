@@ -23,7 +23,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: SITE_URL=https://drkhaledsalah.com npm run package:server
+      - run: SITE_URL=https://drkhaledsalahclinic.com npm run package:server
       - uses: actions/upload-artifact@v4
         with:
           name: clinic-server

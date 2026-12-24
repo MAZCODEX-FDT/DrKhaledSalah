@@ -46,7 +46,7 @@ All copy lives in `src/content/site.ts`.
 - [ ] Real YouTube video IDs per procedure (`Videos.tsx`, `ProcedureDetail.tsx`)
 - [ ] Settlement Google review short link (`dashboard/pages/Reviews.tsx`)
 - [x] Real backend: Laravel + MySQL in `backend/` (staff sign-in, encrypted family data). Deploy steps: `backend/DEPLOY.md`
-- [ ] Final domain (drkhaledsalah.com vs dr-khaledsalah.com) and redirect from the old site
+- [x] Final domain: drkhaledsalahclinic.com (Bluehost)
 
 ## Website content (CMS)
 

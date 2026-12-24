@@ -56,7 +56,7 @@ const AUTH_KEY = 'ks-dash-auth'
 
 function Login({ onIn }: { onIn: () => void }) {
   const { t, toggle, lang } = useI18n()
-  const [email, setEmail] = useState(BACKEND ? '' : 'admin@drkhaledsalah.com')
+  const [email, setEmail] = useState(BACKEND ? '' : 'admin@drkhaledsalahclinic.com')
   const [pass, setPass] = useState('')
   const [err, setErr] = useState<string | false>(false)
   const [busy, setBusy] = useState(false)

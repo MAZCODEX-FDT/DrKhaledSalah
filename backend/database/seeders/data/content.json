@@ -3425,10 +3425,10 @@
   }
  ],
  "contact": {
-  "email": "info@drkhaledsalah.com",
-  "website": "drkhaledsalah.com",
+  "email": "info@drkhaledsalahclinic.com",
+  "website": "drkhaledsalahclinic.com",
   "whatsapp": "201500380387",
-  "showEmail": true,
+  "showEmail": false,
   "showWebsite": true,
   "showWhatsapp": true
  },
