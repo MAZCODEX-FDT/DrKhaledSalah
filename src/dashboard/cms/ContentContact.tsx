@@ -33,7 +33,7 @@ export default function ContentContact() {
           <div className="space-y-4">
             {row(t(tr('رقم واتساب (بالكود الدولى)', 'WhatsApp (international, digits)')), 'whatsapp', 'showWhatsapp', '2010…')}
             {row(t(tr('البريد الإلكترونى', 'Email')), 'email', 'showEmail', 'info@…')}
-            {row(t(tr('الموقع', 'Website')), 'website', 'showWebsite', 'drkhaledsalah.com')}
+            {row(t(tr('الموقع', 'Website')), 'website', 'showWebsite', 'drkhaledsalahclinic.com')}
             <div className="flex items-center justify-end gap-3">
               {done && <span className="text-sm text-[#2f6fd1]">{t(tr('اتحفظ', 'Saved'))}</span>}
               <Btn onClick={() => { cms.setContact(c); setDone(true) }}>{t(tr('حفظ', 'Save'))}</Btn>

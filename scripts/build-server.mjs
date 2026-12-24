@@ -2,13 +2,15 @@
 //   assets, icons, brand files → backend/public/
 //   index.html               → backend/resources/spa/index.html (served by Laravel for every page)
 // robots.txt and sitemap.xml are skipped: Laravel builds them live from the current content.
-import { execSync } from 'node:child_process'
 import { cpSync, existsSync, mkdirSync, readdirSync, renameSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
+import { build } from 'vite'
 
 const out = 'dist-server'
 const pub = 'backend/public'
-execSync(`npx vite build --outDir ${out} --emptyOutDir`, { stdio: 'inherit', env: { ...process.env, VITE_BACKEND: '1' } })
+// In this process, not a child one: the Bluehost server allows only 25 processes and threads
+process.env.VITE_BACKEND = '1'
+await build({ build: { outDir: out, emptyOutDir: true } })
 
 mkdirSync('backend/resources/spa', { recursive: true })
 renameSync(join(out, 'index.html'), 'backend/resources/spa/index.html')

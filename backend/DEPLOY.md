@@ -5,6 +5,18 @@ Bluehost shared hosting has no Node server, and none is needed: the React site i
 
 **Needs:** PHP 8.3 or newer (cPanel → MultiPHP Manager) and MySQL 5.7+ or MariaDB 10.3+ (every current Bluehost plan has both).
 
+## The live site
+
+- Address: https://drkhaledsalahclinic.com, on the Bluehost plan whose main site is mazmed.net. Other clients' sites are on the same plan: do not touch their folders or databases.
+- App folder: `~/drkhaledsalah/`, document root `~/drkhaledsalah/public`.
+- **To update it** after merging to `main`: cPanel → Terminal, then
+  ```
+  curl -fsSL https://raw.githubusercontent.com/MAZCODEX-FDT/DrKhaledSalah/main/scripts/deploy-bluehost.sh | bash
+  ```
+  It builds on the server and keeps `.env`, uploaded images and all dashboard content. The first run also created the database and `.env`.
+
+The rest of this guide is the manual way (it uses the folder name `clinic/`).
+
 ## What you upload
 
 `clinic-server.zip`: the Laravel backend with the built website inside, `vendor/` included.
@@ -20,7 +32,7 @@ Bluehost shared hosting has no Node server, and none is needed: the React site i
    - **Option A (recommended).** cPanel → Domains → manage the domain → set its document root to `clinic/public`.
    - **Option B.** If the main domain must stay on `public_html`: move `clinic/` into `public_html/clinic/`, then copy `clinic/deploy/public_html.htaccess` to `public_html/.htaccess`.
 4. **Settings.** In `clinic/`, copy `.env.example` to `.env` and fill in:
-   - `APP_URL`: the live address, for example `https://drkhaledsalah.com`.
+   - `APP_URL`: the live address, for example `https://drkhaledsalahclinic.com`.
    - `DB_DATABASE`, `DB_USERNAME`, `DB_PASSWORD`: from step 1 (with the prefix).
    - `ADMIN_EMAIL`, `ADMIN_PASSWORD` (10+ characters), `ADMIN_NAME`: the first dashboard account. Delete the password line after step 5.
    - Optional: `YOUTUBE_API_KEY` and `GOOGLE_PLACES_API_KEY`. Keys set here never reach the browser. If empty, the keys typed in Dashboard → YouTube / Google reviews are used (stored encrypted).

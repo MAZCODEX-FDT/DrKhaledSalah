@@ -9,14 +9,14 @@ const slugs = (file: string, after = '') => {
 
 /**
  * Writes sitemap.xml and robots.txt at build time.
- * SITE_URL sets the live domain (e.g. SITE_URL=https://drkhaledsalah.com npm run build).
+ * SITE_URL sets the live domain (e.g. SITE_URL=https://drkhaledsalahclinic.com npm run build).
  * GSC_VERIFICATION adds Google Search Console's HTML-tag verification code to index.html (only the content value, e.g. GSC_VERIFICATION=abc123).
  * The GitHub Pages demo (hash links) is kept out of Google so it never competes with the real site.
  * TODO (backend): build the procedure and article lists from the database instead of the seed files.
  */
 export function seoFiles(): Plugin {
   const demo = process.env.VITE_HASH_ROUTER === '1'
-  const site = (process.env.SITE_URL || 'https://drkhaledsalah.com').replace(/\/$/, '')
+  const site = (process.env.SITE_URL || 'https://drkhaledsalahclinic.com').replace(/\/$/, '')
   const today = new Date().toISOString().slice(0, 10)
   const paths = [
     ['/', '1.0'], ['/about', '0.8'], ['/procedures', '0.9'], ['/branches', '0.8'], ['/book', '0.9'],

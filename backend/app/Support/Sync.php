@@ -85,7 +85,8 @@ class Sync
     private static function fetchUploads(string $channel, string $key): array
     {
         $get = function (string $path, array $q) use ($key) {
-            $r = Http::timeout(20)->get(self::YT.'/'.$path, $q + ['key' => $key]);
+            // The key is limited to the site's address in Google Cloud, so say which site is asking
+            $r = Http::timeout(20)->withHeaders(['Referer' => rtrim(config('app.url'), '/').'/'])->get(self::YT.'/'.$path, $q + ['key' => $key]);
             if (! $r->ok()) {
                 throw new RuntimeException($r->json('error.message') ?? 'YouTube API error '.$r->status());
             }

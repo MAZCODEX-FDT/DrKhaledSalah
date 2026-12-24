@@ -34,8 +34,8 @@ export const doctorExtra = {
 export type SocialPlatform = 'facebook' | 'instagram' | 'youtube' | 'tiktok' | 'whatsapp' | 'google' | 'x' | 'linkedin' | 'other'
 
 export const contactSeed = {
-  email: 'info@drkhaledsalah.com', // to confirm: domain not chosen yet
-  website: 'drkhaledsalah.com',    // to confirm
+  email: 'info@drkhaledsalahclinic.com', // hidden until this mailbox exists (see showEmail in lib/content.ts)
+  website: 'drkhaledsalahclinic.com',
   whatsapp: '201500380387',        // Settlement branch
   socials: [
     { platform: 'youtube' as SocialPlatform, label: 'YouTube', url: 'https://www.youtube.com/channel/UCmHqUf0vI7lohE_7NbLd3DA' },

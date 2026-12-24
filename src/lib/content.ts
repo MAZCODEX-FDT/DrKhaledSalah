@@ -109,7 +109,7 @@ function seed(): ContentDB {
       ...generalFaqs.map((f, i) => ({ ...qa(f), category: catId(generalFaqCategory[i]) })),
       ...moreGeneralFaqs.map(f => ({ ...qa(f), category: catId(f.cat) })),
     ],
-    contact: { email: contactSeed.email, website: contactSeed.website, whatsapp: contactSeed.whatsapp, showEmail: true, showWebsite: true, showWhatsapp: true },
+    contact: { email: contactSeed.email, website: contactSeed.website, whatsapp: contactSeed.whatsapp, showEmail: false, showWebsite: true, showWhatsapp: true },
     socials: contactSeed.socials.map(x => ({ ...x, id: uid(), enabled: true })),
     videos: seedVideos,
     youtube: { channel: 'UCmHqUf0vI7lohE_7NbLd3DA', apiKey: '', autoShow: false, lastSync: null, lastError: null },
