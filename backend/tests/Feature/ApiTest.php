@@ -6,10 +6,12 @@ use App\Models\Inquiry;
 use App\Models\Patient;
 use App\Models\User;
 use App\Support\Content;
+use App\Support\Sync;
 use Database\Seeders\ContentSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Storage;
 use Tests\TestCase;
 
@@ -127,6 +129,19 @@ class ApiTest extends TestCase
         array_pop($doc['surgeries']);
         $this->putJson('/api/admin/content', ['content' => $doc], $h)->assertOk()->assertJsonCount(15, 'content.surgeries');
         $this->get('/sitemap.xml')->assertOk()->assertSee('/procedures/circumcision');
+    }
+
+    public function test_signed_out_api_calls_get_401_without_a_json_header(): void
+    {
+        $this->get('/api/admin/inquiries')->assertUnauthorized();
+    }
+
+    public function test_youtube_sync_sends_the_site_address(): void
+    {
+        config(['app.url' => 'https://clinic.test', 'services.youtube.key' => 'k']);
+        Http::fake(['*' => Http::response(['items' => []])]);
+        rescue(fn () => Sync::youtube(), report: false);
+        Http::assertSent(fn ($r) => $r->hasHeader('Referer', 'https://clinic.test/'));
     }
 
     public function test_login(): void

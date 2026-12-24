@@ -13,6 +13,8 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        // The sign-in page is part of the React app: signed-out API calls get a 401, not a redirect
+        $middleware->redirectGuestsTo(fn () => null);
         // The dashboard sends the site content as JSON exactly as typed: keep empty strings and spaces
         $middleware->convertEmptyStringsToNull(except: [fn (Request $r) => $r->is('api/admin/*')]);
         $middleware->trimStrings(except: [fn (Request $r) => $r->is('api/admin/*')]);
