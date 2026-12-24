@@ -1,14 +1,15 @@
 import { useI18n } from '../../lib/i18n'
 import { useSite } from '../../lib/content'
 
-/** The place a branch's Google Maps link points at (its ?query=), or its address */
-function placeOf(b: { map?: string; address: { ar: string; en: string } }) {
+/** The place a branch's Google Maps link points at (its ?query=), its coordinates (short maps.app.goo.gl links), or its address */
+function placeOf(b: { map?: string; lat?: number; lng?: number; address: { ar: string; en: string } }) {
   try {
     const q = b.map ? new URL(b.map).searchParams.get('query') : null
     if (q) return q
   } catch {
     /* not a URL */
   }
+  if (b.lat && b.lng) return `${b.lat},${b.lng}`
   return b.address.en || b.address.ar
 }
 
