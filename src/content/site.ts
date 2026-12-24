@@ -47,8 +47,8 @@ export const branches = [
     hours: { ar: 'السبت والأربعاء 7–9 م', en: 'Sat & Wed 7–9 pm' } as L,
     whatsapp: '201031827155',
     phone: '+20 103 182 7155',
-    map: 'https://www.google.com/maps/search/?api=1&query=7+El+Gamaa+Street+Giza+Square+Giza',
-    lat: 30.0131, lng: 31.2089,
+    map: 'https://maps.app.goo.gl/pSFdNesPhs2VVQHx6',
+    lat: 30.016536, lng: 31.2122273, // the pin on the doctor's Google listing
     serves: { ar: 'الجيزة · الدقى · الهرم · فيصل', en: 'Giza · Dokki · Haram · Faisal' } as L,
   },
 ]
