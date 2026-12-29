@@ -37,6 +37,8 @@ function startPixel(id: string) {
   f.queue = []; f.loaded = true; f.version = '2.0'; f.push = f
   w.fbq = f
   loadScript('https://connect.facebook.net/en_US/fbevents.js')
+  // Page visits only: Meta must not collect button clicks or form details by itself
+  w.fbq('set', 'autoConfig', false, id)
   w.fbq('init', id)
 }
 

@@ -9,7 +9,7 @@ import { DemoNote, Toggle } from './kit'
 
 const events: [string, [string, string]][] = [
   ['page_view', ['كل صفحة اتفتحت (العمليات والمقالات وغيرها)', 'Every page opened (procedures, articles and more)']],
-  ['book_submit', ['طلب حجز من صفحة الحجز (Lead فى ميتا)', 'Booking request from the Book page (Lead in Meta)']],
+  ['book_submit', ['طلب حجز من صفحة الحجز', 'Booking request from the Book page']],
   ['contact_whatsapp', ['ضغطة على زرار واتساب، مع الفرع والصفحة', 'WhatsApp button tap, with branch and page']],
   ['contact_call', ['ضغطة على زرار الاتصال، مع الفرع والصفحة', 'Call button tap, with branch and page']],
   ['video_play', ['تشغيل فيديو، مع اسمه', 'Video played, with its title']],
@@ -66,7 +66,7 @@ export default function ContentAnalytics() {
               </li>
             ))}
           </ul>
-          <p className="mt-3 text-xs text-[#98a2ac]">{t(tr('مفيش أسماء ولا أرقام تليفونات ولا تفاصيل طبية بتتبعت لجوجل أو ميتا.', 'No names, phone numbers or medical details are sent to Google or Meta.'))}</p>
+          <p className="mt-3 text-xs text-[#98a2ac]">{t(tr('الأحداث دى بتتبعت لجوجل بس، وميتا بتاخد زيارات الصفحات بس. مفيش أسماء ولا أرقام تليفونات بتتبعت لحد.', 'These events go to Google only; Meta gets page visits only. No names or phone numbers are sent to either.'))}</p>
         </Card>
       </div>
     </>
